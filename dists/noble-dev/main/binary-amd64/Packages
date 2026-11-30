@@ -1099,25 +1099,6 @@ MD5sum: fd30f66a8899956d274517b7dce7d85f
 SHA1: 5d05659d28e4e7c6456ab67c73c83b13a9aab024
 SHA256: 05b68e698c4424862d00db78af4aadc4e0ad78d46749b4028e947207ff2cbef0
 
-Package: dbeaver-ce
-Version: 26.2.5.2-1+noble
-Architecture: amd64
-Section: devel
-Priority: extra
-Replaces: dbeaver-ce, dbeaver
-Installed-Size: 211524
-Maintainer: omakasui <packages@omakasui.org>
-Homepage: https://dbeaver.io/
-Description: DBeaver Community
- Universal Database Manager and SQL Client
-Conflicts: dbeaver-ce, dbeaver
-Provides: dbeaver-ce
-Filename: pool/dbeaver-26.2.5.2/dbeaver-ce_26.2.5.2-1+noble_amd64.deb
-Size: 116349426
-MD5sum: 7910a725211c2b458345370bf7bab5fc
-SHA1: eca396226baaedbdc9259baa7bd85f24e94f9df3
-SHA256: 25db2e67ab8a2554d189ec31f97f900b0c847675f60c541c6f265b28d645874f
-
 Package: zellij
 Version: 0.46.1-1+noble
 Architecture: amd64
@@ -1258,4 +1239,23 @@ Size: 124315428
 MD5sum: dabac9439e313d492b0d61d81c2befcf
 SHA1: a0534331eba53ce5a29a01820e1a921381829a5d
 SHA256: 582080535b99f22fb108b70d7d997493130cd88b9c056fbb6b0d8055f3cdeaad
+
+Package: dbeaver-ce
+Version: 26.3.0-1+noble
+Architecture: amd64
+Section: devel
+Priority: extra
+Replaces: dbeaver-ce, dbeaver
+Installed-Size: 213224
+Maintainer: omakasui <packages@omakasui.org>
+Homepage: https://dbeaver.io/
+Description: DBeaver Community
+ Universal Database Manager and SQL Client
+Conflicts: dbeaver-ce, dbeaver
+Provides: dbeaver-ce
+Filename: pool/dbeaver-26.3.0/dbeaver-ce_26.3.0-1+noble_amd64.deb
+Size: 117707384
+MD5sum: 5bd08bc387f5cbf0bc9099565acd93fe
+SHA1: b142bcf19dc3f6a3196d40484451597a62ad826c
+SHA256: 49e473aad8d05090f69cc7b4ab990a977fffd937cc7abc3760b90c4bbb05e3b4
 

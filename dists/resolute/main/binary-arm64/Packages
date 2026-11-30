@@ -1175,25 +1175,6 @@ MD5sum: 8f77234fb25b9443870bd06f57b1e98a
 SHA1: bd211571dd2d2646c953725c83bea67a75705b67
 SHA256: f731eaad60775de9f1a1e80fa16cbc70e6b85d9b66d89f28140d9a71fdb12074
 
-Package: dbeaver-ce
-Version: 26.2.5.2-1+resolute
-Architecture: arm64
-Section: devel
-Priority: extra
-Replaces: dbeaver-ce, dbeaver
-Installed-Size: 210456
-Maintainer: omakasui <packages@omakasui.org>
-Homepage: https://dbeaver.io/
-Description: DBeaver Community
- Universal Database Manager and SQL Client
-Conflicts: dbeaver-ce, dbeaver
-Provides: dbeaver-ce
-Filename: pool/dbeaver-26.2.5.2/dbeaver-ce_26.2.5.2-1+resolute_arm64.deb
-Size: 115547502
-MD5sum: f5696dde4a6b8fd7807ff5c61abe8bbb
-SHA1: 8a8ea61189614b70ebd4cbb974eee93c2e92152c
-SHA256: ed6e751af89193d94efbc4a9a3d8b82c7aa9505e481ecaabd05b2d57c3feb19d
-
 Package: bitwarden-cli
 Version: 2026.11.1-1+resolute
 Architecture: arm64
@@ -1281,4 +1262,23 @@ Size: 114299334
 MD5sum: 9692442e0ef690a32c08d7dc2e43f68f
 SHA1: 462577d7efb1799f42177266b40e331f80dacd26
 SHA256: b37df8b65fe096148d085ced61b1f2a39b11fa8383b35887e22a5d68fda51afe
+
+Package: dbeaver-ce
+Version: 26.3.0-1+resolute
+Architecture: arm64
+Section: devel
+Priority: extra
+Replaces: dbeaver-ce, dbeaver
+Installed-Size: 212240
+Maintainer: omakasui <packages@omakasui.org>
+Homepage: https://dbeaver.io/
+Description: DBeaver Community
+ Universal Database Manager and SQL Client
+Conflicts: dbeaver-ce, dbeaver
+Provides: dbeaver-ce
+Filename: pool/dbeaver-26.3.0/dbeaver-ce_26.3.0-1+resolute_arm64.deb
+Size: 117017130
+MD5sum: cd7576315dcac96f3a215cff16686b14
+SHA1: 91907bfa34589a69162f76900113bd4059bb48da
+SHA256: 07ef152a259fcb3f59a0e6ac55f9cf785bc48e0b9bf4140e8650ab3c6e0039b1
 
