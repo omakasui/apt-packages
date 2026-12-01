@@ -1147,25 +1147,6 @@ MD5sum: b1f6fa251caf8e1d758fb15632d972e0
 SHA1: 9c74be58afcc4c8578fbc7e7ba88660e4d34e407
 SHA256: 0c1def31b431608d826d2792efb2d5a77444b3867d201d45167426017cf6925f
 
-Package: glab
-Version: 1.133.0-1+noble
-Architecture: arm64
-Section: 
-Priority: optional
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 51824
-Depends: git
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-Conflicts: glab
-Replaces: glab
-Provides: glab
-Filename: pool/glab-1.133.0/glab_1.133.0-1+noble_arm64.deb
-Size: 14345852
-MD5sum: d4e51fdbd01336a0652b75c0e15f8555
-SHA1: 0f00defe62f9401cc779b818f8a7e407cb75cd56
-SHA256: e291bd7d729c4e4a42063bb059b8891d86a4934ea3b65ecdc4f2c40782cb3e99
-
 Package: gh
 Version: 2.106.0-1+noble
 Architecture: arm64
@@ -1238,4 +1219,23 @@ Size: 117017408
 MD5sum: 10698a44be48bdd2499bb3e9cdc77d56
 SHA1: c90a7b682909518a05d3503ca7f71f97a6ba54af
 SHA256: fb6bd6b16a035a1df63adc539daf1e83eb291960bec35b42d9d9ca4a951acca9
+
+Package: glab
+Version: 1.134.0-1+noble
+Architecture: arm64
+Section: 
+Priority: optional
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 53184
+Depends: git
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+Conflicts: glab
+Replaces: glab
+Provides: glab
+Filename: pool/glab-1.134.0/glab_1.134.0-1+noble_arm64.deb
+Size: 14800874
+MD5sum: 9c1767c9e073520dfa70ced24504fc1a
+SHA1: 673013f4b63547d8dc80aa1d18e7d18656558070
+SHA256: 01abb032d2360ce7f6fa4054db00cff68f0b84393d7a8ec9486e918ec368aace
 

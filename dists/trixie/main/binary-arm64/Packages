@@ -1286,25 +1286,6 @@ MD5sum: ad20f3b32dc0f567aea4cd7248337d7b
 SHA1: 8063c3cf40e879ccfa7536399f659b52671982d6
 SHA256: 3869ae3115f0101a07928990632fca4a40f5e76108815da09835b803ebf65126
 
-Package: glab
-Version: 1.133.0-1+trixie
-Architecture: arm64
-Section: 
-Priority: optional
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 51824
-Depends: git
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-Conflicts: glab
-Replaces: glab
-Provides: glab
-Filename: pool/glab-1.133.0/glab_1.133.0-1+trixie_arm64.deb
-Size: 14345864
-MD5sum: 3526a2e7a692efd7346604c4702c02c3
-SHA1: 0e406e38fa3bc591b5fa59ac9a2581fb5c2d64cd
-SHA256: 36a7226005f951d8894843af5d5cd2873061a5ad294a0c2a0bc633ab7c20de25
-
 Package: gh
 Version: 2.106.0-1+trixie
 Architecture: arm64
@@ -1377,4 +1358,23 @@ Size: 117017486
 MD5sum: b98c7a056fe20558264941cb387e9196
 SHA1: b26aea54a53c0720c8c3c8f364878c05f55e8a9a
 SHA256: bbb031deeba57ee3eb3ccfb3a8e6a47fef709848873bc6581c6fb711f092c905
+
+Package: glab
+Version: 1.134.0-1+trixie
+Architecture: arm64
+Section: 
+Priority: optional
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 53184
+Depends: git
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+Conflicts: glab
+Replaces: glab
+Provides: glab
+Filename: pool/glab-1.134.0/glab_1.134.0-1+trixie_arm64.deb
+Size: 14800964
+MD5sum: 042ddeb13838430aa572c7f5d5b070fc
+SHA1: 905f84e884d9be9831b2f739a972b0170b6a13f9
+SHA256: fa5a136eead3c6bc377d5b902bd0241287938f02c285037bf5433b9d6b97ebfb
 
