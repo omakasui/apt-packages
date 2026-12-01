@@ -858,26 +858,6 @@ MD5sum: 00c54773b5177c524eb249a55275781c
 SHA1: 89ca30abd5992cd7423d9b15063162e9d007b4b1
 SHA256: 62d1ececaae8ae53073a28e75d84ff38347133bb6178f973835c8455525b6ec7
 
-Package: nvim
-Version: 0.12.6-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41060
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
-Conflicts: neovim
-Replaces: neovim
-Provides: neovim
-Section: editors
-Priority: optional
-Homepage: https://github.com/neovim/neovim
-Description: Neovim - hyperextensible Vim-based text editor.
- Conflicts with and replaces the distro neovim package.
-Filename: pool/nvim-0.12.6/nvim_0.12.6-1+noble_arm64.deb
-Size: 9032738
-MD5sum: a9d5d7292c5863753d25bae073b54412
-SHA1: e0afaf42e8b35694ec364ff21fe50350bd0e51de
-SHA256: 647638043cebe7524a454f122eaccd767d9cbe4d44121e021ff9ac0bd6b696b6
-
 Package: starship
 Version: 1.27.0-1+noble
 Architecture: arm64
@@ -1238,4 +1218,24 @@ Size: 14800874
 MD5sum: 9c1767c9e073520dfa70ced24504fc1a
 SHA1: 673013f4b63547d8dc80aa1d18e7d18656558070
 SHA256: 01abb032d2360ce7f6fa4054db00cff68f0b84393d7a8ec9486e918ec368aace
+
+Package: nvim
+Version: 0.12.7-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41056
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Conflicts: neovim
+Replaces: neovim
+Provides: neovim
+Section: editors
+Priority: optional
+Homepage: https://github.com/neovim/neovim
+Description: Neovim - hyperextensible Vim-based text editor.
+ Conflicts with and replaces the distro neovim package.
+Filename: pool/nvim-0.12.7/nvim_0.12.7-1+noble_arm64.deb
+Size: 9012696
+MD5sum: cbaa170cb45933353b5745a62f2a392b
+SHA1: 30135b3fc4016e85f5584bc9052df62a4a98e175
+SHA256: beaf67d196d3214f74052e39e12fe48d90c0b93d05fe37fe592dfad04d1e7457
 
