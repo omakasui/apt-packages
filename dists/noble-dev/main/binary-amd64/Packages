@@ -970,23 +970,6 @@ MD5sum: 20d512e00422fff4b80ad883897c4a16
 SHA1: 0145be6af192413d3a492df012cbd0d1df6d835a
 SHA256: 826a1b2a06eaf34503b23e76bf5d9e76049873db24ef8bee74d92418da00e978
 
-Package: lazygit
-Version: 0.66.3-1+noble
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 20160
-Depends: git
-Section: vcs
-Priority: optional
-Homepage: https://github.com/jesseduffield/lazygit
-Description: Simple terminal UI for git commands.
- Provides a keyboard-driven git interface inside any terminal.
-Filename: pool/lazygit-0.66.3/lazygit_0.66.3-1+noble_amd64.deb
-Size: 5872668
-MD5sum: 52a3a5f351d157ad314b8e9f331f09ca
-SHA1: ae4e59db7ab0b37cc78eb1ff07ce0407facb1a79
-SHA256: 86a604bd466c7ac58d6fb40ae60b0e23f58744f9ae9ed23d3528ac7d07349f80
-
 Package: cliamp
 Version: 2.4.1-1+noble
 Architecture: amd64
@@ -1258,4 +1241,21 @@ Size: 9086256
 MD5sum: 5a70020d5e0f43406383ca9ceb7f74c0
 SHA1: fc7f8d0b198f3832206084a1f8769909c36ba47d
 SHA256: 0863d35dee3dc5473c91aa88744b2ebec85304dc528f42b10e6d2eab708999de
+
+Package: lazygit
+Version: 0.67.0-1+noble
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 20668
+Depends: git
+Section: vcs
+Priority: optional
+Homepage: https://github.com/jesseduffield/lazygit
+Description: Simple terminal UI for git commands.
+ Provides a keyboard-driven git interface inside any terminal.
+Filename: pool/lazygit-0.67.0/lazygit_0.67.0-1+noble_amd64.deb
+Size: 6024226
+MD5sum: c1b9ab1a847300c7e47d3cdeec6df5e4
+SHA1: 35ede183fb7fe264c7adf64be950947fbda8bc23
+SHA256: 8d1165b6763d76a26dc8bb0692acfd99ff4e0f6f63b71b248e41dbfc08b7a846
 
