@@ -1013,21 +1013,22 @@ MD5sum: 8899a739e78a4d8eca9490ee3f25bf5b
 SHA1: 4c1c9f7b1b44abe8f3dd8253270e4fc5225c415e
 SHA256: 2ea86b6e76668354eb3c0c6bf01cc4a03fb667ceadf4dec095cc2164484f8b46
 
-Package: cliamp
-Version: 2.4.1-1+resolute
+Package: lazygit
+Version: 0.66.3-1+resolute
 Architecture: amd64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 71820
-Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
-Section: utils
+Installed-Size: 20160
+Depends: git
+Section: vcs
 Priority: optional
-Homepage: https://github.com/bjarneo/cliamp
-Description: Command-line audio player for Linux.
-Filename: pool/cliamp-2.4.1/cliamp_2.4.1-1+resolute_amd64.deb
-Size: 17224918
-MD5sum: f9c35d76aeb196845bcb617218729855
-SHA1: 271993d0c38bff1622c8b656f074b7d2cbf91c9e
-SHA256: 6357ae19727722f6594b5692135f77de796eb828537f57c2fe5f9c735b983ad0
+Homepage: https://github.com/jesseduffield/lazygit
+Description: Simple terminal UI for git commands.
+ Provides a keyboard-driven git interface inside any terminal.
+Filename: pool/lazygit-0.66.3/lazygit_0.66.3-1+resolute_amd64.deb
+Size: 5872616
+MD5sum: 1ffc85bb753463f1d4d728d0db466544
+SHA1: 42b153aa30bb0f603d8483bbfedb3a94ff6bf405
+SHA256: 856cceab3b02c9f035ee16ece3b7e83f05f556e6c12a9eb6c201e9367c703cbb
 
 Package: opencode
 Version: 1.19.6-1+resolute
@@ -1285,20 +1286,19 @@ MD5sum: 22d991926b3d2e510be43f2095bd5774
 SHA1: b58057809f04a777dacbb26f129a1258cd2c1d39
 SHA256: c8b9b09aec44a09892e8dfb37454f83b6835b34d89aeaf290b892719fb63a414
 
-Package: lazygit
-Version: 0.67.0-1+resolute
+Package: cliamp
+Version: 2.5.0-1+resolute
 Architecture: amd64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 20668
-Depends: git
-Section: vcs
+Installed-Size: 73308
+Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Section: utils
 Priority: optional
-Homepage: https://github.com/jesseduffield/lazygit
-Description: Simple terminal UI for git commands.
- Provides a keyboard-driven git interface inside any terminal.
-Filename: pool/lazygit-0.67.0/lazygit_0.67.0-1+resolute_amd64.deb
-Size: 6024192
-MD5sum: 9654636edec52ed4fba9a0772c8cd401
-SHA1: 8362557ef30b2e51859f6d01d320fa95c6351c3b
-SHA256: 2fa70666835f16de8d0dc219e245cb50f094d84ef3a17964d0a82ab82b697bfc
+Homepage: https://github.com/bjarneo/cliamp
+Description: Command-line audio player for Linux.
+Filename: pool/cliamp-2.5.0/cliamp_2.5.0-1+resolute_amd64.deb
+Size: 17657400
+MD5sum: 60aa09a056067562ac5962f288e9752d
+SHA1: 7c4debd71f7faf5dcd9188f48c27b06f699c0614
+SHA256: 6f37d0ea9aadba8746b761da824b2254341a0ecc725f0ceb236bbce2b8675556
 

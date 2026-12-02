@@ -1109,21 +1109,22 @@ MD5sum: 0d3107d592ac85e9586c9ebffb7b09c2
 SHA1: 87293331a6b1f4f535af5423704519ed71193d4c
 SHA256: 2f96c760367dd2110fbdb87ef7b557e2d0ea2f6ff8035c2cd1811d2289fed5f9
 
-Package: cliamp
-Version: 2.4.1-1+trixie
+Package: lazygit
+Version: 0.66.3-1+trixie
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 68064
-Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
-Section: utils
+Installed-Size: 18896
+Depends: git
+Section: vcs
 Priority: optional
-Homepage: https://github.com/bjarneo/cliamp
-Description: Command-line audio player for Linux.
-Filename: pool/cliamp-2.4.1/cliamp_2.4.1-1+trixie_arm64.deb
-Size: 15552666
-MD5sum: a27ad84254133c8eac3df927269ed4e0
-SHA1: 78a4fbdcd2a000400a80788e1704b6a45ca43473
-SHA256: 4fbdb1a60ac59c534f51f64b40521a0a9235000a9b32770fc17a4b65250f7214
+Homepage: https://github.com/jesseduffield/lazygit
+Description: Simple terminal UI for git commands.
+ Provides a keyboard-driven git interface inside any terminal.
+Filename: pool/lazygit-0.66.3/lazygit_0.66.3-1+trixie_arm64.deb
+Size: 5239206
+MD5sum: 2701da1786422dbe862f6696decae385
+SHA1: 07245a5c8de2e2970f6b5949ad3ca3ddacbccfea
+SHA256: d59ed1705e5a88fd1c9cb76b0e3e5371c1aefb31d7f17e7ee685adbf6fe6df5d
 
 Package: opencode
 Version: 1.19.6-1+trixie
@@ -1361,20 +1362,19 @@ MD5sum: cdb6586b76876e07f841a9c1eb79e19f
 SHA1: 8a978c29f28e70873815b55d7712d1196e4ba47b
 SHA256: 5525ec9206251348f3a14fca1d54f6186f10521c0acc327ffaae7e8495330fb4
 
-Package: lazygit
-Version: 0.67.0-1+trixie
+Package: cliamp
+Version: 2.5.0-1+trixie
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 19408
-Depends: git
-Section: vcs
+Installed-Size: 69412
+Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Section: utils
 Priority: optional
-Homepage: https://github.com/jesseduffield/lazygit
-Description: Simple terminal UI for git commands.
- Provides a keyboard-driven git interface inside any terminal.
-Filename: pool/lazygit-0.67.0/lazygit_0.67.0-1+trixie_arm64.deb
-Size: 5378574
-MD5sum: 2178edb22d165cec36d6d6b3ae3db33b
-SHA1: e1702826cd0be41a26eefe740b4d274a6065d933
-SHA256: 5d66090efa2f3e80210e9dec89fc975b4ac55234145fce124378c5d7b697ceed
+Homepage: https://github.com/bjarneo/cliamp
+Description: Command-line audio player for Linux.
+Filename: pool/cliamp-2.5.0/cliamp_2.5.0-1+trixie_arm64.deb
+Size: 15940694
+MD5sum: ff1dde53730443dbfd81e9b876cff26a
+SHA1: 2e29b7c4bdee449168fe545676a9d7dfa869fd9e
+SHA256: 7139949b5847aaa5caf3fbacec14e8383a33ff6e69a7c89b9ce8c7d6a7057dc2
 
