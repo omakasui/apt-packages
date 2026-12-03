@@ -1257,6 +1257,23 @@ MD5sum: 9efd1c71b02c588a68c8fbe269623733
 SHA1: 2c6f13ce97fe36b8ae3d82008cf1df229ff1f622
 SHA256: 981a749e6b23e47baa67ca998197c90b97c940ebb1892685536c43d82d8494bf
 
+Package: zed
+Version: 1.30.2-1+trixie
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 234316
+Section: editors
+Priority: optional
+Homepage: https://zed.dev
+Description: High-performance, collaborative code editor built in Rust.
+ Installed to /opt/zed.app with a symlink at /usr/bin/zed.
+ Features AI integration, real-time collaboration, and fast startup.
+Filename: pool/zed-1.30.2/zed_1.30.2-1+trixie_amd64.deb
+Size: 70439392
+MD5sum: ff9aa5069e2991639c1c31aeae66eccc
+SHA1: 0fc24c90354ed7d67f77d842c5e55c65ee5ff4ea
+SHA256: f0d0f8fdb4b2adfeb17e5dfe9a456d5453d1e2f382d54288c8009662d77716a9
+
 Package: fastfetch
 Version: 2.72.0-1+trixie
 Architecture: amd64
@@ -1310,25 +1327,6 @@ MD5sum: 4e3d22f79c1fab5f23d16b2c7e6eaa7e
 SHA1: 9fe3733e2da98a038e61b275fc332d4524f2d707
 SHA256: 1f14dc285c42cfaa8181f4799ac947504f26a91bc9b4661d5f31d4c13d4ef531
 
-Package: glab
-Version: 1.134.0-1+trixie
-Architecture: amd64
-Section: 
-Priority: optional
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 57148
-Depends: git
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-Conflicts: glab
-Replaces: glab
-Provides: glab
-Filename: pool/glab-1.134.0/glab_1.134.0-1+trixie_amd64.deb
-Size: 16487460
-MD5sum: ac6ab24896121ce3faa0a95be73aed2e
-SHA1: 601788e2be05a37338cac613efa912ab1e32bec7
-SHA256: 7a1a96f61504f5c8df1b1c6bc0ecc42ebf381621a78a9e0ab1ebe184a3e77b8d
-
 Package: nvim
 Version: 0.12.7-1+trixie
 Architecture: amd64
@@ -1381,20 +1379,22 @@ MD5sum: 4f3a68e95a7f77825b8f932798a61d5f
 SHA1: a3bbe15c1df5db22db9f811cd95643ce6d6fd5ab
 SHA256: 1286c11aa3125505fa5e1d005f4c99d60c17df981e93779de575e6924821b8ac
 
-Package: zed
-Version: 1.31.0-1+trixie
+Package: glab
+Version: 1.135.0-1+trixie
 Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 241208
-Section: editors
+Section: 
 Priority: optional
-Homepage: https://zed.dev
-Description: High-performance, collaborative code editor built in Rust.
- Installed to /opt/zed.app with a symlink at /usr/bin/zed.
- Features AI integration, real-time collaboration, and fast startup.
-Filename: pool/zed-1.31.0/zed_1.31.0-1+trixie_amd64.deb
-Size: 72724146
-MD5sum: efb247f2c0eaef5323aa968dd73d601c
-SHA1: fcfc84408f574c5b24c2c6ea8fd3ea0be9507238
-SHA256: dacf7bea140961d28c24615161dced9e9d4806ba18df650c5a83aeefe830c117
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 57280
+Depends: git
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+Conflicts: glab
+Replaces: glab
+Provides: glab
+Filename: pool/glab-1.135.0/glab_1.135.0-1+trixie_amd64.deb
+Size: 16530518
+MD5sum: 88bb8d635cd6d2a351b2f2e73fe4ec02
+SHA1: c8431784b69d1c540108043c77db59447cf873c2
+SHA256: 74e9569805491ad2b2c09e8e8bde3cff09d26dd6702a9178aa6def566469de9e
 

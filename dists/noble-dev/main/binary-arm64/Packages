@@ -1098,6 +1098,23 @@ MD5sum: d7fa2f3129e68fd75b5334114a7a49b8
 SHA1: 6b402ecf85852eca18527bdc1ec06599cb9fe035
 SHA256: ae3466188c2d9df18e89a7ec505c33d9026adbacf5633c7055d2bda0816ae509
 
+Package: zed
+Version: 1.30.2-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 192656
+Section: editors
+Priority: optional
+Homepage: https://zed.dev
+Description: High-performance, collaborative code editor built in Rust.
+ Installed to /opt/zed.app with a symlink at /usr/bin/zed.
+ Features AI integration, real-time collaboration, and fast startup.
+Filename: pool/zed-1.30.2/zed_1.30.2-1+noble_arm64.deb
+Size: 67965412
+MD5sum: 44b6fd6694c227f5ba9dc4b6152ed0c5
+SHA1: 20c47311c7184cb7476bb7effc28ae00ce1263b1
+SHA256: 6f9c2331684849bac5b00af185c6cdd8f20900b95e76ec032dfff5919eee4a14
+
 Package: fastfetch
 Version: 2.72.0-1+noble
 Architecture: arm64
@@ -1151,25 +1168,6 @@ MD5sum: 10698a44be48bdd2499bb3e9cdc77d56
 SHA1: c90a7b682909518a05d3503ca7f71f97a6ba54af
 SHA256: fb6bd6b16a035a1df63adc539daf1e83eb291960bec35b42d9d9ca4a951acca9
 
-Package: glab
-Version: 1.134.0-1+noble
-Architecture: arm64
-Section: 
-Priority: optional
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 53184
-Depends: git
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-Conflicts: glab
-Replaces: glab
-Provides: glab
-Filename: pool/glab-1.134.0/glab_1.134.0-1+noble_arm64.deb
-Size: 14800874
-MD5sum: 9c1767c9e073520dfa70ced24504fc1a
-SHA1: 673013f4b63547d8dc80aa1d18e7d18656558070
-SHA256: 01abb032d2360ce7f6fa4054db00cff68f0b84393d7a8ec9486e918ec368aace
-
 Package: nvim
 Version: 0.12.7-1+noble
 Architecture: arm64
@@ -1222,20 +1220,22 @@ MD5sum: e2fc635f7e9115b561fa776b17a6862c
 SHA1: 45fab4a7799c6c6063ec594c836fb70f17ab095c
 SHA256: bea2634264b2e0473fac74d912bb38ae7d26f0b29aed525cca7d4fe70ec3df1e
 
-Package: zed
-Version: 1.31.0-1+noble
+Package: glab
+Version: 1.135.0-1+noble
 Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 198416
-Section: editors
+Section: 
 Priority: optional
-Homepage: https://zed.dev
-Description: High-performance, collaborative code editor built in Rust.
- Installed to /opt/zed.app with a symlink at /usr/bin/zed.
- Features AI integration, real-time collaboration, and fast startup.
-Filename: pool/zed-1.31.0/zed_1.31.0-1+noble_arm64.deb
-Size: 69812280
-MD5sum: 874109d9d06c79fd5960214509f903b4
-SHA1: 2b91c9a6e0ea8e408ff7a330cca29497d9f4b180
-SHA256: 791694d43f8b9ebded2dc147a63ed2f92890ed038456d881d4424091575ce14e
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 53252
+Depends: git
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+Conflicts: glab
+Replaces: glab
+Provides: glab
+Filename: pool/glab-1.135.0/glab_1.135.0-1+noble_arm64.deb
+Size: 14839628
+MD5sum: fdd01ddfa947d41cb094f1f45091a94c
+SHA1: dd75a369795482b01856767306788d39cc6c6441
+SHA256: 7f035be777103ed34f33bdd2c0cc779339bfcd06faad193e25b5b4ef17597bae
 
