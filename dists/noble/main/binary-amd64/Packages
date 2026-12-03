@@ -1134,23 +1134,6 @@ MD5sum: a5912d5b7f42d0808efefb893aba03f6
 SHA1: 31f9746116ec6b477e9a81a12803f35ff2df196c
 SHA256: 449828a6be84d0dc7e2d242aece761aeb5d179a613d5a89716ec5c9a7d65fc1f
 
-Package: zed
-Version: 1.30.2-1+noble
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 234316
-Section: editors
-Priority: optional
-Homepage: https://zed.dev
-Description: High-performance, collaborative code editor built in Rust.
- Installed to /opt/zed.app with a symlink at /usr/bin/zed.
- Features AI integration, real-time collaboration, and fast startup.
-Filename: pool/zed-1.30.2/zed_1.30.2-1+noble_amd64.deb
-Size: 70439438
-MD5sum: a3ae4101a7b5f25ac73e217246357868
-SHA1: f1b13af08dfc670ef5d99b62f076ba25712fc41d
-SHA256: 64fac3f5290593adcf6cd0a425899f984c887d5f7038c659dc1a8744cc93faf2
-
 Package: fastfetch
 Version: 2.72.0-1+noble
 Architecture: amd64
@@ -1258,4 +1241,21 @@ Size: 17657336
 MD5sum: cea2a73b090503d9c3d7403b02c23d18
 SHA1: 9a768c689c9ddd608e50f5deb24bf2136bb439b6
 SHA256: 3e478ae504bad48ff85109007cf7a025887d0ee723df232256d6fc2d8be217cb
+
+Package: zed
+Version: 1.31.0-1+noble
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 241208
+Section: editors
+Priority: optional
+Homepage: https://zed.dev
+Description: High-performance, collaborative code editor built in Rust.
+ Installed to /opt/zed.app with a symlink at /usr/bin/zed.
+ Features AI integration, real-time collaboration, and fast startup.
+Filename: pool/zed-1.31.0/zed_1.31.0-1+noble_amd64.deb
+Size: 72723918
+MD5sum: 7787b79b03f17ba2677b5b7fd8f1f406
+SHA1: e0cc111fbb412e056c524c48dc2491ef3fa61c08
+SHA256: 33336ca65ec57f976d55d9d456cb24d42bf649f59c996f2f3644694e73b3b0dc
 
