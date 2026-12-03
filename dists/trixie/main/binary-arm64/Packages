@@ -33,25 +33,6 @@ MD5sum: 13b845983517d192dc8f8f93b77ef63b
 SHA1: 52101ef210ec9df7288b57a7ad686fbf6c680c8f
 SHA256: 7122f55dcec30b81deba3c5f7185ff2228a676a92f00c37c272fb2e9cb8d5962
 
-Package: btop
-Version: 1.4.7-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 2148
-Conflicts: btop
-Replaces: btop
-Provides: btop
-Section: utils
-Priority: optional
-Homepage: https://github.com/aristocratos/btop
-Description: Resource monitor showing usage and stats for processor, memory, disks, network and processes.
- Statically linked musl binary with GPU support.
-Filename: pool/btop-1.4.7/btop_1.4.7-1+trixie_arm64.deb
-Size: 765388
-MD5sum: d0527a154d6b26c8b30c73b30a522698
-SHA1: 1aa7bd689d6845bea88170e55c46285634a5c4f0
-SHA256: 960e374b2fffa78074b50742f5c914f189a8668898ae5fb24c1ffdbca33fd37e
-
 Package: elephant-all
 Version: 2.21.0-1+trixie
 Architecture: all
@@ -132,21 +113,6 @@ Size: 29418486
 MD5sum: 5a007ea6faa95eed121b0339a5f47149
 SHA1: 01ee678990ca94b13619382bd673888ce5bfe47d
 SHA256: b7a1d42cb1bcab885539f84b59f59c710153adcdd617f0b6ecb6ac37ea913d94
-
-Package: starship
-Version: 1.26.0-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 10284
-Section: shells
-Priority: optional
-Homepage: https://starship.rs
-Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
-Filename: pool/starship-1.26.0/starship_1.26.0-1+trixie_arm64.deb
-Size: 3678380
-MD5sum: 49f69ebb4432a27278e63db8a5e88ba2
-SHA1: ddc79b7ddfb42e9fe810d37aea8a9541920489d2
-SHA256: ad193b131dc97d6854fc1aab0632c40680008f30abaa2e6c0340ecf8d4437d8f
 
 Package: ufw-docker
 Version: 251123-1+trixie
@@ -319,26 +285,6 @@ MD5sum: 70b261d42aab75cd8e017e0cdb3054e1
 SHA1: f36968e3313a512e5a93476eea10119f0487247a
 SHA256: 7b28e19182d8f231c4612ff5d3977e5a51284448279870a9018a12c50e7b3bfd
 
-Package: xdg-terminal-exec
-Version: 0.14.3-1+trixie
-Architecture: all
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 88
-Depends: bash
-Conflicts: xdg-terminal-exec
-Replaces: xdg-terminal-exec
-Section: utils
-Priority: optional
-Homepage: https://github.com/Vladimir-csp/xdg-terminal-exec
-Description: Shell-based implementation of the XDG Default Terminal Execution Specification.
- Launches the user's preferred terminal emulator, selected via desktop entries
- and configuration files in the XDG hierarchy.
-Filename: pool/xdg-terminal-exec-0.14.3/xdg-terminal-exec_0.14.3-1+trixie_all.deb
-Size: 15056
-MD5sum: f59f3eed119164ff17e316bbcc049877
-SHA1: 1f524a416f21ae4b4d6026b9673c669e04f97299
-SHA256: e2ec237bb7864da7e1c4f34f8a3348218af8274e6f7b027a13fc5024d43d6e11
-
 Package: fonts-cascadia-mono-nf
 Version: 3.5.0-1+trixie
 Architecture: all
@@ -374,22 +320,6 @@ Size: 24444944
 MD5sum: 5318065ae9944ea9d9833fbadebfc53c
 SHA1: 48e979378e7d0a49e4460d213b503cf3c1f61b9a
 SHA256: b450931275fededf778018b035ed5edd76e547531613ce401f15fcd1b533f3ed
-
-Package: zellij
-Version: 0.45.1-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 44904
-Section: utils
-Priority: optional
-Homepage: https://zellij.dev
-Description: A terminal workspace with batteries included.
- Provides layouts, sessions, plugins and a scripting API.
-Filename: pool/zellij-0.45.1/zellij_0.45.1-1+trixie_arm64.deb
-Size: 11309828
-MD5sum: 1f41849bc2cc1e18705c05e3eb9b94de
-SHA1: 3d5e9e8390943543ed90e0c9d4eda4434eea3dc6
-SHA256: 27a3a6f044578664557ec4be8142da23d25a6c21e7591d103ff10484d2f67d29
 
 Package: libgtk4-layer-shell0
 Version: 1.1.0-1+trixie
@@ -431,47 +361,6 @@ MD5sum: 49bbac7bc42d10488a19eda6ee58eb57
 SHA1: 602dfbe316be7eaa3710dfe4413fa2eda224f829
 SHA256: 278e77e91c71e1f60ef20d48e652ab5d1c140b7e3f7400d45a9b3440dba705ae
 
-Package: nvim
-Version: 0.12.5-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41056
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
-Conflicts: neovim
-Replaces: neovim
-Provides: neovim
-Section: editors
-Priority: optional
-Homepage: https://github.com/neovim/neovim
-Description: Neovim - hyperextensible Vim-based text editor.
- Conflicts with and replaces the distro neovim package.
-Filename: pool/nvim-0.12.5/nvim_0.12.5-1+trixie_arm64.deb
-Size: 9036340
-MD5sum: fa5faa3c2eb5f5c0ea832207690c4d3f
-SHA1: 01d150621e31e19ceb5d74f0ff3c73bea7eae954
-SHA256: af3005ad6710d0230013cfb8ada1917aa3eff2c3148fc1653f850e6fd94a6789
-
-Package: tmux
-Version: 3.7c-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 1556
-Depends: libc6 (>= 2.38), libtinfo6 (>= 6.5)
-Conflicts: tmux
-Replaces: tmux
-Provides: tmux
-Section: admin
-Priority: optional
-Homepage: https://github.com/tmux/tmux
-Description: Terminal multiplexer.
- Allows creating multiple terminal sessions within a single window,
- with persistent sessions that survive disconnections.
-Filename: pool/tmux-3.7c/tmux_3.7c-1+trixie_arm64.deb
-Size: 533614
-MD5sum: 2f50aaf8c7383a6c4f9c1bf34bd1d44d
-SHA1: e63baffccb4b52b3714fe245a9bc224ddb804885
-SHA256: 6477c9c1cdfc378176b7e43cb3d632c4f69500ecedf635a5d93046e850748a59
-
 Package: alacritty
 Version: 0.17.0-1+trixie
 Architecture: arm64
@@ -490,59 +379,6 @@ Size: 9808018
 MD5sum: 5b0b67c52418a8165f9095127f1437b0
 SHA1: 6b63fb92b583ffc3d25f379f8e535a08b16561a6
 SHA256: ace825a00c6f5eae9539664a95bec1868dd459cae51395e3dcbcd6b5284ac4ed
-
-Package: ghostty
-Version: 1.3.1-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 34228
-Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.15.4), libgtk4-layer-shell0 (>= 1.1.0), libwayland-client0 (>= 1.9.91), libx11-6, libegl1, libgl1
-Section: x11
-Priority: optional
-Homepage: https://github.com/ghostty-org/ghostty
-Description: Fast, feature-rich, cross-platform terminal emulator.
- Uses platform-native UI and GPU acceleration.
-Filename: pool/ghostty-1.3.1/ghostty_1.3.1-1+trixie_arm64.deb
-Size: 18026526
-MD5sum: 880fb2c6762552ac0bc16d47a34d675b
-SHA1: 8d1027bf271c0263c86e11f881d0bb7bea435e49
-SHA256: 59a1a6f622a58b37cdd5eea3bffc507bbcd57ff4055e4f14de8b718e04161a67
-
-Package: libghostty-vt0
-Version: 1.3.1-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 3764
-Depends: libc6 (>= 2.34)
-Section: libs
-Priority: optional
-Homepage: https://github.com/ghostty-org/ghostty
-Description: Ghostty terminal VT library.
- Terminal emulation and escape sequence parsing extracted from Ghostty,
- usable on its own.
-Filename: pool/ghostty-1.3.1/libghostty-vt0_1.3.1-1+trixie_arm64.deb
-Size: 846472
-MD5sum: 5eac49743ab303a6e58b8c63ca3971c2
-SHA1: 1735571f87e06db3f8647967ae0a5b3ae6636c82
-SHA256: 55029304f1d28b81241194a552306d61c2e34d699d2e55cede792e820ab0c032
-
-Package: libghostty-vt-dev
-Version: 1.3.1-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 120
-Depends: libghostty-vt0 (= 1.3.1-1+trixie)
-Section: libdevel
-Priority: optional
-Homepage: https://github.com/ghostty-org/ghostty
-Description: Ghostty terminal VT library — development files.
- Headers, pkg-config metadata and the development symlink for
- libghostty-vt.
-Filename: pool/ghostty-1.3.1/libghostty-vt-dev_1.3.1-1+trixie_arm64.deb
-Size: 16604
-MD5sum: 42e3dabdf0586e604f995fc3d0bb1470
-SHA1: c002193ff0bf7862ba513baa67c5aaf8787a283d
-SHA256: 73abe1de642be3b88fac06a902e38835a3d4ea9296f8a6ea47a3915d4fa185a1
 
 Package: niri
 Version: 26.04-1+trixie
@@ -567,26 +403,6 @@ Size: 7712222
 MD5sum: 4e7badcc441cf13d5ba4aa6d80eec811
 SHA1: 799db80fa3561f156d61c2ead0090acfd12683ce
 SHA256: 6a94f253ebff93db21adb8bb2b03cef3159a52ad2c292bafd463ed866d41fd49
-
-Package: fzf
-Version: 0.74.4-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 5072
-Conflicts: fzf
-Replaces: fzf
-Provides: fzf
-Section: utils
-Priority: optional
-Homepage: https://junegunn.github.io/fzf/
-Description: A general-purpose command-line fuzzy finder.
- Interactive filter for files, command history, processes, git commits
- and more.
-Filename: pool/fzf-0.74.4/fzf_0.74.4-1+trixie_arm64.deb
-Size: 1718430
-MD5sum: b7ef2825b9c7c001c96849d8388721f5
-SHA1: 82ca0563e2d86a8208c15f9fe769bba0e0e9f531
-SHA256: 1ebf8178fabdddee5aa7345ddabd7c92f471bd9806b96bb06732f9b47732f959
 
 Package: gum
 Version: 2.0.2-1+trixie
@@ -621,23 +437,6 @@ Size: 1519502
 MD5sum: 2659dd806dab6fe8ee4bfbba0635b4d6
 SHA1: 08cfa3f30bb4a8b75448fff0dad6af57d2902afc
 SHA256: af0f0be89f2a80aedd0ff5f8313edd69a9ffdb49042c6c5d2ee267cd48d3ec45
-
-Package: walker
-Version: 2.17.1-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 8912
-Depends: libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libgtk4-layer-shell0 (>= 1.1.0), libpango-1.0-0 (>= 1.14.0), libpoppler-glib8t64 (>= 0.18.0), elephant
-Section: utils
-Priority: optional
-Homepage: https://github.com/abenz1267/walker
-Description: Multi-purpose application launcher for Wayland.
- Fast, highly customizable, GTK4-based.
-Filename: pool/walker-2.17.1/walker_2.17.1-1+trixie_arm64.deb
-Size: 2188140
-MD5sum: b8e073955207cede16f28e8d4b571730
-SHA1: aab41468d0a8717c7a9d6351e312813b7edf8a77
-SHA256: a58757cfc05006de3bb03d4827780baa2333a924a1fe645f9c3f37eddb2931d0
 
 Package: elephant
 Version: 2.22.1-1+trixie
@@ -1054,43 +853,6 @@ MD5sum: 25fd1a4dbe3f94399095664483cdd57b
 SHA1: ce2746d2696dc2b2a2ea8abe48cc4466e2e8e63a
 SHA256: 45b792d44e85ca1c63f29eb368cb6847e0c560c2ba9332244972ca479b0236c7
 
-Package: fastfetch
-Version: 2.69.0-1+trixie
-Architecture: arm64
-Depends: libc6 (>= 2.35)
-Description: Fast neofetch-like system information tool
- fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
-Homepage: https://github.com/fastfetch-cli/fastfetch
-Maintainer: omakasui <packages@omakasui.org>
-Priority: optional
-Section: devel
-Installed-Size: 19628
-Filename: pool/fastfetch-2.69.0/fastfetch_2.69.0-1+trixie_arm64.deb
-Size: 5455338
-MD5sum: 9ef2fe403a9050f0a65bc5c092da4f15
-SHA1: a67b2cb8361155ecf427d17956f6e29848b1e7d2
-SHA256: df8fb5554635e6cbaf3983e6443867b6b37fe7a936ebb7057d5d58bc6e8a6b9b
-
-Package: kitty
-Version: 0.49.2-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 158376
-Conflicts: kitty
-Replaces: kitty
-Provides: kitty
-Section: x11
-Priority: optional
-Homepage: https://sw.kovidgoyal.net/kitty/
-Description: GPU-accelerated terminal emulator with advanced features.
- Self-contained bundle installed to /opt/kitty. Includes kitten extensions,
- graphics protocol, and window splits.
-Filename: pool/kitty-0.49.2/kitty_0.49.2-1+trixie_arm64.deb
-Size: 49081250
-MD5sum: 984cb8b7708f0c9f79837f71676b9ef0
-SHA1: b8c2ca43a740c16b39e869478f1aba983e7bc275
-SHA256: 62852f37e4facd753a2d4ae19afdda0825cf7779f9a686a95766c9fb005bdff5
-
 Package: omakasui-archive-keyring
 Version: 1.2.1
 Architecture: all
@@ -1144,22 +906,58 @@ MD5sum: dd30679186473471c7855eef928733b7
 SHA1: c76129deb3c1187f37df5f2894c5a5020cf6bc28
 SHA256: a912c8cb067e4d8f5d34d1119d5e4ce4b41637c6b77d3f3639ac2f5b1787aee7
 
-Package: lazygit
-Version: 0.66.0-1+trixie
+Package: tmux
+Version: 3.8-1+trixie
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 18768
-Depends: git
-Section: vcs
+Installed-Size: 1768
+Depends: libc6 (>= 2.38), libtinfo6 (>= 6.5)
+Conflicts: tmux
+Replaces: tmux
+Provides: tmux
+Section: admin
 Priority: optional
-Homepage: https://github.com/jesseduffield/lazygit
-Description: Simple terminal UI for git commands.
- Provides a keyboard-driven git interface inside any terminal.
-Filename: pool/lazygit-0.66.0/lazygit_0.66.0-1+trixie_arm64.deb
-Size: 5156410
-MD5sum: 709162f74c857c373a4297babe3c88fd
-SHA1: 2608d5acf4a32dd265226582a3c3d83a5d2683ac
-SHA256: 0fedc0dcd01d4c18a91e56b3e4acb294b5c2a1a1d323ef2ecb793f1703f3e334
+Homepage: https://github.com/tmux/tmux
+Description: Terminal multiplexer.
+ Allows creating multiple terminal sessions within a single window,
+ with persistent sessions that survive disconnections.
+Filename: pool/tmux-3.8/tmux_3.8-1+trixie_arm64.deb
+Size: 609006
+MD5sum: 945901c57e10b8f2485db8c69b263871
+SHA1: d0ed3aac8aa38727c12fc96447b8b2269ee45b48
+SHA256: ccc67e3f19104b7d56dea7453b7a977c7cf122e1cbe4a3a9633917224504d7ab
+
+Package: walker
+Version: 2.17.2-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 8924
+Depends: libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libgtk4-layer-shell0 (>= 1.1.0), libpango-1.0-0 (>= 1.14.0), libpoppler-glib8t64 (>= 0.18.0), elephant
+Section: utils
+Priority: optional
+Homepage: https://github.com/abenz1267/walker
+Description: Multi-purpose application launcher for Wayland.
+ Fast, highly customizable, GTK4-based.
+Filename: pool/walker-2.17.2/walker_2.17.2-1+trixie_arm64.deb
+Size: 2187062
+MD5sum: b046688410117b7cb5b6506261faf623
+SHA1: 1be8baf4fccd931e11902d3b5cdcd6a183aea423
+SHA256: 9c481998d38aec9a87541111b6fe88538626fb98fb304657249c9a25968869cd
+
+Package: starship
+Version: 1.27.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 10320
+Section: shells
+Priority: optional
+Homepage: https://starship.rs
+Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
+Filename: pool/starship-1.27.0/starship_1.27.0-1+trixie_arm64.deb
+Size: 3661892
+MD5sum: 33b5cda14196a5ed022cd28a62d1b44e
+SHA1: 778b38c9dc4a46925d19704b1cb6125bae851862
+SHA256: 42b905e72b92b24d1b599ab72d741af249e60a1498f338bdfc8b48d55c2afbeb
 
 Package: forgejo-cli
 Version: 0.7.0-1+trixie
@@ -1182,25 +980,97 @@ MD5sum: 2b1ff8ede6d551182a86139d52ad20b5
 SHA1: 2c9c6435c1a9e193477aa163456b676428d88427
 SHA256: 508cbcae05fd2215d7d4362ed8a28e2fde24ab1e70a76faa2de599015ef3791b
 
-Package: dust
-Version: 1.2.6-1+trixie
+Package: btop
+Version: 1.4.8-1+trixie
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 2480
-Conflicts: du-dust
-Replaces: du-dust
-Provides: du-dust
+Installed-Size: 2072
+Conflicts: btop
+Replaces: btop
+Provides: btop
 Section: utils
 Priority: optional
-Homepage: https://github.com/bootandy/dust
-Description: A more intuitive version of du.
- Gives an instant overview of which directories are using disk space,
- without requiring sort or head.
-Filename: pool/dust-1.2.6/dust_1.2.6-1+trixie_arm64.deb
-Size: 930120
-MD5sum: c57f49b507844588b94d5716f46b9153
-SHA1: 26fb424c3d6485a5e373aff05b9c494ca04df066
-SHA256: 9ae7c42c126801887346222c96990c8751731517c5674dc952f22eba1e1c772c
+Homepage: https://github.com/aristocratos/btop
+Description: Resource monitor showing usage and stats for processor, memory, disks, network and processes.
+ Statically linked musl binary with GPU support.
+Filename: pool/btop-1.4.8/btop_1.4.8-1+trixie_arm64.deb
+Size: 768888
+MD5sum: 86373bbec0dc9799179ce3c85411779b
+SHA1: cea8fe77c605f6d98c69eee248ca7e2dbd0fcf82
+SHA256: 414c47b32203b72c17009719e930a7722b18ded6863bee78c6ef2aca110e005b
+
+Package: ghostty
+Version: 1.4.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 59988
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.38), libegl1, libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.15.4), libgtk4-layer-shell0 (>= 1.1.0), libwayland-client0 (>= 1.20.0), libx11-6, libegl1, libgl1
+Section: x11
+Priority: optional
+Homepage: https://github.com/ghostty-org/ghostty
+Description: Fast, feature-rich, cross-platform terminal emulator.
+ Uses platform-native UI and GPU acceleration.
+Filename: pool/ghostty-1.4.0/ghostty_1.4.0-1+trixie_arm64.deb
+Size: 22598872
+MD5sum: 9aac747629861c4c42bd5f407c216b92
+SHA1: 494e5f3972fb2a38a170fd471a8670ea606ca3ca
+SHA256: 6078c2cc482b6bf647a98d2f983a7a35692928b1752c6df0374233180715cd7d
+
+Package: libghostty-vt0
+Version: 1.4.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 11076
+Depends: libc6 (>= 2.36)
+Section: libs
+Priority: optional
+Homepage: https://github.com/ghostty-org/ghostty
+Description: Ghostty terminal VT library.
+ Terminal emulation and escape sequence parsing extracted from Ghostty,
+ usable on its own.
+Filename: pool/ghostty-1.4.0/libghostty-vt0_1.4.0-1+trixie_arm64.deb
+Size: 2541742
+MD5sum: 1f0f9b1e54798818ee2ca7ed4ce412fa
+SHA1: 0e44bccd677aa44191245af3b8cb336b05aff3d4
+SHA256: 171c090b03c44749700687a582dabdbc3a9e2c58b20f3369533dd72da1ab5e19
+
+Package: libghostty-vt-dev
+Version: 1.4.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 656
+Depends: libghostty-vt0 (= 1.4.0-1+trixie)
+Section: libdevel
+Priority: optional
+Homepage: https://github.com/ghostty-org/ghostty
+Description: Ghostty terminal VT library — development files.
+ Headers, pkg-config metadata and the development symlink for
+ libghostty-vt.
+Filename: pool/ghostty-1.4.0/libghostty-vt-dev_1.4.0-1+trixie_arm64.deb
+Size: 111898
+MD5sum: 355b0f64d45e5640f3e6f9fdf1b95f4b
+SHA1: df701df4e1be097233ef2995a43251781651a9f1
+SHA256: dc44ed2d478e8c0944d9266e0889c00061914f55fb091e3759fcb77d1628d847
+
+Package: xdg-terminal-exec
+Version: 0.14.4-1+trixie
+Architecture: all
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 88
+Depends: bash
+Conflicts: xdg-terminal-exec
+Replaces: xdg-terminal-exec
+Section: utils
+Priority: optional
+Homepage: https://github.com/Vladimir-csp/xdg-terminal-exec
+Description: Shell-based implementation of the XDG Default Terminal Execution Specification.
+ Launches the user's preferred terminal emulator, selected via desktop entries
+ and configuration files in the XDG hierarchy.
+Filename: pool/xdg-terminal-exec-0.14.4/xdg-terminal-exec_0.14.4-1+trixie_all.deb
+Size: 15274
+MD5sum: ac7b4a4d4b26f3f120ccdef505827c1a
+SHA1: 8c551d776db6f6ec9146f944cba6ff134cc13ae3
+SHA256: 944a705967f7908edc989188d89ad0fa38cdfe1308f91a9efae8a64e76823fa7
 
 Package: obsidian
 Version: 1.15.0-1+trixie
@@ -1218,6 +1088,43 @@ Size: 103605198
 MD5sum: 174cc6e7fa5ecb432fbc80c001159499
 SHA1: 9b39bc7cc93cf2d3b9df0b80268082f85475db13
 SHA256: 607c2278689eaa008c628e10dc9fc5f26eeb57af3b3726ffdc898fbde13fd12a
+
+Package: fzf
+Version: 0.75.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 5136
+Conflicts: fzf
+Replaces: fzf
+Provides: fzf
+Section: utils
+Priority: optional
+Homepage: https://junegunn.github.io/fzf/
+Description: A general-purpose command-line fuzzy finder.
+ Interactive filter for files, command history, processes, git commits
+ and more.
+Filename: pool/fzf-0.75.0/fzf_0.75.0-1+trixie_arm64.deb
+Size: 1725478
+MD5sum: 0d3107d592ac85e9586c9ebffb7b09c2
+SHA1: 87293331a6b1f4f535af5423704519ed71193d4c
+SHA256: 2f96c760367dd2110fbdb87ef7b557e2d0ea2f6ff8035c2cd1811d2289fed5f9
+
+Package: lazygit
+Version: 0.66.3-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 18896
+Depends: git
+Section: vcs
+Priority: optional
+Homepage: https://github.com/jesseduffield/lazygit
+Description: Simple terminal UI for git commands.
+ Provides a keyboard-driven git interface inside any terminal.
+Filename: pool/lazygit-0.66.3/lazygit_0.66.3-1+trixie_arm64.deb
+Size: 5239206
+MD5sum: 2701da1786422dbe862f6696decae385
+SHA1: 07245a5c8de2e2970f6b5949ad3ca3ddacbccfea
+SHA256: d59ed1705e5a88fd1c9cb76b0e3e5371c1aefb31d7f17e7ee685adbf6fe6df5d
 
 Package: opencode
 Version: 1.19.6-1+trixie
@@ -1255,6 +1162,42 @@ MD5sum: 86c1dad6d98c76daa9c7edf1a6bc4a57
 SHA1: 5b821da7644fe9f7069fa0f34c19c768e3420533
 SHA256: f1973644372421022f3e8eed944d1e237026b4b842591736c40df3d3f0313a9f
 
+Package: kitty
+Version: 0.51.1-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 161688
+Conflicts: kitty
+Replaces: kitty
+Provides: kitty
+Section: x11
+Priority: optional
+Homepage: https://sw.kovidgoyal.net/kitty/
+Description: GPU-accelerated terminal emulator with advanced features.
+ Self-contained bundle installed to /opt/kitty. Includes kitten extensions,
+ graphics protocol, and window splits.
+Filename: pool/kitty-0.51.1/kitty_0.51.1-1+trixie_arm64.deb
+Size: 50289068
+MD5sum: 90d555a2347800a1fcc3fbbfdc0be331
+SHA1: df8e928033f1b926e0241b04bc90efcc34532acb
+SHA256: f5191981d570554a639691e4f3ba43845cc22e2b43949d0ebf2131e4ede05468
+
+Package: zellij
+Version: 0.46.1-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 73440
+Section: utils
+Priority: optional
+Homepage: https://zellij.dev
+Description: A terminal workspace with batteries included.
+ Provides layouts, sessions, plugins and a scripting API.
+Filename: pool/zellij-0.46.1/zellij_0.46.1-1+trixie_arm64.deb
+Size: 26636778
+MD5sum: 933df8a5a0576a533718d7ba23e5f9dd
+SHA1: 545dd1199db42ea648e548b304ee286914122dc1
+SHA256: dc76746c98d0a511b1831aeb817ea69cd6fa8aaabe520be73ca6a1f2b85bc5cb
+
 Package: bitwarden-cli
 Version: 2026.11.1-1+trixie
 Architecture: arm64
@@ -1269,6 +1212,26 @@ Size: 34280718
 MD5sum: ad20f3b32dc0f567aea4cd7248337d7b
 SHA1: 8063c3cf40e879ccfa7536399f659b52671982d6
 SHA256: 3869ae3115f0101a07928990632fca4a40f5e76108815da09835b803ebf65126
+
+Package: dust
+Version: 1.2.8-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 2516
+Conflicts: du-dust
+Replaces: du-dust
+Provides: du-dust
+Section: utils
+Priority: optional
+Homepage: https://github.com/bootandy/dust
+Description: A more intuitive version of du.
+ Gives an instant overview of which directories are using disk space,
+ without requiring sort or head.
+Filename: pool/dust-1.2.8/dust_1.2.8-1+trixie_arm64.deb
+Size: 930618
+MD5sum: 7e84bd6aa8fbbb479eb9222706817feb
+SHA1: 5d4ed2d19193edbbaee8cf073c6ed84a13a7f6e7
+SHA256: 287b4141f481575ee18d2126d9fa960a831d7a38edefb3d0ea25f7b1d79d9f40
 
 Package: gh
 Version: 2.106.0-1+trixie
@@ -1306,6 +1269,23 @@ Size: 67965340
 MD5sum: d04710829f54e088ebe59467293fb3c1
 SHA1: 968e0e5c0cc4635618f6b8dd5b39958c0f323be2
 SHA256: 85b9fcd784c90154a80360bad46ccbfe7d78b3166fb212a7fb0ad4a8320fa36a
+
+Package: fastfetch
+Version: 2.72.0-1+trixie
+Architecture: arm64
+Depends: libc6 (>= 2.35)
+Description: Fast neofetch-like system information tool
+ fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Maintainer: omakasui <packages@omakasui.org>
+Priority: optional
+Section: devel
+Installed-Size: 4464
+Filename: pool/fastfetch-2.72.0/fastfetch_2.72.0-1+trixie_arm64.deb
+Size: 1026056
+MD5sum: dffad30b5aa577efaef3189520f8c39f
+SHA1: 11a10a5e8b1ef02f066e46b588843b44b8bb527a
+SHA256: 490ef5b172811a528d04554d2b3eaed73991fb69f185b03222d28383d4c8186c
 
 Package: zen-browser
 Version: 1.25b-1+trixie
@@ -1361,6 +1341,26 @@ Size: 14800964
 MD5sum: 042ddeb13838430aa572c7f5d5b070fc
 SHA1: 905f84e884d9be9831b2f739a972b0170b6a13f9
 SHA256: fa5a136eead3c6bc377d5b902bd0241287938f02c285037bf5433b9d6b97ebfb
+
+Package: nvim
+Version: 0.12.7-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41056
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Conflicts: neovim
+Replaces: neovim
+Provides: neovim
+Section: editors
+Priority: optional
+Homepage: https://github.com/neovim/neovim
+Description: Neovim - hyperextensible Vim-based text editor.
+ Conflicts with and replaces the distro neovim package.
+Filename: pool/nvim-0.12.7/nvim_0.12.7-1+trixie_arm64.deb
+Size: 9006078
+MD5sum: cdb6586b76876e07f841a9c1eb79e19f
+SHA1: 8a978c29f28e70873815b55d7712d1196e4ba47b
+SHA256: 5525ec9206251348f3a14fca1d54f6186f10521c0acc327ffaae7e8495330fb4
 
 Package: cliamp
 Version: 2.5.0-1+trixie

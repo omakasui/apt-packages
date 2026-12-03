@@ -50,25 +50,6 @@ MD5sum: 73de1e07b000463f6a7a3591fd51f7e3
 SHA1: 819c6151929dc7b8e7412895150da2279ee168c8
 SHA256: e1dbcf5fa8a60925c738dfab012354d5492e1c69f2496e40cd06bb8b19d55dcb
 
-Package: btop
-Version: 1.4.7-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 2148
-Conflicts: btop
-Replaces: btop
-Provides: btop
-Section: utils
-Priority: optional
-Homepage: https://github.com/aristocratos/btop
-Description: Resource monitor showing usage and stats for processor, memory, disks, network and processes.
- Statically linked musl binary with GPU support.
-Filename: pool/btop-1.4.7/btop_1.4.7-1+noble_arm64.deb
-Size: 765370
-MD5sum: 88c5fc7b3939ccf70c161ea3ba090500
-SHA1: 045813db3a3910b59899a6435ec853bdf1c28110
-SHA256: e6d8cb34798cb296c956d22cbf9b0b767491b660c64b53d5da6556628c7da39d
-
 Package: elephant-all
 Version: 2.21.0-1+noble
 Architecture: all
@@ -130,21 +111,6 @@ Size: 3619044
 MD5sum: 85a90223fcd37520043dbb1500e22181
 SHA1: f150e96c9fec8baedf24bd6d842eb5eedbc7c4a5
 SHA256: 63d5860bb35e20ea79afac171e9b129b48fccd68899c9aa210f8f5a67ae5c005
-
-Package: starship
-Version: 1.26.0-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 10284
-Section: shells
-Priority: optional
-Homepage: https://starship.rs
-Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
-Filename: pool/starship-1.26.0/starship_1.26.0-1+noble_arm64.deb
-Size: 3678384
-MD5sum: 3954e6153482867d24c8deb1aef84fad
-SHA1: 902372a59bda5cb4109eec285826f484fd6d1c12
-SHA256: 8d36e9877b27bc7fe405cb1d0653d542708eb920b8153f14328d15d9107fdef7
 
 Package: ufw-docker
 Version: 251123-1+noble
@@ -221,26 +187,6 @@ MD5sum: a8395d7e5780832af2db1844d288ed2d
 SHA1: eae17a3707ddba13037505aca56e3d37bb45befd
 SHA256: b47a4b15589d1817699d57efaa1dbaaafe489bc2afc875b823feb5cb7cc932b8
 
-Package: xdg-terminal-exec
-Version: 0.14.3-1+noble
-Architecture: all
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 92
-Depends: bash
-Conflicts: xdg-terminal-exec
-Replaces: xdg-terminal-exec
-Section: utils
-Priority: optional
-Homepage: https://github.com/Vladimir-csp/xdg-terminal-exec
-Description: Shell-based implementation of the XDG Default Terminal Execution Specification.
- Launches the user's preferred terminal emulator, selected via desktop entries
- and configuration files in the XDG hierarchy.
-Filename: pool/xdg-terminal-exec-0.14.3/xdg-terminal-exec_0.14.3-1+noble_all.deb
-Size: 15104
-MD5sum: 7c7c948e50c1252ae311936be755c8ba
-SHA1: 6080153bab095e8feb7d689b0fd3aabd094668b6
-SHA256: 0163056fbe8f15ade1cc4b50c18996b7304f79392e37a7b230334647aeaec822
-
 Package: fonts-cascadia-mono-nf
 Version: 3.5.0-1+noble
 Architecture: all
@@ -276,22 +222,6 @@ Size: 24445186
 MD5sum: 5dbdca466cb9b678e1a35f7ff5a5c8cf
 SHA1: 13360e07fb2658934017f14a3b7261c4ce6e0373
 SHA256: 72037a97d89be293208a55da314d86ea6acca9981e798715e3c2d16540fee7b2
-
-Package: zellij
-Version: 0.45.1-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 44904
-Section: utils
-Priority: optional
-Homepage: https://zellij.dev
-Description: A terminal workspace with batteries included.
- Provides layouts, sessions, plugins and a scripting API.
-Filename: pool/zellij-0.45.1/zellij_0.45.1-1+noble_arm64.deb
-Size: 11309828
-MD5sum: 31a8f43a685852243147cc6e6e7648f1
-SHA1: 648a16fbc5a032336f52243bc385dbcffe23938a
-SHA256: f0d29258a1552d915d0028b09ba989807819d63770fc9a575ce7f9706fc299d9
 
 Package: libgtk4-layer-shell0
 Version: 1.1.0-1+noble
@@ -332,47 +262,6 @@ Size: 978826
 MD5sum: 9caeba37b35792c41785a7d87259a09b
 SHA1: 107dcff2d36135cfce21191688cebaec8b2df4c3
 SHA256: fb9a5d24f54760742db4d3594d84de8f17e54f008d6dcaa6e59a05bf7448e7e3
-
-Package: nvim
-Version: 0.12.5-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41056
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
-Conflicts: neovim
-Replaces: neovim
-Provides: neovim
-Section: editors
-Priority: optional
-Homepage: https://github.com/neovim/neovim
-Description: Neovim - hyperextensible Vim-based text editor.
- Conflicts with and replaces the distro neovim package.
-Filename: pool/nvim-0.12.5/nvim_0.12.5-1+noble_arm64.deb
-Size: 9036372
-MD5sum: d4fd8245f97fd0ff1df77c966e4ac6cf
-SHA1: 7827756c759bf017908e896067145ba2ead12932
-SHA256: 9b5a0eb85a9803fc17bb86a3b8c3ebae0bb470186d679bd18933884a0211e23a
-
-Package: tmux
-Version: 3.7c-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 1620
-Depends: libc6 (>= 2.38), libtinfo6 (>= 6.4+20230603), libtinfo6 (<< 6.5~)
-Conflicts: tmux
-Replaces: tmux
-Provides: tmux
-Section: admin
-Priority: optional
-Homepage: https://github.com/tmux/tmux
-Description: Terminal multiplexer.
- Allows creating multiple terminal sessions within a single window,
- with persistent sessions that survive disconnections.
-Filename: pool/tmux-3.7c/tmux_3.7c-1+noble_arm64.deb
-Size: 542986
-MD5sum: 199e33b93fe2aa2aa2b6a7ec5dc004a0
-SHA1: 864eba0cf9b9ebbc252eeb7bb711b075e1080464
-SHA256: 565ad5c2a1e6341877542615efd069294b39fffe32ca1390509caeb470c43cc7
 
 Package: alacritty
 Version: 0.17.0-1+noble
@@ -470,26 +359,6 @@ MD5sum: e00459d02ce77cffd4f15d54d9a71173
 SHA1: 1b3589fc517dab27859f0dfcaec75dacc76c4615
 SHA256: a8d6cd3aa4fd255f44881e752eb818afd585cbeb507b2e48e292f98e0f0f020b
 
-Package: fzf
-Version: 0.74.4-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 5072
-Conflicts: fzf
-Replaces: fzf
-Provides: fzf
-Section: utils
-Priority: optional
-Homepage: https://junegunn.github.io/fzf/
-Description: A general-purpose command-line fuzzy finder.
- Interactive filter for files, command history, processes, git commits
- and more.
-Filename: pool/fzf-0.74.4/fzf_0.74.4-1+noble_arm64.deb
-Size: 1718398
-MD5sum: 124a911c08a32bb49ba2dd18ac15283e
-SHA1: 7342facad3f5f627be7e112ec28c9c42b8a3bcf1
-SHA256: 3765e88a58cbbe4133f1829fc5e7d8726a51f77b46e72720f5a48734ae3b6a5b
-
 Package: gum
 Version: 2.0.2-1+noble
 Architecture: arm64
@@ -523,23 +392,6 @@ Size: 1521576
 MD5sum: 7507ec292bad2aca2530f0b0c5b3c196
 SHA1: f4def8367bd0eba7f01507d8303ad7c99ba0a994
 SHA256: 4b0962832adc4532bfb9c953db66f26b5e70cca2a39ea085a05213ee170a49b3
-
-Package: walker
-Version: 2.17.1-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 8912
-Depends: libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.79.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libgtk4-layer-shell0 (>= 1.1.0), libpango-1.0-0 (>= 1.14.0), libpoppler-glib8t64 (>= 0.18.0), elephant
-Section: utils
-Priority: optional
-Homepage: https://github.com/abenz1267/walker
-Description: Multi-purpose application launcher for Wayland.
- Fast, highly customizable, GTK4-based.
-Filename: pool/walker-2.17.1/walker_2.17.1-1+noble_arm64.deb
-Size: 2187144
-MD5sum: a2febd4c9e8d46924f88a8daa3b25c0b
-SHA1: 0f8a08178f05b6e05e73a74d8bd1120b6d801ca2
-SHA256: 5a92d8c48762168630cc8daa773fbfd0093ded8ab0a6f5c1a2f13fe631156b96
 
 Package: elephant
 Version: 2.22.1-1+noble
@@ -915,43 +767,6 @@ MD5sum: cb11d02dfdbb6c3a53b3fb4bab3dba6c
 SHA1: 60e283946196d5bf5ea6d168e186ad0d0246521c
 SHA256: 6143186e4bd438c67db331f9852e20137cea8fe6b2c9047a271027f1855633e8
 
-Package: fastfetch
-Version: 2.69.0-1+noble
-Architecture: arm64
-Depends: libc6 (>= 2.35)
-Description: Fast neofetch-like system information tool
- fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
-Homepage: https://github.com/fastfetch-cli/fastfetch
-Maintainer: omakasui <packages@omakasui.org>
-Priority: optional
-Section: devel
-Installed-Size: 19628
-Filename: pool/fastfetch-2.69.0/fastfetch_2.69.0-1+noble_arm64.deb
-Size: 5455358
-MD5sum: 2e44ef73aeb220d0e6b52557fd5457e8
-SHA1: a5194c67519ead7d72010e44ec4462d1b318459c
-SHA256: 9b4ad397136bf461bde73d69dbf4c9f9f8f9a5c59ae01ac5b08ea6dbf1b5dc45
-
-Package: kitty
-Version: 0.49.2-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 158376
-Conflicts: kitty
-Replaces: kitty
-Provides: kitty
-Section: x11
-Priority: optional
-Homepage: https://sw.kovidgoyal.net/kitty/
-Description: GPU-accelerated terminal emulator with advanced features.
- Self-contained bundle installed to /opt/kitty. Includes kitten extensions,
- graphics protocol, and window splits.
-Filename: pool/kitty-0.49.2/kitty_0.49.2-1+noble_arm64.deb
-Size: 49081076
-MD5sum: f5d85e88e6b621f6c8f72bed5781d839
-SHA1: 45adf9a2ddeeb78138f3c0404230dde5c7160b18
-SHA256: e23a32f3a31b67d3f050ae30277f635973c200284c0a3ca20dbafd2f0d81c21c
-
 Package: omakasui-archive-keyring
 Version: 1.2.1
 Architecture: all
@@ -1005,22 +820,58 @@ MD5sum: ef8c54e012f6cd9d6ae261a94a487a58
 SHA1: 228aa0d20ea9309ea41864b3f82ea4ea6b2e1770
 SHA256: 016153d6e6223c7d54975e58681fae0618eafba51e1306a5bb533fca05a097e1
 
-Package: lazygit
-Version: 0.66.0-1+noble
+Package: tmux
+Version: 3.8-1+noble
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 18768
-Depends: git
-Section: vcs
+Installed-Size: 1828
+Depends: libc6 (>= 2.38), libtinfo6 (>= 6.4+20230603), libtinfo6 (<< 6.5~)
+Conflicts: tmux
+Replaces: tmux
+Provides: tmux
+Section: admin
 Priority: optional
-Homepage: https://github.com/jesseduffield/lazygit
-Description: Simple terminal UI for git commands.
- Provides a keyboard-driven git interface inside any terminal.
-Filename: pool/lazygit-0.66.0/lazygit_0.66.0-1+noble_arm64.deb
-Size: 5156632
-MD5sum: 8c970601e86ca50954e869d6819bdb53
-SHA1: 320bcf633998edc87b4284222390bbaed5584fae
-SHA256: 4ee1ca161a148af0cfc7fe6aa8d6d7e5355f0886c2c9d90b7a0bd4f63715b58d
+Homepage: https://github.com/tmux/tmux
+Description: Terminal multiplexer.
+ Allows creating multiple terminal sessions within a single window,
+ with persistent sessions that survive disconnections.
+Filename: pool/tmux-3.8/tmux_3.8-1+noble_arm64.deb
+Size: 618606
+MD5sum: eb35f76dee135117698792d948b4db0d
+SHA1: feb6dd4f3df1456217a33ff884ce255670e295ed
+SHA256: 5af69dd478ac8dc7cb8ef2a80c10656fdf4d850556919a62c4d32e043c932dce
+
+Package: walker
+Version: 2.17.2-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 8924
+Depends: libc6 (>= 2.39), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.79.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libgtk4-layer-shell0 (>= 1.1.0), libpango-1.0-0 (>= 1.14.0), libpoppler-glib8t64 (>= 0.18.0), elephant
+Section: utils
+Priority: optional
+Homepage: https://github.com/abenz1267/walker
+Description: Multi-purpose application launcher for Wayland.
+ Fast, highly customizable, GTK4-based.
+Filename: pool/walker-2.17.2/walker_2.17.2-1+noble_arm64.deb
+Size: 2187250
+MD5sum: 00c54773b5177c524eb249a55275781c
+SHA1: 89ca30abd5992cd7423d9b15063162e9d007b4b1
+SHA256: 62d1ececaae8ae53073a28e75d84ff38347133bb6178f973835c8455525b6ec7
+
+Package: starship
+Version: 1.27.0-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 10320
+Section: shells
+Priority: optional
+Homepage: https://starship.rs
+Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
+Filename: pool/starship-1.27.0/starship_1.27.0-1+noble_arm64.deb
+Size: 3661912
+MD5sum: a5ca2659fe7f2cae48390806899891ba
+SHA1: 15ea931b9e1c7e0062db77d71f3e4f2be49137b7
+SHA256: 9e942695fc8d59a3ef0b385eda180052f69a496e065152c2c2b226551d3675b2
 
 Package: forgejo-cli
 Version: 0.7.0-1+noble
@@ -1043,25 +894,44 @@ MD5sum: 352476a55f6f3a3ce9c9cdebf8f1dbf7
 SHA1: 0e856f1b6d370b08308e29b0da2225dfb8be7b78
 SHA256: 0a5308b5e4d0d847f7535d3c1c1d557f97d66b153419861542a524d1837af5aa
 
-Package: dust
-Version: 1.2.6-1+noble
+Package: btop
+Version: 1.4.8-1+noble
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 2480
-Conflicts: du-dust
-Replaces: du-dust
-Provides: du-dust
+Installed-Size: 2072
+Conflicts: btop
+Replaces: btop
+Provides: btop
 Section: utils
 Priority: optional
-Homepage: https://github.com/bootandy/dust
-Description: A more intuitive version of du.
- Gives an instant overview of which directories are using disk space,
- without requiring sort or head.
-Filename: pool/dust-1.2.6/dust_1.2.6-1+noble_arm64.deb
-Size: 930122
-MD5sum: b96ad31529dd501be414a8aeabaff697
-SHA1: 16cb4482b5448a5388b34bd5f4c07fa849d3de2e
-SHA256: f4eecccc65d3cdca8c62c7470362a97cc5c6de65880c64bb169d3d70cab45cc4
+Homepage: https://github.com/aristocratos/btop
+Description: Resource monitor showing usage and stats for processor, memory, disks, network and processes.
+ Statically linked musl binary with GPU support.
+Filename: pool/btop-1.4.8/btop_1.4.8-1+noble_arm64.deb
+Size: 768884
+MD5sum: 1d4c999c617f246a9d1db693dd526577
+SHA1: 8102f020b48863f13d9af8951e7d5e8424a00d08
+SHA256: d7fc089f23ca792c4aa4b7c3e46219d8caa21e7ec4cfd15153ae4d2d84f29dc2
+
+Package: xdg-terminal-exec
+Version: 0.14.4-1+noble
+Architecture: all
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 92
+Depends: bash
+Conflicts: xdg-terminal-exec
+Replaces: xdg-terminal-exec
+Section: utils
+Priority: optional
+Homepage: https://github.com/Vladimir-csp/xdg-terminal-exec
+Description: Shell-based implementation of the XDG Default Terminal Execution Specification.
+ Launches the user's preferred terminal emulator, selected via desktop entries
+ and configuration files in the XDG hierarchy.
+Filename: pool/xdg-terminal-exec-0.14.4/xdg-terminal-exec_0.14.4-1+noble_all.deb
+Size: 15338
+MD5sum: 1714b6ff01a3e2fa0c8c5f4e2e21d380
+SHA1: bb63d2ebd7c087ae92aa44dc24e95d47db1f0718
+SHA256: f3e91358cbc4b4dc126be7bf6c26870265f57bd90079755f0ba5a94a0cdfb42a
 
 Package: obsidian
 Version: 1.15.0-1+noble
@@ -1079,6 +949,43 @@ Size: 103604388
 MD5sum: 7f48bb1603c30f1f38f4619cdc6c8bcd
 SHA1: c37a3e9d5c5fb29198e6c4bd58a3e4fb7b4f81be
 SHA256: 4bc94217c57f7ccd5c0ae889cb47a0717eb1df01d6315dd9cd5963c4e4c244d8
+
+Package: fzf
+Version: 0.75.0-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 5136
+Conflicts: fzf
+Replaces: fzf
+Provides: fzf
+Section: utils
+Priority: optional
+Homepage: https://junegunn.github.io/fzf/
+Description: A general-purpose command-line fuzzy finder.
+ Interactive filter for files, command history, processes, git commits
+ and more.
+Filename: pool/fzf-0.75.0/fzf_0.75.0-1+noble_arm64.deb
+Size: 1725646
+MD5sum: 9fd2a29a763b83d49a330d4d8cdda18a
+SHA1: d6254bd7fa9adeb0987a1f64c578284574d0924e
+SHA256: f628e411b38f21d37c08eeb90cbb0a772ca411edd6e8144e57d4a1e74fc68c83
+
+Package: lazygit
+Version: 0.66.3-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 18896
+Depends: git
+Section: vcs
+Priority: optional
+Homepage: https://github.com/jesseduffield/lazygit
+Description: Simple terminal UI for git commands.
+ Provides a keyboard-driven git interface inside any terminal.
+Filename: pool/lazygit-0.66.3/lazygit_0.66.3-1+noble_arm64.deb
+Size: 5239196
+MD5sum: ec9912802698b4c05738d44b186723cb
+SHA1: bc84df7cc8ea61682c9d2225c077a51382396d90
+SHA256: 9a96993c3ff79b3b55da35ff54e94998afb1fa69553dbc9ba2e9ab50c90d1dc9
 
 Package: opencode
 Version: 1.19.6-1+noble
@@ -1116,6 +1023,42 @@ MD5sum: 50bef77c7a3dd5a682bb7b38909b1bed
 SHA1: 5a1df1729e8c64b7c6254e104927408bb7824aea
 SHA256: c5fb05570827b02a35aec546ecfa351980bfdc3f8dee8808fa59b0f2effa4a46
 
+Package: kitty
+Version: 0.51.1-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 161688
+Conflicts: kitty
+Replaces: kitty
+Provides: kitty
+Section: x11
+Priority: optional
+Homepage: https://sw.kovidgoyal.net/kitty/
+Description: GPU-accelerated terminal emulator with advanced features.
+ Self-contained bundle installed to /opt/kitty. Includes kitten extensions,
+ graphics protocol, and window splits.
+Filename: pool/kitty-0.51.1/kitty_0.51.1-1+noble_arm64.deb
+Size: 50289386
+MD5sum: d5f367720b6a105b4a998a970797d536
+SHA1: 342919d4fe8c53e30a4581132653882494ad8426
+SHA256: 2a762b1c26f1f066ad4ad9e7905bd83bc991b268238685c3924d0ae9250fcc57
+
+Package: zellij
+Version: 0.46.1-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 73440
+Section: utils
+Priority: optional
+Homepage: https://zellij.dev
+Description: A terminal workspace with batteries included.
+ Provides layouts, sessions, plugins and a scripting API.
+Filename: pool/zellij-0.46.1/zellij_0.46.1-1+noble_arm64.deb
+Size: 26636780
+MD5sum: 5f363466c21d8b3cd674301d4198bc96
+SHA1: 105bd9bddf5c054f9db30d524c54ea1792fc566b
+SHA256: a8a08a3108c1723cec4a5fcd6eb610ce38f88c16d395a72a89c352df612d116c
+
 Package: bitwarden-cli
 Version: 2026.11.1-1+noble
 Architecture: arm64
@@ -1130,6 +1073,26 @@ Size: 34280716
 MD5sum: b1f6fa251caf8e1d758fb15632d972e0
 SHA1: 9c74be58afcc4c8578fbc7e7ba88660e4d34e407
 SHA256: 0c1def31b431608d826d2792efb2d5a77444b3867d201d45167426017cf6925f
+
+Package: dust
+Version: 1.2.8-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 2516
+Conflicts: du-dust
+Replaces: du-dust
+Provides: du-dust
+Section: utils
+Priority: optional
+Homepage: https://github.com/bootandy/dust
+Description: A more intuitive version of du.
+ Gives an instant overview of which directories are using disk space,
+ without requiring sort or head.
+Filename: pool/dust-1.2.8/dust_1.2.8-1+noble_arm64.deb
+Size: 930620
+MD5sum: aa96727268ad61701e28fa5d14db49b3
+SHA1: fce0260ade0a3261bd4b6b4e35729596b600125b
+SHA256: 14707e2e339ac25e10431b2433fa2d3037421dc31d2859f16eae67c5ded8cd50
 
 Package: gh
 Version: 2.106.0-1+noble
@@ -1167,6 +1130,23 @@ Size: 67965412
 MD5sum: 44b6fd6694c227f5ba9dc4b6152ed0c5
 SHA1: 20c47311c7184cb7476bb7effc28ae00ce1263b1
 SHA256: 6f9c2331684849bac5b00af185c6cdd8f20900b95e76ec032dfff5919eee4a14
+
+Package: fastfetch
+Version: 2.72.0-1+noble
+Architecture: arm64
+Depends: libc6 (>= 2.35)
+Description: Fast neofetch-like system information tool
+ fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Maintainer: omakasui <packages@omakasui.org>
+Priority: optional
+Section: devel
+Installed-Size: 4464
+Filename: pool/fastfetch-2.72.0/fastfetch_2.72.0-1+noble_arm64.deb
+Size: 1025986
+MD5sum: a856647a4b019d94e4cda29ad0cb6c2a
+SHA1: e896ee92c5bdb94da6b12f429115ddb0a11bf82b
+SHA256: 9df05b54c367cc9ce236313f9a5235f362812acb6a7536c601866c1c4970ed5c
 
 Package: zen-browser
 Version: 1.25b-1+noble
@@ -1222,6 +1202,26 @@ Size: 14800874
 MD5sum: 9c1767c9e073520dfa70ced24504fc1a
 SHA1: 673013f4b63547d8dc80aa1d18e7d18656558070
 SHA256: 01abb032d2360ce7f6fa4054db00cff68f0b84393d7a8ec9486e918ec368aace
+
+Package: nvim
+Version: 0.12.7-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41056
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Conflicts: neovim
+Replaces: neovim
+Provides: neovim
+Section: editors
+Priority: optional
+Homepage: https://github.com/neovim/neovim
+Description: Neovim - hyperextensible Vim-based text editor.
+ Conflicts with and replaces the distro neovim package.
+Filename: pool/nvim-0.12.7/nvim_0.12.7-1+noble_arm64.deb
+Size: 9012696
+MD5sum: cbaa170cb45933353b5745a62f2a392b
+SHA1: 30135b3fc4016e85f5584bc9052df62a4a98e175
+SHA256: beaf67d196d3214f74052e39e12fe48d90c0b93d05fe37fe592dfad04d1e7457
 
 Package: cliamp
 Version: 2.5.0-1+noble
