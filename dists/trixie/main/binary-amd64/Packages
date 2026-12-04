@@ -1253,26 +1253,6 @@ MD5sum: 820c3f4455e6e97763227cd80ca65aaf
 SHA1: 6210b1aca601f86008762afa4f4e07bc46c0e567
 SHA256: a305fe6ff01401b257a06419e855b6595aa30df2a09d77f69c5cde185bf6dda4
 
-Package: gh
-Version: 2.106.0-1+trixie
-Architecture: amd64
-Section: 
-Priority: optional
-License: MIT
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41536
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.106.0/gh_2.106.0-1+trixie_amd64.deb
-Size: 11903264
-MD5sum: 9efd1c71b02c588a68c8fbe269623733
-SHA1: 2c6f13ce97fe36b8ae3d82008cf1df229ff1f622
-SHA256: 981a749e6b23e47baa67ca998197c90b97c940ebb1892685536c43d82d8494bf
-
 Package: zed
 Version: 1.30.2-1+trixie
 Architecture: amd64
@@ -1397,4 +1377,24 @@ Size: 16530518
 MD5sum: 88bb8d635cd6d2a351b2f2e73fe4ec02
 SHA1: c8431784b69d1c540108043c77db59447cf873c2
 SHA256: 74e9569805491ad2b2c09e8e8bde3cff09d26dd6702a9178aa6def566469de9e
+
+Package: gh
+Version: 2.106.1-1+trixie
+Architecture: amd64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41768
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.106.1/gh_2.106.1-1+trixie_amd64.deb
+Size: 11960192
+MD5sum: 53fb07424ec7eb6cd3191c36c19663f2
+SHA1: 21f40d719e3baa827c0cb3b74a20825681a4e6bb
+SHA256: ee3238ddb64d20524b2e240bbcc8c16a092faa92c493618d5701826fe03537be
 

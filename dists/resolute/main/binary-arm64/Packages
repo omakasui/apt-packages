@@ -1137,26 +1137,6 @@ MD5sum: abe9e4c08045cd8430586e94962ea537
 SHA1: f4d485a551cb9de37671aec56697688362d0b03e
 SHA256: 8795a9bc90a8e5d05dc560fa398829c679fb917f27db4ca87f700d2b9ecff8f8
 
-Package: gh
-Version: 2.106.0-1+resolute
-Architecture: arm64
-Section: 
-Priority: optional
-License: MIT
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 38700
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.106.0/gh_2.106.0-1+resolute_arm64.deb
-Size: 10608196
-MD5sum: 7425b200cc2732b1438401e8ad5f57bb
-SHA1: 2420b46870ab572305e8ee5d1b33561920470646
-SHA256: 48e125e7550fe9bf457b18dc3c824e008121b4a6c696b3cacdd7647e1ad39c5a
-
 Package: zed
 Version: 1.30.2-1+resolute
 Architecture: arm64
@@ -1281,4 +1261,24 @@ Size: 14839560
 MD5sum: 7553964678998220c8bf62fdf8719d9c
 SHA1: fd88355f5c60062a6d233a600d82815a523aea65
 SHA256: 2dc51e1acbfa2791d6885068703c95ddc10727210981e5279a4e94a424653179
+
+Package: gh
+Version: 2.106.1-1+resolute
+Architecture: arm64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 38956
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.106.1/gh_2.106.1-1+resolute_arm64.deb
+Size: 10665136
+MD5sum: 4c6a2bf97b50c21806e8f72e89ab5960
+SHA1: e8bc03509154c93c20a26fbbf6e4654774814583
+SHA256: b58a72b2f309cd2ab9bb1f52baea1bb284f5a00058a6f40acff10c79062da0f5
 
