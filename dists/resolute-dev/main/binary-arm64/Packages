@@ -1014,23 +1014,6 @@ MD5sum: 31bbae1eba9fef34148fe3b856fa249d
 SHA1: 199f6723b9539c62c3341d03de2fd123b835b5c3
 SHA256: d454218840dea990fd6b05882973eab3b77caa72c10a4bd505862837f8a08942
 
-Package: opencode
-Version: 1.19.6-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 207680
-Depends: libc6 (>= 2.34)
-Section: utils
-Priority: optional
-Homepage: https://github.com/anomalyco/opencode
-Description: AI coding agent CLI and TUI.
- Supports multiple AI providers, MCP tools, and collaborative sessions.
-Filename: pool/opencode-1.19.6/opencode_1.19.6-1+resolute_arm64.deb
-Size: 60429540
-MD5sum: ae12a51d4f037fed06fbe1c3180d82d5
-SHA1: bb80f6a2dd88de454e1952b19d495c83e16ce6ef
-SHA256: 380c2a5586a8b927ce3892e176c090c4b893be173bc58194aab89fe9a9a235d1
-
 Package: chezmoi
 Version: 2.74.2-1+resolute
 Architecture: arm64
@@ -1281,4 +1264,21 @@ Size: 10665136
 MD5sum: 4c6a2bf97b50c21806e8f72e89ab5960
 SHA1: e8bc03509154c93c20a26fbbf6e4654774814583
 SHA256: b58a72b2f309cd2ab9bb1f52baea1bb284f5a00058a6f40acff10c79062da0f5
+
+Package: opencode
+Version: 2.4.4-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 254980
+Depends: libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/anomalyco/opencode
+Description: AI coding agent CLI and TUI.
+ Supports multiple AI providers, MCP tools, and collaborative sessions.
+Filename: pool/opencode-2.4.4/opencode_2.4.4-1+resolute_arm64.deb
+Size: 106625480
+MD5sum: d2a74afb0a4c0751f77d21fc8cd48084
+SHA1: a7c7a66f2a7985f69824bfeb5e1015457a33e87c
+SHA256: c7f6f61184ed430830be33656c0248bc72b000bc728b0fc840bc01c17a1ead63
 
