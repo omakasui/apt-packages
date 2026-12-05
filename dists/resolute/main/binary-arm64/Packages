@@ -1154,23 +1154,6 @@ MD5sum: 32b39a3e68a88dcb4191b74d5106f607
 SHA1: b5bf3f12b8354471f13e5850e71c957397093a80
 SHA256: 659df60033aaead808d0d90f143e80e47cb6c02d653bca88d442fbec4ebb5bee
 
-Package: zen-browser
-Version: 1.25b-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 396764
-Section: web
-Priority: optional
-Homepage: https://zen-browser.app
-Description: Privacy-focused Firefox-based browser.
- Features vertical tabs, workspaces and tab splitting.
- Installed to /opt/zen. Updates via the built-in auto-updater.
-Filename: pool/zen-browser-1.25b/zen-browser_1.25b-1+resolute_arm64.deb
-Size: 114299334
-MD5sum: 9692442e0ef690a32c08d7dc2e43f68f
-SHA1: 462577d7efb1799f42177266b40e331f80dacd26
-SHA256: b37df8b65fe096148d085ced61b1f2a39b11fa8383b35887e22a5d68fda51afe
-
 Package: dbeaver-ce
 Version: 26.3.0-1+resolute
 Architecture: arm64
@@ -1266,19 +1249,36 @@ SHA1: e8bc03509154c93c20a26fbbf6e4654774814583
 SHA256: b58a72b2f309cd2ab9bb1f52baea1bb284f5a00058a6f40acff10c79062da0f5
 
 Package: opencode
-Version: 2.4.5-1+resolute
+Version: 2.4.4-1+resolute
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 259712
+Installed-Size: 254980
 Depends: libc6 (>= 2.34)
 Section: utils
 Priority: optional
 Homepage: https://github.com/anomalyco/opencode
 Description: AI coding agent CLI and TUI.
  Supports multiple AI providers, MCP tools, and collaborative sessions.
-Filename: pool/opencode-2.4.5/opencode_2.4.5-1+resolute_arm64.deb
-Size: 108052178
-MD5sum: d03f3595543d639e0354d24385d68905
-SHA1: 8cab505b092a68e1eb29996a175c9b59d6348419
-SHA256: 398b2f05a69ccee228aee9a246a7338ec302196255abf83b96033ba7c4afcaa2
+Filename: pool/opencode-2.4.4/opencode_2.4.4-1+resolute_arm64.deb
+Size: 106625480
+MD5sum: d2a74afb0a4c0751f77d21fc8cd48084
+SHA1: a7c7a66f2a7985f69824bfeb5e1015457a33e87c
+SHA256: c7f6f61184ed430830be33656c0248bc72b000bc728b0fc840bc01c17a1ead63
+
+Package: zen-browser
+Version: 1.25.1b-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 396460
+Section: web
+Priority: optional
+Homepage: https://zen-browser.app
+Description: Privacy-focused Firefox-based browser.
+ Features vertical tabs, workspaces and tab splitting.
+ Installed to /opt/zen. Updates via the built-in auto-updater.
+Filename: pool/zen-browser-1.25.1b/zen-browser_1.25.1b-1+resolute_arm64.deb
+Size: 114264448
+MD5sum: 14e016b635f8236cbc8f722cb6ef4d37
+SHA1: df7a2c7f76952422e8f38a08ee431f53300daec6
+SHA256: 3d20c6414c656b219dfe5181c30adb7b85fc774cadf79190d12d65b3c9e69113
 
