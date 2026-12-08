@@ -1233,23 +1233,6 @@ MD5sum: 4c6a2bf97b50c21806e8f72e89ab5960
 SHA1: e8bc03509154c93c20a26fbbf6e4654774814583
 SHA256: b58a72b2f309cd2ab9bb1f52baea1bb284f5a00058a6f40acff10c79062da0f5
 
-Package: opencode
-Version: 2.4.4-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 254980
-Depends: libc6 (>= 2.34)
-Section: utils
-Priority: optional
-Homepage: https://github.com/anomalyco/opencode
-Description: AI coding agent CLI and TUI.
- Supports multiple AI providers, MCP tools, and collaborative sessions.
-Filename: pool/opencode-2.4.4/opencode_2.4.4-1+resolute_arm64.deb
-Size: 106625480
-MD5sum: d2a74afb0a4c0751f77d21fc8cd48084
-SHA1: a7c7a66f2a7985f69824bfeb5e1015457a33e87c
-SHA256: c7f6f61184ed430830be33656c0248bc72b000bc728b0fc840bc01c17a1ead63
-
 Package: zen-browser
 Version: 1.25.1b-1+resolute
 Architecture: arm64
@@ -1281,4 +1264,21 @@ Size: 3453328
 MD5sum: b94e426c569637d2a421b2ecbf7e951d
 SHA1: 9846ffdc0d4dbd4f71d43d8d64d4e527709a1b57
 SHA256: 9479da10ea7e59116fdb93d0b98d089f5f9048d813a2c99e87ae9bf12cae2d0f
+
+Package: opencode
+Version: 2.4.6-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 260672
+Depends: libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/anomalyco/opencode
+Description: AI coding agent CLI and TUI.
+ Supports multiple AI providers, MCP tools, and collaborative sessions.
+Filename: pool/opencode-2.4.6/opencode_2.4.6-1+resolute_arm64.deb
+Size: 108353204
+MD5sum: fc8dcfb5dee216cc2497c77759d669f7
+SHA1: a73f4461f486334cfb6b5a8a593f4e3b87545439
+SHA256: bb8c83877fb7753ac6d8ab0fbf0f77ae1bb55e276df294aa9e16b51af14936bc
 
