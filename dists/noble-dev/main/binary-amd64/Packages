@@ -976,25 +976,6 @@ MD5sum: 204e011cbab4c56a2c473b76679211d4
 SHA1: a590f1852ba8b3b065509b44e1d6b1958f5a4b20
 SHA256: 9c90f04f1a234d591a7e4a7b19942b05c9df73be004ce5f95640374677058b1e
 
-Package: chezmoi
-Version: 2.74.2-1+noble
-Architecture: amd64
-Section: vcs
-Priority: optional
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 42176
-Homepage: https://chezmoi.io/
-Description: Manage your dotfiles across multiple diverse machines, securely.
-Depends: libc6 (>= 2.34)
-Conflicts: chezmoi
-Replaces: chezmoi
-Provides: chezmoi
-Filename: pool/chezmoi-2.74.2/chezmoi_2.74.2-1+noble_amd64.deb
-Size: 13242858
-MD5sum: dca55cd442132ec5a1ad93c08b4ad976
-SHA1: 8a8a8da9a8812c5db5849526ebfbcfa77d178903
-SHA256: 5ded12a454f5504fba99b8354d338db64eadfef017f50d223c2ae9c61635cc70
-
 Package: kitty
 Version: 0.51.1-1+noble
 Architecture: amd64
@@ -1258,4 +1239,23 @@ Size: 16610222
 MD5sum: ee5283bc3536a7d015b48e4440441c1f
 SHA1: 50a60d00b0d0b754750450dba961c1eb443a8caa
 SHA256: 3ac7fb56cb3393c552c79cae745a8a317ca1614d4878e7fc195bf842b819ee68
+
+Package: chezmoi
+Version: 2.75.0-1+noble
+Architecture: amd64
+Section: vcs
+Priority: optional
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 43024
+Homepage: https://chezmoi.io/
+Description: Manage your dotfiles across multiple diverse machines, securely.
+Depends: libc6 (>= 2.34)
+Conflicts: chezmoi
+Replaces: chezmoi
+Provides: chezmoi
+Filename: pool/chezmoi-2.75.0/chezmoi_2.75.0-1+noble_amd64.deb
+Size: 13538904
+MD5sum: 4687458343ccffed1a4c788fc085b1be
+SHA1: 4b05f50059d8c21e2c593b304ff2d73eb5d78551
+SHA256: 20ab6d27cad345b22683008fc931e0980f1e2e60ce56b31f34694c1bdd17c433
 
