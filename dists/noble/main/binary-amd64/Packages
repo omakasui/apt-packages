@@ -987,26 +987,6 @@ MD5sum: 52a3a5f351d157ad314b8e9f331f09ca
 SHA1: ae4e59db7ab0b37cc78eb1ff07ce0407facb1a79
 SHA256: 86a604bd466c7ac58d6fb40ae60b0e23f58744f9ae9ed23d3528ac7d07349f80
 
-Package: bitwarden
-Version: 2026.11.0-1+noble
-Architecture: amd64
-License: GPL-3.0
-Vendor: Bitwarden Inc. <hello@bitwarden.com>
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 443656
-Depends: libnotify4, libxtst6, libnss3, libxss1
-Recommends: libappindicator3-1
-Section: default
-Priority: optional
-Homepage: https://bitwarden.com
-Description: A secure and free password manager for all of your devices.
-  A secure and free password manager for all of your devices.
-Filename: pool/bitwarden-2026.11.0/bitwarden_2026.11.0-1+noble_amd64.deb
-Size: 124457458
-MD5sum: 204e011cbab4c56a2c473b76679211d4
-SHA1: a590f1852ba8b3b065509b44e1d6b1958f5a4b20
-SHA256: 9c90f04f1a234d591a7e4a7b19942b05c9df73be004ce5f95640374677058b1e
-
 Package: kitty
 Version: 0.51.1-1+noble
 Architecture: amd64
@@ -1150,6 +1130,26 @@ MD5sum: cea2a73b090503d9c3d7403b02c23d18
 SHA1: 9a768c689c9ddd608e50f5deb24bf2136bb439b6
 SHA256: 3e478ae504bad48ff85109007cf7a025887d0ee723df232256d6fc2d8be217cb
 
+Package: gh
+Version: 2.106.1-1+noble
+Architecture: amd64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41768
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.106.1/gh_2.106.1-1+noble_amd64.deb
+Size: 11959778
+MD5sum: 646add10f23d6ba9d1216e8ab9eb65f7
+SHA1: fb915d8eecdc6a7cf2d882baf5c8fd49eef52314
+SHA256: fbe582d4ce9408e5c1c54e19e04b32a92f78e935c2e70d95be8b97a81c861fb1
+
 Package: chezmoi
 Version: 2.75.0-1+noble
 Architecture: amd64
@@ -1239,23 +1239,23 @@ MD5sum: ac420ec8ceb83281f7c800cc45a1c5d3
 SHA1: 75c2205888158a32dc214e7827f23667161abcff
 SHA256: 898df2ac764fe847ea7b5d13996fa1a53492afbacbeb0552ae5e0829862e913b
 
-Package: gh
-Version: 2.107.0-1+noble
+Package: bitwarden
+Version: 2026.11.1-1+noble
 Architecture: amd64
-Section: 
-Priority: optional
-License: MIT
+License: GPL-3.0
+Vendor: Bitwarden Inc. <hello@bitwarden.com>
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41836
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.107.0/gh_2.107.0-1+noble_amd64.deb
-Size: 11984978
-MD5sum: 749484f20eb75437ae01bbec1ad59131
-SHA1: dca99a06fec59c0065026bacf1df995e9592b4bd
-SHA256: 3e8bf15c37963dd97e482d408b6287ec2fd882e5e436f34eb74ca5681fcfc4e6
+Installed-Size: 402452
+Depends: libnotify4, libxtst6, libnss3, libxss1
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://bitwarden.com
+Description: A secure and free password manager for all of your devices.
+  A secure and free password manager for all of your devices.
+Filename: pool/bitwarden-2026.11.1/bitwarden_2026.11.1-1+noble_amd64.deb
+Size: 125727916
+MD5sum: cd3dd4776e533a9aec6d1adb6b8edbb1
+SHA1: 11513b52167d4b98944faf080174bd12185adbef
+SHA256: 8a9bbc88fd61870ba49cae27a922648fb20403611bcbe254ac851b9afc68c9c5
 

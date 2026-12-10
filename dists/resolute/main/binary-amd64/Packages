@@ -1030,26 +1030,6 @@ MD5sum: 1ffc85bb753463f1d4d728d0db466544
 SHA1: 42b153aa30bb0f603d8483bbfedb3a94ff6bf405
 SHA256: 856cceab3b02c9f035ee16ece3b7e83f05f556e6c12a9eb6c201e9367c703cbb
 
-Package: bitwarden
-Version: 2026.11.0-1+resolute
-Architecture: amd64
-License: GPL-3.0
-Vendor: Bitwarden Inc. <hello@bitwarden.com>
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 443656
-Depends: libnotify4, libxtst6, libnss3, libxss1
-Recommends: libappindicator3-1
-Section: default
-Priority: optional
-Homepage: https://bitwarden.com
-Description: A secure and free password manager for all of your devices.
-  A secure and free password manager for all of your devices.
-Filename: pool/bitwarden-2026.11.0/bitwarden_2026.11.0-1+resolute_amd64.deb
-Size: 124457924
-MD5sum: 7a61038ee396903bafab882df074ae2b
-SHA1: a056b77f66381324331f2a5cfab7ba7d1af4cceb
-SHA256: 2dfaa98b42ac766449a8fc3b1c127f6dab0bb698bb37022e13b585292675be1f
-
 Package: kitty
 Version: 0.51.1-1+resolute
 Architecture: amd64
@@ -1193,6 +1173,26 @@ MD5sum: 60aa09a056067562ac5962f288e9752d
 SHA1: 7c4debd71f7faf5dcd9188f48c27b06f699c0614
 SHA256: 6f37d0ea9aadba8746b761da824b2254341a0ecc725f0ceb236bbce2b8675556
 
+Package: gh
+Version: 2.106.1-1+resolute
+Architecture: amd64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41768
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.106.1/gh_2.106.1-1+resolute_amd64.deb
+Size: 11959976
+MD5sum: f5211e015fab4145c1d4b318c9d8e5e8
+SHA1: c85106c9cc0a637c7158eb61b288cdd3be42f58a
+SHA256: 303b6a446ccef51e7d80b1c607279be692956e90b0e6ab429487d6700489b772
+
 Package: chezmoi
 Version: 2.75.0-1+resolute
 Architecture: amd64
@@ -1282,23 +1282,23 @@ MD5sum: d927a7188cbb39a9de986ed86d91f442
 SHA1: 313b80c4d30439ac5070b065af1be2512adb9ac5
 SHA256: d07d5f762dc3e60f6534495a02163b497cff6444872b68c8f568f5675ce654c3
 
-Package: gh
-Version: 2.107.0-1+resolute
+Package: bitwarden
+Version: 2026.11.1-1+resolute
 Architecture: amd64
-Section: 
-Priority: optional
-License: MIT
+License: GPL-3.0
+Vendor: Bitwarden Inc. <hello@bitwarden.com>
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41836
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.107.0/gh_2.107.0-1+resolute_amd64.deb
-Size: 11984986
-MD5sum: af0920ca84972f384819de7a7c6aba09
-SHA1: d6a6d01fa83f7b9dcc6b521e0ba39fb4305de942
-SHA256: 3fe0255e8275e673e58ec29bfdb6f974361715688ac30eea303350789312cc8b
+Installed-Size: 402452
+Depends: libnotify4, libxtst6, libnss3, libxss1
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://bitwarden.com
+Description: A secure and free password manager for all of your devices.
+  A secure and free password manager for all of your devices.
+Filename: pool/bitwarden-2026.11.1/bitwarden_2026.11.1-1+resolute_amd64.deb
+Size: 125727810
+MD5sum: 57761d72bc23e53a22e824240646ec55
+SHA1: c1ddd729c811eab502f9439dab1e396ada36bfc5
+SHA256: d4ee758291a2f0ee292eab411b0306e1707e358cc65e3169cc8f08c356d4f2e0
 

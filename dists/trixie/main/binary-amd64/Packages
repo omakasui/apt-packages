@@ -1126,26 +1126,6 @@ MD5sum: cec6e17c1da1eebc6129d1657a2cfe8f
 SHA1: ab7f080305b4d86eff59cbcefc288176043b0d09
 SHA256: 85e97ca008a174a299de6a2d0bf0546da360820821a5820f584776c8819cb7e5
 
-Package: bitwarden
-Version: 2026.11.0-1+trixie
-Architecture: amd64
-License: GPL-3.0
-Vendor: Bitwarden Inc. <hello@bitwarden.com>
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 443656
-Depends: libnotify4, libxtst6, libnss3, libxss1
-Recommends: libappindicator3-1
-Section: default
-Priority: optional
-Homepage: https://bitwarden.com
-Description: A secure and free password manager for all of your devices.
-  A secure and free password manager for all of your devices.
-Filename: pool/bitwarden-2026.11.0/bitwarden_2026.11.0-1+trixie_amd64.deb
-Size: 124457048
-MD5sum: 63bf89cf467a7c39207ff55fcee94b74
-SHA1: 9294fa95ebe7b1a4639be95a77da2f898785b5a0
-SHA256: 9a451cd9e52897923729f71a2b7fc16064c7d4fe9e3c03a285d00e3b1f7c24b6
-
 Package: kitty
 Version: 0.51.1-1+trixie
 Architecture: amd64
@@ -1289,6 +1269,26 @@ MD5sum: 63ddc275f96a6826578e263d0cded0d7
 SHA1: fd9577009beebb6c4f37e37487ca682a8621f7e4
 SHA256: cfb9cf48e3503ab9cb4ae5520040b3503d200fd84f8dc05f768c6890e8850cf7
 
+Package: gh
+Version: 2.106.1-1+trixie
+Architecture: amd64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41768
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.106.1/gh_2.106.1-1+trixie_amd64.deb
+Size: 11960192
+MD5sum: 53fb07424ec7eb6cd3191c36c19663f2
+SHA1: 21f40d719e3baa827c0cb3b74a20825681a4e6bb
+SHA256: ee3238ddb64d20524b2e240bbcc8c16a092faa92c493618d5701826fe03537be
+
 Package: chezmoi
 Version: 2.75.0-1+trixie
 Architecture: amd64
@@ -1378,23 +1378,23 @@ MD5sum: 79e6e3261e1ace949c21d71a8ec4473b
 SHA1: e4eaa77132d47b779d0b6b8660a85e47d44f1a4d
 SHA256: fc59ab326511a5be37b2c57f814b89c19ff1d645c6da970bd9f1d5464081d511
 
-Package: gh
-Version: 2.107.0-1+trixie
+Package: bitwarden
+Version: 2026.11.1-1+trixie
 Architecture: amd64
-Section: 
-Priority: optional
-License: MIT
+License: GPL-3.0
+Vendor: Bitwarden Inc. <hello@bitwarden.com>
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41836
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.107.0/gh_2.107.0-1+trixie_amd64.deb
-Size: 11984984
-MD5sum: 8a3c982caf0b0cacf6732a1470a29400
-SHA1: 85beca53ff201864681231d5ee7ba9962791091e
-SHA256: 3b5abddae96858511817231d43a22033ce1702d94c18ab7fad66d0abdf3e0c7d
+Installed-Size: 402452
+Depends: libnotify4, libxtst6, libnss3, libxss1
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://bitwarden.com
+Description: A secure and free password manager for all of your devices.
+  A secure and free password manager for all of your devices.
+Filename: pool/bitwarden-2026.11.1/bitwarden_2026.11.1-1+trixie_amd64.deb
+Size: 125727798
+MD5sum: 7c160fe5cae6a19c08f10e3e875c1924
+SHA1: b7be9ab2e760aeb4df8bde88ca5b8fe0f1d5be64
+SHA256: f91dd0cc8ca8040952f662da7a7377e41045c2104c039d1f4a5d409bb3fe025e
 

@@ -1269,6 +1269,26 @@ MD5sum: ff1dde53730443dbfd81e9b876cff26a
 SHA1: 2e29b7c4bdee449168fe545676a9d7dfa869fd9e
 SHA256: 7139949b5847aaa5caf3fbacec14e8383a33ff6e69a7c89b9ce8c7d6a7057dc2
 
+Package: gh
+Version: 2.106.1-1+trixie
+Architecture: arm64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 38956
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.106.1/gh_2.106.1-1+trixie_arm64.deb
+Size: 10662120
+MD5sum: 10f9d844fa7c9e876b8a52b2765c76da
+SHA1: 5399610b9b038b878cf573512738ce9fe32b7aeb
+SHA256: 5cff2cb7adee3a616f8d2e7f416d39d6a22886bfff28f9b3418cf02125d5f92f
+
 Package: chezmoi
 Version: 2.75.0-1+trixie
 Architecture: arm64
@@ -1357,24 +1377,4 @@ Size: 114975228
 MD5sum: 92697add020f859610eb6ae00f6455a2
 SHA1: 4fe3e397e51c9bfcafa2977d7f0999869ad42f88
 SHA256: 5d92d77b4dc31d1109247943c08408e8a1865c6ac2dfbd26e3081263106d4b67
-
-Package: gh
-Version: 2.107.0-1+trixie
-Architecture: arm64
-Section: 
-Priority: optional
-License: MIT
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 38960
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.107.0/gh_2.107.0-1+trixie_arm64.deb
-Size: 10679042
-MD5sum: a67ad4edfd5f0bf16aaea879269eb6dc
-SHA1: 100c43a61139846fd4ad0532e887b033d583a961
-SHA256: 95884d90353957475052be88690714c70a666f98c35da2f85a99f122d52adb90
 
