@@ -1323,25 +1323,6 @@ MD5sum: 7da6f38912aaf44ea6a1a3011644fe20
 SHA1: 8a634fd8b384301eb14ccad7cd38c795f1354390
 SHA256: 875d39cd41032f3a81a87c9bf5e2fb5300ea05d1787e7c60b4d1ba28fa1208a9
 
-Package: glab
-Version: 1.136.0-1+trixie
-Architecture: amd64
-Section: 
-Priority: optional
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 57548
-Depends: git
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-Conflicts: glab
-Replaces: glab
-Provides: glab
-Filename: pool/glab-1.136.0/glab_1.136.0-1+trixie_amd64.deb
-Size: 16610404
-MD5sum: 97604513d4289e9497768df40caf21b1
-SHA1: 0db3fd85d7239b4e3cbba25d7a1ec835048e72b8
-SHA256: e77bbd92a770cdf1b93dea8363e74db7593f4ca095323b248932ae680fc08a03
-
 Package: chezmoi
 Version: 2.75.0-1+trixie
 Architecture: amd64
@@ -1397,4 +1378,23 @@ Size: 9488020
 MD5sum: 1e1b99903618fe4a8724ad58fe9e2953
 SHA1: 87a5f0503315df3a37eb4f96d61b5c7f8e7c9630
 SHA256: 69334e6c35c9235bd1826f74428b83d61a26d987ff310bc17afac6e6c728da7c
+
+Package: glab
+Version: 1.138.0-1+trixie
+Architecture: amd64
+Section: 
+Priority: optional
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 59092
+Depends: git
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+Conflicts: glab
+Replaces: glab
+Provides: glab
+Filename: pool/glab-1.138.0/glab_1.138.0-1+trixie_amd64.deb
+Size: 17203880
+MD5sum: 2ba77b230ab830caa7f056a3f3ca98e2
+SHA1: ab4fe3178fc44bdd61f2ccab27e6cde698af2ea7
+SHA256: 21bf9fb427b44bee3ed26de6d0bab7300eb6783fb1c7d3b8de908fe7d7c5cb87
 
