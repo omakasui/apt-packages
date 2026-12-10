@@ -890,27 +890,6 @@ MD5sum: 804879984504b0b40bf622923f268c15
 SHA1: 16f728f3fc9b9bc8d39e74203e65869b96fefde0
 SHA256: efa1ecfb8e42b55919e0498784c879b345b86b26e75d366a8eb95f50881dec65
 
-Package: tmux
-Version: 3.8-1+trixie
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 1756
-Depends: libc6 (>= 2.38), libtinfo6 (>= 6.5)
-Conflicts: tmux
-Replaces: tmux
-Provides: tmux
-Section: admin
-Priority: optional
-Homepage: https://github.com/tmux/tmux
-Description: Terminal multiplexer.
- Allows creating multiple terminal sessions within a single window,
- with persistent sessions that survive disconnections.
-Filename: pool/tmux-3.8/tmux_3.8-1+trixie_amd64.deb
-Size: 630780
-MD5sum: 69c6bfa55755b7c364da03096235e138
-SHA1: 03afd88c0d3aa4c29c3253bd87ac470347fd2c07
-SHA256: 32474be7d2c024aabe56f3bd0e64eed4c69a24626281b50b580dc27cd542ad8b
-
 Package: walker
 Version: 2.17.2-1+trixie
 Architecture: amd64
@@ -1397,4 +1376,25 @@ Size: 72850930
 MD5sum: 88185ce6811e350fe3f008608d28d7da
 SHA1: c3452326489557ad83cc1b526090964ce994416e
 SHA256: f23ea1b30cfd3755d89dfa68f8b8f93bf08ef9794a5ec026df201ff35914eef1
+
+Package: tmux
+Version: 3.8a-1+trixie
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 1760
+Depends: libc6 (>= 2.38), libtinfo6 (>= 6.5)
+Conflicts: tmux
+Replaces: tmux
+Provides: tmux
+Section: admin
+Priority: optional
+Homepage: https://github.com/tmux/tmux
+Description: Terminal multiplexer.
+ Allows creating multiple terminal sessions within a single window,
+ with persistent sessions that survive disconnections.
+Filename: pool/tmux-3.8a/tmux_3.8a-1+trixie_amd64.deb
+Size: 630154
+MD5sum: d0a04d21373017b7b44050e6a090d967
+SHA1: 10d41c038aa2806b7b197d5c875e7a136271ecdd
+SHA256: 8bf626414667bb994495f8041e3b2d45cd9a63833423bbe92183a58b5558d432
 
