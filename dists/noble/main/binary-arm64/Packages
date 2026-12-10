@@ -1130,26 +1130,6 @@ MD5sum: b61887cb29326af5110f54d452240176
 SHA1: b629d7a9169dfa2b1b16672792f9c83a862a7beb
 SHA256: 19084c000f50e175919ce5770fc9baa8119d74bbc2731c4a0bce26c06c43f56f
 
-Package: gh
-Version: 2.106.1-1+noble
-Architecture: arm64
-Section: 
-Priority: optional
-License: MIT
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 38956
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.106.1/gh_2.106.1-1+noble_arm64.deb
-Size: 10665116
-MD5sum: 515e7676e9a33698e77f3dc98b4c84fb
-SHA1: 9eb98b6bd7b5431e35c8be18b0e02232b9c2cfe8
-SHA256: 6ea6dacf85120196bed70684b003b5d18ff9212487abe9ac54c40b2f3433d46f
-
 Package: chezmoi
 Version: 2.75.0-1+noble
 Architecture: arm64
@@ -1238,4 +1218,24 @@ Size: 114976850
 MD5sum: 36e1898fb1e3e09bd9cd8eeea6fa4ff1
 SHA1: ce989f6084a068a29cd48517ae5c793195db0c15
 SHA256: 801689aa2e83e48e42617a03bae86a73eba63b2fc6b426d200f4606474591f34
+
+Package: gh
+Version: 2.107.0-1+noble
+Architecture: arm64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 38960
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.107.0/gh_2.107.0-1+noble_arm64.deb
+Size: 10679030
+MD5sum: bea0061c5d434dd93e46ff05f613ef68
+SHA1: c233b9596fda7d19b74a554f33272830b9df493c
+SHA256: 33d411442a8880ec842ea250ffe82d72d64dc5be03ec782d2e10f529a1bf251b
 
