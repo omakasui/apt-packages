@@ -1239,26 +1239,6 @@ MD5sum: 4e3d22f79c1fab5f23d16b2c7e6eaa7e
 SHA1: 9fe3733e2da98a038e61b275fc332d4524f2d707
 SHA256: 1f14dc285c42cfaa8181f4799ac947504f26a91bc9b4661d5f31d4c13d4ef531
 
-Package: nvim
-Version: 0.12.7-1+trixie
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 40972
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.4)
-Conflicts: neovim
-Replaces: neovim
-Provides: neovim
-Section: editors
-Priority: optional
-Homepage: https://github.com/neovim/neovim
-Description: Neovim - hyperextensible Vim-based text editor.
- Conflicts with and replaces the distro neovim package.
-Filename: pool/nvim-0.12.7/nvim_0.12.7-1+trixie_amd64.deb
-Size: 9091476
-MD5sum: e62de73821976b9ee24cdcad92e52975
-SHA1: 8318bf937e5d161bdbeb7fff08b475f2968442ad
-SHA256: 769c90a999b5aa2485ecea423aefd3bda09b464f53f3662cbee78bbcc0f04e9e
-
 Package: cliamp
 Version: 2.5.0-1+trixie
 Architecture: amd64
@@ -1397,4 +1377,24 @@ Size: 110813472
 MD5sum: 0f954ce94a3455bf84681496683ecd9d
 SHA1: e67325858181826b6283bc9efcb2dd220e6c513d
 SHA256: 7ddec7aac19f82479886b6f429defb4f1fd1e4aa2d34a883de59247d7e9fc9a4
+
+Package: nvim
+Version: 0.13.0-1+trixie
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 42696
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.4)
+Conflicts: neovim
+Replaces: neovim
+Provides: neovim
+Section: editors
+Priority: optional
+Homepage: https://github.com/neovim/neovim
+Description: Neovim - hyperextensible Vim-based text editor.
+ Conflicts with and replaces the distro neovim package.
+Filename: pool/nvim-0.13.0/nvim_0.13.0-1+trixie_amd64.deb
+Size: 9488020
+MD5sum: 1e1b99903618fe4a8724ad58fe9e2953
+SHA1: 87a5f0503315df3a37eb4f96d61b5c7f8e7c9630
+SHA256: 69334e6c35c9235bd1826f74428b83d61a26d987ff310bc17afac6e6c728da7c
 
