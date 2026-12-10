@@ -1078,23 +1078,6 @@ MD5sum: bd345e51d282da3b8407ca75d0d2002f
 SHA1: fabf77a86f461d80250a8b109795996ab92bb278
 SHA256: 515b9b4347655661d1b901978f74c5cc02812586830f7e550e3743f477993630
 
-Package: zed
-Version: 1.30.2-1+noble
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 234316
-Section: editors
-Priority: optional
-Homepage: https://zed.dev
-Description: High-performance, collaborative code editor built in Rust.
- Installed to /opt/zed.app with a symlink at /usr/bin/zed.
- Features AI integration, real-time collaboration, and fast startup.
-Filename: pool/zed-1.30.2/zed_1.30.2-1+noble_amd64.deb
-Size: 70439438
-MD5sum: a3ae4101a7b5f25ac73e217246357868
-SHA1: f1b13af08dfc670ef5d99b62f076ba25712fc41d
-SHA256: 64fac3f5290593adcf6cd0a425899f984c887d5f7038c659dc1a8744cc93faf2
-
 Package: fastfetch
 Version: 2.72.0-1+noble
 Architecture: amd64
@@ -1223,6 +1206,23 @@ MD5sum: 4687458343ccffed1a4c788fc085b1be
 SHA1: 4b05f50059d8c21e2c593b304ff2d73eb5d78551
 SHA256: 20ab6d27cad345b22683008fc931e0980f1e2e60ce56b31f34694c1bdd17c433
 
+Package: opencode
+Version: 2.5.0-1+noble
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 267216
+Depends: libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/anomalyco/opencode
+Description: AI coding agent CLI and TUI.
+ Supports multiple AI providers, MCP tools, and collaborative sessions.
+Filename: pool/opencode-2.5.0/opencode_2.5.0-1+noble_amd64.deb
+Size: 110813376
+MD5sum: 90e8a99339f8af568bcc477c81a4de9c
+SHA1: 3a107ffe1a997d3cc736ca3e5cd89e0106b097d3
+SHA256: bb704d19559579c67fe242d0f0dfef64a94ffc04a30bdff3b5eaa170fe27a2a7
+
 Package: glab
 Version: 1.138.0-1+noble
 Architecture: amd64
@@ -1242,20 +1242,20 @@ MD5sum: 1a978c05cd6a560423e09b7e75679827
 SHA1: d06e55039d7067128ab6d731412f25144887e495
 SHA256: c4635aa4f68152fb75eaeda1000a486e1eb3954310ef08c2ea4470c7cb0083bf
 
-Package: opencode
-Version: 2.5.1-1+noble
+Package: zed
+Version: 1.32.0-1+noble
 Architecture: amd64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 267928
-Depends: libc6 (>= 2.34)
-Section: utils
+Installed-Size: 241780
+Section: editors
 Priority: optional
-Homepage: https://github.com/anomalyco/opencode
-Description: AI coding agent CLI and TUI.
- Supports multiple AI providers, MCP tools, and collaborative sessions.
-Filename: pool/opencode-2.5.1/opencode_2.5.1-1+noble_amd64.deb
-Size: 111197538
-MD5sum: bafdbba2246ba5be25b9f8edefa44013
-SHA1: 99fee58519b7d81683b1c14e581b18a1b13d834c
-SHA256: b71d8701687a8a11226bf5df640ab238de015dbec45b93b03b03d58aefc44782
+Homepage: https://zed.dev
+Description: High-performance, collaborative code editor built in Rust.
+ Installed to /opt/zed.app with a symlink at /usr/bin/zed.
+ Features AI integration, real-time collaboration, and fast startup.
+Filename: pool/zed-1.32.0/zed_1.32.0-1+noble_amd64.deb
+Size: 72850972
+MD5sum: bd1258cf4194f9207e62545c23b192fb
+SHA1: 83198a244ff04dd07474093c28c1e451b866f21d
+SHA256: 8fe24e514793689a8ff3d75c9dc06ecd5df33e6ca3a07f85f81a03aeece60f34
 
