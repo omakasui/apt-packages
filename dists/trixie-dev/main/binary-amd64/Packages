@@ -15,24 +15,6 @@ MD5sum: d02ef781b479175c8410186ec55c2029
 SHA1: 15d858d7775969251f395aea8c8f5332c4cd8ac6
 SHA256: 601f8520510fd3d9231a13c3926d8864193bc83b61b3d9d3c8682510362bb5fb
 
-Package: asdcontrol
-Version: 0.6.0-1+trixie
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Section: utils
-Priority: optional
-Homepage: https://github.com/omakasui/asdcontrol
-Depends: udev
-Description: Apple Display Brightness Control
- Brightness control for Apple Pro Display XDR and Studio Display on Linux.
- Includes udev rules for sudo-less HID device access.
-Installed-Size: 64
-Filename: pool/asdcontrol-0.6.0/asdcontrol_0.6.0-1+trixie_amd64.deb
-Size: 12228
-MD5sum: c18055104134daa1e2e2237ef747542d
-SHA1: 0bb8d666c549c1768e577bdb63afc2ee03045f6c
-SHA256: 04b8995d1e327d0696903a8ff75e15082298ddc44669c28fac96403933bd47de
-
 Package: elephant-all
 Version: 2.21.0-1+trixie
 Architecture: all
@@ -1397,4 +1379,22 @@ Size: 35344426
 MD5sum: 6be45f60971284c3f087029e3b22942f
 SHA1: ef12a48a9e8f8d8495a41817b2a29882647cd40e
 SHA256: 8043c96f7069dc59c1475c7cccdea43df61bca288d00a951b093d5ca5c1c1cb1
+
+Package: asdcontrol
+Version: 0.6.1-1+trixie
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Section: utils
+Priority: optional
+Homepage: https://github.com/omakasui/asdcontrol
+Depends: udev
+Description: Apple Display Brightness Control
+ Brightness control for Apple Pro Display XDR and Studio Display on Linux.
+ Includes udev rules for sudo-less HID device access.
+Installed-Size: 64
+Filename: pool/asdcontrol-0.6.1/asdcontrol_0.6.1-1+trixie_amd64.deb
+Size: 12500
+MD5sum: a66f05684a585057ab7d8f193234929a
+SHA1: 0e3fe46e9cb2e0528e029186944c5b6135ea7f84
+SHA256: 54c62860421c13a3635d71760e374fa2e4350207061f2376d3f4bb073ca03666
 

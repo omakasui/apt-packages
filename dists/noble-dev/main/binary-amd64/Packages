@@ -32,24 +32,6 @@ MD5sum: e23d392f430f09e4b27a19aede1c5bbc
 SHA1: 948058be9ad1c8020ab5f59bd446ecae9cfe9a13
 SHA256: 3bdf75ff43ca736db3c2015f606e993dead30ce7630af3c7929d27c81f691b14
 
-Package: asdcontrol
-Version: 0.6.0-1+noble
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Section: utils
-Priority: optional
-Homepage: https://github.com/omakasui/asdcontrol
-Depends: udev
-Description: Apple Display Brightness Control
- Brightness control for Apple Pro Display XDR and Studio Display on Linux.
- Includes udev rules for sudo-less HID device access.
-Installed-Size: 64
-Filename: pool/asdcontrol-0.6.0/asdcontrol_0.6.0-1+noble_amd64.deb
-Size: 12228
-MD5sum: 70186709427da230235d1cfb252bd691
-SHA1: a470c0e6738ae2fbb62001adcea9b10e8a8d582d
-SHA256: 8937671853e14a173565cb64d03234e7a7c9321bcc360d83a13a818288f3f9f6
-
 Package: elephant-all
 Version: 2.21.0-1+noble
 Architecture: all
@@ -1258,4 +1240,22 @@ Size: 35344712
 MD5sum: f3cf06be4afe4fdb35647447bd9ce407
 SHA1: 30dab4b75e19528e96627c8a9ede382767de934f
 SHA256: 76501f4a9a549a96ab2f30cc5603459c40483a888fa918a4c635904c1db87c3f
+
+Package: asdcontrol
+Version: 0.6.1-1+noble
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Section: utils
+Priority: optional
+Homepage: https://github.com/omakasui/asdcontrol
+Depends: udev
+Description: Apple Display Brightness Control
+ Brightness control for Apple Pro Display XDR and Studio Display on Linux.
+ Includes udev rules for sudo-less HID device access.
+Installed-Size: 64
+Filename: pool/asdcontrol-0.6.1/asdcontrol_0.6.1-1+noble_amd64.deb
+Size: 12498
+MD5sum: c16229d83c7f9de7b3d1f2d4d75b8198
+SHA1: a9e9d1c4caf10df561de2fbb1756b8f6fdf19e45
+SHA256: d84b4d78c3d36f6bb4a690da51ec3578185a3133e604ae224e1e6a9a090e309a
 
