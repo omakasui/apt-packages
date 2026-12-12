@@ -15,24 +15,6 @@ MD5sum: f30618dc1c430535996d92de0da0b40c
 SHA1: ec9f87dd0a910a9b3b33aa443e22c4cabea13d5e
 SHA256: 530de7fbb4937551b071ac719511cdc6fee8d3f363cf790b96e4f8937e0f0ee1
 
-Package: asdcontrol
-Version: 0.6.0-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Section: utils
-Priority: optional
-Homepage: https://github.com/omakasui/asdcontrol
-Depends: udev
-Description: Apple Display Brightness Control
- Brightness control for Apple Pro Display XDR and Studio Display on Linux.
- Includes udev rules for sudo-less HID device access.
-Installed-Size: 100
-Filename: pool/asdcontrol-0.6.0/asdcontrol_0.6.0-1+resolute_arm64.deb
-Size: 11722
-MD5sum: 36c8b0143912918aea062969390c6b68
-SHA1: b989caaebce68f977b7a944198a67442701b0622
-SHA256: 9ec4e5b09d3f416c4439b0290ebc1b2bc6828d0b29de20634b869121440fb3de
-
 Package: elephant-all
 Version: 2.21.0-1+resolute
 Architecture: all
@@ -130,22 +112,6 @@ Size: 8834
 MD5sum: e899fbb5ac7ec84aa0e41bb4596cdc41
 SHA1: 3c0223f3ed028d572e24cb5696974cfaab62c437
 SHA256: f2aae4d92b529c595b33a240daf32d887b858e2f0951e321e5767d7e9977d011
-
-Package: zoxide
-Version: 0.10.0-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 1036
-Section: utils
-Priority: optional
-Homepage: https://github.com/ajeetdsouza/zoxide
-Description: A smarter cd command, inspired by z and autojump.
- Learns your most-used directories and lets you jump to them quickly.
-Filename: pool/zoxide-0.10.0/zoxide_0.10.0-1+resolute_arm64.deb
-Size: 462146
-MD5sum: 618bb4eeb4b90cab0ac136ca652e678a
-SHA1: 89bb7aa5c82613e22d42c1ec8e94e99223f77f78
-SHA256: bd98da790fa102d649dcb997f44bc8bd7a7c2f0c879030a54c24baa7d312055e
 
 Package: python3-terminaltexteffects
 Version: 0.15.0-1+resolute
@@ -810,27 +776,6 @@ MD5sum: 68b71fbcc93f3d5b1517475191c2b2df
 SHA1: 5763ba4656e5ae3128eb76b3b253119d09abe2f5
 SHA256: ee568e0d2419b274b845be4a5253b7c5e713a03ab48aa5c739dbf8adbf5dd950
 
-Package: tmux
-Version: 3.8-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 1828
-Depends: libc6 (>= 2.42), libtinfo6 (>= 6.5)
-Conflicts: tmux
-Replaces: tmux
-Provides: tmux
-Section: admin
-Priority: optional
-Homepage: https://github.com/tmux/tmux
-Description: Terminal multiplexer.
- Allows creating multiple terminal sessions within a single window,
- with persistent sessions that survive disconnections.
-Filename: pool/tmux-3.8/tmux_3.8-1+resolute_arm64.deb
-Size: 619128
-MD5sum: c41e468d2b71b250da791120e9644659
-SHA1: bcbb807fb54cae2b654b762a39d7c299bf6f1e8d
-SHA256: 49169c6df0534ae693818e8955fcfc2b721d94a8044f212799a60690087a0d5d
-
 Package: walker
 Version: 2.17.2-1+resolute
 Architecture: arm64
@@ -847,21 +792,6 @@ Size: 2186924
 MD5sum: 4092bc90027fa455f4b98a74e7c9b8c7
 SHA1: cc662edb2448569228e0465f7afe5c598f721929
 SHA256: 13dde96bb708dffe1613fc71852031831a855cc44b372ffc447320e37593ed2c
-
-Package: starship
-Version: 1.27.0-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 10320
-Section: shells
-Priority: optional
-Homepage: https://starship.rs
-Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
-Filename: pool/starship-1.27.0/starship_1.27.0-1+resolute_arm64.deb
-Size: 3661898
-MD5sum: c7cc0283fb046f29821dd95dd0250485
-SHA1: 8b6fc755094f0cc7b2cfe1fb61d6846798697562
-SHA256: bb19d07d024e7263bbd9eec1b593fff5f05df2f599e9760e6ecc63942f9eff53
 
 Package: forgejo-cli
 Version: 0.7.0-1+resolute
@@ -1122,26 +1052,6 @@ MD5sum: cd7576315dcac96f3a215cff16686b14
 SHA1: 91907bfa34589a69162f76900113bd4059bb48da
 SHA256: 07ef152a259fcb3f59a0e6ac55f9cf785bc48e0b9bf4140e8650ab3c6e0039b1
 
-Package: nvim
-Version: 0.12.7-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41056
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
-Conflicts: neovim
-Replaces: neovim
-Provides: neovim
-Section: editors
-Priority: optional
-Homepage: https://github.com/neovim/neovim
-Description: Neovim - hyperextensible Vim-based text editor.
- Conflicts with and replaces the distro neovim package.
-Filename: pool/nvim-0.12.7/nvim_0.12.7-1+resolute_arm64.deb
-Size: 9012880
-MD5sum: b439161bb441987d0c343f4c2b955170
-SHA1: 0454d2026e933f2d5ef19fbc69a7a5fa189c1abe
-SHA256: fd5424713e95444f44d2df3868456283ca31022575796411147cc756cbff40fa
-
 Package: cliamp
 Version: 2.5.0-1+resolute
 Architecture: arm64
@@ -1157,6 +1067,22 @@ Size: 15940608
 MD5sum: 8d6e6c3339016da7bf3b8e3ae5fab671
 SHA1: 881a82e1dd10a040f49f20c96060dce7c08119c1
 SHA256: 2c1b993501d43920c591425f2499416edc8995826e97cc1642019a278dfa11e3
+
+Package: zoxide
+Version: 0.11.0-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 1108
+Section: utils
+Priority: optional
+Homepage: https://github.com/ajeetdsouza/zoxide
+Description: A smarter cd command, inspired by z and autojump.
+ Learns your most-used directories and lets you jump to them quickly.
+Filename: pool/zoxide-0.11.0/zoxide_0.11.0-1+resolute_arm64.deb
+Size: 474232
+MD5sum: bc63f0275382eb96fb9dbf43ce888f68
+SHA1: 78a7b60c42da03f56d41bf85f33191a969da10ad
+SHA256: df3282870a9084fb1a18875c521d0dd3bfb5d50ad07cf094a7081c1d6f992205
 
 Package: gh
 Version: 2.106.1-1+resolute
@@ -1177,6 +1103,21 @@ Size: 10665136
 MD5sum: 4c6a2bf97b50c21806e8f72e89ab5960
 SHA1: e8bc03509154c93c20a26fbbf6e4654774814583
 SHA256: b58a72b2f309cd2ab9bb1f52baea1bb284f5a00058a6f40acff10c79062da0f5
+
+Package: starship
+Version: 1.28.0-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 9904
+Section: shells
+Priority: optional
+Homepage: https://starship.rs
+Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
+Filename: pool/starship-1.28.0/starship_1.28.0-1+resolute_arm64.deb
+Size: 3453328
+MD5sum: b94e426c569637d2a421b2ecbf7e951d
+SHA1: 9846ffdc0d4dbd4f71d43d8d64d4e527709a1b57
+SHA256: 9479da10ea7e59116fdb93d0b98d089f5f9048d813a2c99e87ae9bf12cae2d0f
 
 Package: chezmoi
 Version: 2.75.0-1+resolute
@@ -1214,6 +1155,26 @@ MD5sum: 7c5a2b937593f2b4ff9db327f2d5529f
 SHA1: ea0d1d5200b04191a95bd3b025418b88b23c665a
 SHA256: 29dd18fcc6b008761ede490431d6f62ff6e1798b9345980a5b49c9809bf2bca2
 
+Package: nvim
+Version: 0.13.0-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 42788
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Conflicts: neovim
+Replaces: neovim
+Provides: neovim
+Section: editors
+Priority: optional
+Homepage: https://github.com/neovim/neovim
+Description: Neovim - hyperextensible Vim-based text editor.
+ Conflicts with and replaces the distro neovim package.
+Filename: pool/nvim-0.13.0/nvim_0.13.0-1+resolute_arm64.deb
+Size: 9414132
+MD5sum: 972bb635daf71fc1ac0571c6600c1b6c
+SHA1: 6a20c64724dfc861f9958eee01162dd96280c8c0
+SHA256: 74066046fbc7f53d8251c7f2daa8bf29925e80d008315c06fcef5b315948d2e3
+
 Package: glab
 Version: 1.138.0-1+resolute
 Architecture: arm64
@@ -1250,6 +1211,27 @@ MD5sum: b6c1191e2198e9836db409c320028feb
 SHA1: a0dbda31487d4e274eb4f18d9005f444b42f411d
 SHA256: 8c9cf9c2776c69271b62b5b48420df3422849ba678536b161835e9429236cf66
 
+Package: tmux
+Version: 3.8a-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 1764
+Depends: libc6 (>= 2.42), libtinfo6 (>= 6.5)
+Conflicts: tmux
+Replaces: tmux
+Provides: tmux
+Section: admin
+Priority: optional
+Homepage: https://github.com/tmux/tmux
+Description: Terminal multiplexer.
+ Allows creating multiple terminal sessions within a single window,
+ with persistent sessions that survive disconnections.
+Filename: pool/tmux-3.8a/tmux_3.8a-1+resolute_arm64.deb
+Size: 619086
+MD5sum: b103eefd249426d5ca9ed67ba9ef0f74
+SHA1: 8ce766640ad9ed880cc3f16d4219edb38bd051ac
+SHA256: ad8c50c44d2327a9fd311616b53c73472ad967d0095cccdbc7682332aaebabd8
+
 Package: zen-browser
 Version: 1.26b-1+resolute
 Architecture: arm64
@@ -1281,4 +1263,22 @@ Size: 34516162
 MD5sum: 5db9cd3780ea831faf953d04816630f3
 SHA1: 062ab8e1573cfca566c25582e088ea4a4c912378
 SHA256: 2e53a677cd95739d0f83d935e3025bfbc07aacee8d396b583b16fa237a4e90d0
+
+Package: asdcontrol
+Version: 0.6.1-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Section: utils
+Priority: optional
+Homepage: https://github.com/omakasui/asdcontrol
+Depends: udev
+Description: Apple Display Brightness Control
+ Brightness control for Apple Pro Display XDR and Studio Display on Linux.
+ Includes udev rules for sudo-less HID device access.
+Installed-Size: 100
+Filename: pool/asdcontrol-0.6.1/asdcontrol_0.6.1-1+resolute_arm64.deb
+Size: 11838
+MD5sum: d43354a88c30075deef4e7907176d68d
+SHA1: c380c448556b41ae6c9c7816da2d356b61058fb9
+SHA256: 9083295c035ec2b6678db58b0ebc2f7772fc0f36f9961889af486fd11ceab04b
 

@@ -15,24 +15,6 @@ MD5sum: dce3dcdd40415950ed3042f0ccf2fd82
 SHA1: 2bb158f9279ed432d90bd642b201935aef3f0fdd
 SHA256: f5219d7772cd05b78f93131223ca62357f1b3f05bf6455d930db0a1f920788a4
 
-Package: asdcontrol
-Version: 0.6.0-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Section: utils
-Priority: optional
-Homepage: https://github.com/omakasui/asdcontrol
-Depends: udev
-Description: Apple Display Brightness Control
- Brightness control for Apple Pro Display XDR and Studio Display on Linux.
- Includes udev rules for sudo-less HID device access.
-Installed-Size: 100
-Filename: pool/asdcontrol-0.6.0/asdcontrol_0.6.0-1+trixie_arm64.deb
-Size: 11712
-MD5sum: 13b845983517d192dc8f8f93b77ef63b
-SHA1: 52101ef210ec9df7288b57a7ad686fbf6c680c8f
-SHA256: 7122f55dcec30b81deba3c5f7185ff2228a676a92f00c37c272fb2e9cb8d5962
-
 Package: elephant-all
 Version: 2.21.0-1+trixie
 Architecture: all
@@ -226,22 +208,6 @@ Size: 50136
 MD5sum: 11d8a84fff6d4e13316caa80e60d36a1
 SHA1: 8597ab66cbc1e8cd58209d3ff6e904cf1aff86d9
 SHA256: 7d9ac45cf24be58451c4e2d55b870f987f8611e543e2b78ccb9e0f2f773d47b7
-
-Package: zoxide
-Version: 0.10.0-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 1036
-Section: utils
-Priority: optional
-Homepage: https://github.com/ajeetdsouza/zoxide
-Description: A smarter cd command, inspired by z and autojump.
- Learns your most-used directories and lets you jump to them quickly.
-Filename: pool/zoxide-0.10.0/zoxide_0.10.0-1+trixie_arm64.deb
-Size: 462130
-MD5sum: 829c6f451d52a1f4fa415600fb4cf08b
-SHA1: eb00ac79a159fd4ec6acf04e5951d7e35cd95e17
-SHA256: de3f5464b84335cf40f905f93592437f37542f4fd998beb0613fa24229253018
 
 Package: python3-terminaltexteffects
 Version: 0.15.0-1+trixie
@@ -906,27 +872,6 @@ MD5sum: dd30679186473471c7855eef928733b7
 SHA1: c76129deb3c1187f37df5f2894c5a5020cf6bc28
 SHA256: a912c8cb067e4d8f5d34d1119d5e4ce4b41637c6b77d3f3639ac2f5b1787aee7
 
-Package: tmux
-Version: 3.8-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 1768
-Depends: libc6 (>= 2.38), libtinfo6 (>= 6.5)
-Conflicts: tmux
-Replaces: tmux
-Provides: tmux
-Section: admin
-Priority: optional
-Homepage: https://github.com/tmux/tmux
-Description: Terminal multiplexer.
- Allows creating multiple terminal sessions within a single window,
- with persistent sessions that survive disconnections.
-Filename: pool/tmux-3.8/tmux_3.8-1+trixie_arm64.deb
-Size: 609006
-MD5sum: 945901c57e10b8f2485db8c69b263871
-SHA1: d0ed3aac8aa38727c12fc96447b8b2269ee45b48
-SHA256: ccc67e3f19104b7d56dea7453b7a977c7cf122e1cbe4a3a9633917224504d7ab
-
 Package: walker
 Version: 2.17.2-1+trixie
 Architecture: arm64
@@ -943,21 +888,6 @@ Size: 2187062
 MD5sum: b046688410117b7cb5b6506261faf623
 SHA1: 1be8baf4fccd931e11902d3b5cdcd6a183aea423
 SHA256: 9c481998d38aec9a87541111b6fe88538626fb98fb304657249c9a25968869cd
-
-Package: starship
-Version: 1.27.0-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 10320
-Section: shells
-Priority: optional
-Homepage: https://starship.rs
-Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
-Filename: pool/starship-1.27.0/starship_1.27.0-1+trixie_arm64.deb
-Size: 3661892
-MD5sum: 33b5cda14196a5ed022cd28a62d1b44e
-SHA1: 778b38c9dc4a46925d19704b1cb6125bae851862
-SHA256: 42b905e72b92b24d1b599ab72d741af249e60a1498f338bdfc8b48d55c2afbeb
 
 Package: forgejo-cli
 Version: 0.7.0-1+trixie
@@ -1218,26 +1148,6 @@ MD5sum: b98c7a056fe20558264941cb387e9196
 SHA1: b26aea54a53c0720c8c3c8f364878c05f55e8a9a
 SHA256: bbb031deeba57ee3eb3ccfb3a8e6a47fef709848873bc6581c6fb711f092c905
 
-Package: nvim
-Version: 0.12.7-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41056
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
-Conflicts: neovim
-Replaces: neovim
-Provides: neovim
-Section: editors
-Priority: optional
-Homepage: https://github.com/neovim/neovim
-Description: Neovim - hyperextensible Vim-based text editor.
- Conflicts with and replaces the distro neovim package.
-Filename: pool/nvim-0.12.7/nvim_0.12.7-1+trixie_arm64.deb
-Size: 9006078
-MD5sum: cdb6586b76876e07f841a9c1eb79e19f
-SHA1: 8a978c29f28e70873815b55d7712d1196e4ba47b
-SHA256: 5525ec9206251348f3a14fca1d54f6186f10521c0acc327ffaae7e8495330fb4
-
 Package: cliamp
 Version: 2.5.0-1+trixie
 Architecture: arm64
@@ -1253,6 +1163,22 @@ Size: 15940694
 MD5sum: ff1dde53730443dbfd81e9b876cff26a
 SHA1: 2e29b7c4bdee449168fe545676a9d7dfa869fd9e
 SHA256: 7139949b5847aaa5caf3fbacec14e8383a33ff6e69a7c89b9ce8c7d6a7057dc2
+
+Package: zoxide
+Version: 0.11.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 1108
+Section: utils
+Priority: optional
+Homepage: https://github.com/ajeetdsouza/zoxide
+Description: A smarter cd command, inspired by z and autojump.
+ Learns your most-used directories and lets you jump to them quickly.
+Filename: pool/zoxide-0.11.0/zoxide_0.11.0-1+trixie_arm64.deb
+Size: 474224
+MD5sum: 6c21eed65a876831a8019c0d61279ab1
+SHA1: d19ba606f7e1b4801cec4bf088e876368baeb842
+SHA256: fdf19fac5355ad6a5270e6ad6aa03818fc68374e0db3eb47420980fec1c7ca17
 
 Package: gh
 Version: 2.106.1-1+trixie
@@ -1273,6 +1199,21 @@ Size: 10662120
 MD5sum: 10f9d844fa7c9e876b8a52b2765c76da
 SHA1: 5399610b9b038b878cf573512738ce9fe32b7aeb
 SHA256: 5cff2cb7adee3a616f8d2e7f416d39d6a22886bfff28f9b3418cf02125d5f92f
+
+Package: starship
+Version: 1.28.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 9904
+Section: shells
+Priority: optional
+Homepage: https://starship.rs
+Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell.
+Filename: pool/starship-1.28.0/starship_1.28.0-1+trixie_arm64.deb
+Size: 3453328
+MD5sum: 2c86c3c3bd5e5b8182fd49b5e352c773
+SHA1: 9134e919bafd34cee6602d72778e262694c2f8bc
+SHA256: 9cbf99e22ef63b2f2b535dbc8c03284dacbb0d44d841bec995b3419a6b26106b
 
 Package: chezmoi
 Version: 2.75.0-1+trixie
@@ -1310,6 +1251,26 @@ MD5sum: 5cdd54b9de6512b7d2be9d8e9090de45
 SHA1: b5b086ded39d6c7392e22e7d5abad604652b7114
 SHA256: fd125b81fec0c30aca5dcb1308664d377d78f8c3e70ff6d3ca96e4eda680cfc5
 
+Package: nvim
+Version: 0.13.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 42788
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Conflicts: neovim
+Replaces: neovim
+Provides: neovim
+Section: editors
+Priority: optional
+Homepage: https://github.com/neovim/neovim
+Description: Neovim - hyperextensible Vim-based text editor.
+ Conflicts with and replaces the distro neovim package.
+Filename: pool/nvim-0.13.0/nvim_0.13.0-1+trixie_arm64.deb
+Size: 9413234
+MD5sum: c1b9746687c6a8b9391f70a48f1049cb
+SHA1: 650062db7413e7a0792ab64d10d8efadc02a237b
+SHA256: 6aeca7744d0e0a9f278c1ab79caef95b96572e3307aa7eab967a32b209bd3ad6
+
 Package: glab
 Version: 1.138.0-1+trixie
 Architecture: arm64
@@ -1346,6 +1307,27 @@ MD5sum: 1baef8d2cd3fd9832d02f431103ffd72
 SHA1: a47aadfb008f529bc56785dd4b8bdc18f5e40694
 SHA256: a3db4b9d03d15c4fe5230aae03dd557c39eddbfcd5501d06dfa3abf2898616a4
 
+Package: tmux
+Version: 3.8a-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 1768
+Depends: libc6 (>= 2.38), libtinfo6 (>= 6.5)
+Conflicts: tmux
+Replaces: tmux
+Provides: tmux
+Section: admin
+Priority: optional
+Homepage: https://github.com/tmux/tmux
+Description: Terminal multiplexer.
+ Allows creating multiple terminal sessions within a single window,
+ with persistent sessions that survive disconnections.
+Filename: pool/tmux-3.8a/tmux_3.8a-1+trixie_arm64.deb
+Size: 605650
+MD5sum: 608fabb610634ebc5a2f890d151a2536
+SHA1: acc8b6606bd81c7b205d46274163b1facb684f25
+SHA256: 8b4e134543423f71f59a1e3c30985ef7f096092146e61b5c468f783f462cb1f9
+
 Package: zen-browser
 Version: 1.26b-1+trixie
 Architecture: arm64
@@ -1377,4 +1359,22 @@ Size: 34516296
 MD5sum: 04e6fce022ddfb5f3affdd98fdade2e2
 SHA1: b4b3a3a1ff5f32b3f8f1e1e2c6cc4953410e85d2
 SHA256: 07be5e9a58cc459c4bfb1e49396b60b894b1b6253612ddd7232c9f0b4c413033
+
+Package: asdcontrol
+Version: 0.6.1-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Section: utils
+Priority: optional
+Homepage: https://github.com/omakasui/asdcontrol
+Depends: udev
+Description: Apple Display Brightness Control
+ Brightness control for Apple Pro Display XDR and Studio Display on Linux.
+ Includes udev rules for sudo-less HID device access.
+Installed-Size: 100
+Filename: pool/asdcontrol-0.6.1/asdcontrol_0.6.1-1+trixie_arm64.deb
+Size: 11840
+MD5sum: baa395aefd229196d59cc768cf4fd5d6
+SHA1: 524a4ce1a77460d71e9715b4272455794e73fa56
+SHA256: df7094f0c2dbbf24bf6cb7f36b93777176aa3690c4bdab21e6536b04ad819330
 
