@@ -1020,23 +1020,6 @@ MD5sum: 53238140beb2fc603a882e93b476425d
 SHA1: 10949c72c881f68e9963ffcbbed12765b3b0a8bb
 SHA256: 7ad9d38c2bb4dbb1bd0c67a7b3d192b3fe58a25b32648232169c7cb7dce8eefb
 
-Package: lazygit
-Version: 0.66.3-1+trixie
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 20160
-Depends: git
-Section: vcs
-Priority: optional
-Homepage: https://github.com/jesseduffield/lazygit
-Description: Simple terminal UI for git commands.
- Provides a keyboard-driven git interface inside any terminal.
-Filename: pool/lazygit-0.66.3/lazygit_0.66.3-1+trixie_amd64.deb
-Size: 5872604
-MD5sum: cec6e17c1da1eebc6129d1657a2cfe8f
-SHA1: ab7f080305b4d86eff59cbcefc288176043b0d09
-SHA256: 85e97ca008a174a299de6a2d0bf0546da360820821a5820f584776c8819cb7e5
-
 Package: kitty
 Version: 0.51.1-1+trixie
 Architecture: amd64
@@ -1397,4 +1380,21 @@ Size: 24343038
 MD5sum: 311a520057e29b399429285f2d1cfd43
 SHA1: db260cb4b9066d4b25e59102f6bc7ac29800a216
 SHA256: a75496589200f28a6d46a7a677f7bd0f81258797fe52efa855424365c73add0e
+
+Package: lazygit
+Version: 0.68.0-1+trixie
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 21384
+Depends: git
+Section: vcs
+Priority: optional
+Homepage: https://github.com/jesseduffield/lazygit
+Description: Simple terminal UI for git commands.
+ Provides a keyboard-driven git interface inside any terminal.
+Filename: pool/lazygit-0.68.0/lazygit_0.68.0-1+trixie_amd64.deb
+Size: 6358776
+MD5sum: 879669e90f079a4d45301ef196d43d50
+SHA1: ca15d485866f1b60937d3ea759f3d30b4444033e
+SHA256: 2b85a98d62b1e4ee68e8bb7b11da50f5bc7fc428e30f3f6ba19ae36bdfbdab3f
 
