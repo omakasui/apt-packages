@@ -172,25 +172,6 @@ MD5sum: 5ae0c26ae878a6343477f69a2285bd1d
 SHA1: 0ba8416e3e1fe6b6be568104dba2edaa41237309
 SHA256: d4c3062240f42f91acd0fbbe16bae71968dc546ca30bea9813b7c35d5911d58b
 
-Package: localsend
-Version: 1.18.2-1+resolute
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Section: x11
-Priority: optional
-Essential: no
-Installed-Size: 89732
-Description: An open source cross-platform alternative to AirDrop
-Homepage: https://localsend.org/
-Depends: libappindicator3-1 | libayatana-appindicator3-1, gir1.2-appindicator3-0.1 | gir1.2-ayatanaappindicator3-0.1, libayatana-ido3-0.4-0, xdg-user-dirs
-Pre-Depends: libc6 (>= 2.31)
-Uploaders: TheGB0077 <gb.lima.dev@gmail.com>
-Filename: pool/localsend-1.18.2/localsend_1.18.2-1+resolute_amd64.deb
-Size: 24446144
-MD5sum: 7f9e63cfdb7295a718966d12b7725954
-SHA1: f120a399ff319d4079600c0b20fb191cc41f2989
-SHA256: 7ca29f01e16541a77b6125a917d50f7a12dd3b4d2de349a2902d5d9b4bf85462
-
 Package: libgtk4-layer-shell0
 Version: 1.1.0-1+resolute
 Architecture: amd64
@@ -1301,4 +1282,23 @@ Size: 12506
 MD5sum: 6169c2bbc491641b2f0f27372ec6b6b7
 SHA1: 2766631f503df085abe052b831abb880c7de8b79
 SHA256: 3c6b9ca04c8b06b134b33c57f56e5409cbca0a742f26340636ac32893d6cac4c
+
+Package: localsend
+Version: 1.19.1-1+resolute
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Section: x11
+Priority: optional
+Essential: no
+Installed-Size: 89780
+Description: An open source cross-platform alternative to AirDrop
+Homepage: https://localsend.org/
+Depends: libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs
+Pre-Depends: libc6 (>= 2.34)
+Uploaders: TheGB0077 <gb.lima.dev@gmail.com>
+Filename: pool/localsend-1.19.1/localsend_1.19.1-1+resolute_amd64.deb
+Size: 24343036
+MD5sum: 2d416f1e3437269e577c9567bc1fd8ea
+SHA1: ca3adb26351a3205acae1093ab0fc553622846d7
+SHA256: 2b41f69dd97bcdc89fc616a8ff462522a98483c8f5a1a1b414ff7b9f2266ef10
 
