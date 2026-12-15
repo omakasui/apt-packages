@@ -1033,22 +1033,6 @@ MD5sum: 32a455ce05e2105c4d69b72603993ce3
 SHA1: 8771887107f47dfea7dee60099859b1125813000
 SHA256: d74bbc850bca373ea9141b1306da08e4045088d62c97676aab68f84f2bd61d3d
 
-Package: cliamp
-Version: 2.5.0-1+resolute
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 73308
-Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
-Section: utils
-Priority: optional
-Homepage: https://github.com/bjarneo/cliamp
-Description: Command-line audio player for Linux.
-Filename: pool/cliamp-2.5.0/cliamp_2.5.0-1+resolute_amd64.deb
-Size: 17657400
-MD5sum: 60aa09a056067562ac5962f288e9752d
-SHA1: 7c4debd71f7faf5dcd9188f48c27b06f699c0614
-SHA256: 6f37d0ea9aadba8746b761da824b2254341a0ecc725f0ceb236bbce2b8675556
-
 Package: zoxide
 Version: 0.11.0-1+resolute
 Architecture: amd64
@@ -1301,4 +1285,20 @@ Size: 17376202
 MD5sum: b32f788dde6e9d9fc53a140d8e58ec9a
 SHA1: 27da6629e5727ecde58318349dac7d13b33cd560
 SHA256: ba12e0c3603d1d9e5ebf416499a086658ef8b6332908bcb4b5c085c18516a478
+
+Package: cliamp
+Version: 3.0.2-1+resolute
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 35956
+Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/bjarneo/cliamp
+Description: Command-line audio player for Linux.
+Filename: pool/cliamp-3.0.2/cliamp_3.0.2-1+resolute_amd64.deb
+Size: 10713622
+MD5sum: 17b60cfb3696d5d8149ba83ed5d0ecc4
+SHA1: 6af98af0ac3b254281977380bde76d99e91be2a4
+SHA256: 52baba9c1cbba0d3d4084f19a1d355c739e75cdd8a0881035ee280514971da5d
 
