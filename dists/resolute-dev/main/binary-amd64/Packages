@@ -904,26 +904,6 @@ MD5sum: 2c71a091ca01bb62e6f787e2c79bac01
 SHA1: a21d239ac7f3cf9a16e617f988c18af96f32d02f
 SHA256: bf4067d8c83c554c43945f95018b4224201c42fa3d15682b87e6557c040fac57
 
-Package: fzf
-Version: 0.75.0-1+resolute
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 5424
-Conflicts: fzf
-Replaces: fzf
-Provides: fzf
-Section: utils
-Priority: optional
-Homepage: https://junegunn.github.io/fzf/
-Description: A general-purpose command-line fuzzy finder.
- Interactive filter for files, command history, processes, git commits
- and more.
-Filename: pool/fzf-0.75.0/fzf_0.75.0-1+resolute_amd64.deb
-Size: 1930074
-MD5sum: 8899a739e78a4d8eca9490ee3f25bf5b
-SHA1: 4c1c9f7b1b44abe8f3dd8253270e4fc5225c415e
-SHA256: 2ea86b6e76668354eb3c0c6bf01cc4a03fb667ceadf4dec095cc2164484f8b46
-
 Package: kitty
 Version: 0.51.1-1+resolute
 Architecture: amd64
@@ -1015,6 +995,22 @@ Size: 117707782
 MD5sum: 32a455ce05e2105c4d69b72603993ce3
 SHA1: 8771887107f47dfea7dee60099859b1125813000
 SHA256: d74bbc850bca373ea9141b1306da08e4045088d62c97676aab68f84f2bd61d3d
+
+Package: cliamp
+Version: 2.5.0-1+resolute
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 73308
+Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/bjarneo/cliamp
+Description: Command-line audio player for Linux.
+Filename: pool/cliamp-2.5.0/cliamp_2.5.0-1+resolute_amd64.deb
+Size: 17657400
+MD5sum: 60aa09a056067562ac5962f288e9752d
+SHA1: 7c4debd71f7faf5dcd9188f48c27b06f699c0614
+SHA256: 6f37d0ea9aadba8746b761da824b2254341a0ecc725f0ceb236bbce2b8675556
 
 Package: zoxide
 Version: 0.11.0-1+resolute
@@ -1286,19 +1282,23 @@ MD5sum: b32f788dde6e9d9fc53a140d8e58ec9a
 SHA1: 27da6629e5727ecde58318349dac7d13b33cd560
 SHA256: ba12e0c3603d1d9e5ebf416499a086658ef8b6332908bcb4b5c085c18516a478
 
-Package: cliamp
-Version: 3.0.2-1+resolute
+Package: fzf
+Version: 0.76.0-1+resolute
 Architecture: amd64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 35956
-Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Installed-Size: 5572
+Conflicts: fzf
+Replaces: fzf
+Provides: fzf
 Section: utils
 Priority: optional
-Homepage: https://github.com/bjarneo/cliamp
-Description: Command-line audio player for Linux.
-Filename: pool/cliamp-3.0.2/cliamp_3.0.2-1+resolute_amd64.deb
-Size: 10713622
-MD5sum: 17b60cfb3696d5d8149ba83ed5d0ecc4
-SHA1: 6af98af0ac3b254281977380bde76d99e91be2a4
-SHA256: 52baba9c1cbba0d3d4084f19a1d355c739e75cdd8a0881035ee280514971da5d
+Homepage: https://junegunn.github.io/fzf/
+Description: A general-purpose command-line fuzzy finder.
+ Interactive filter for files, command history, processes, git commits
+ and more.
+Filename: pool/fzf-0.76.0/fzf_0.76.0-1+resolute_amd64.deb
+Size: 1985818
+MD5sum: 2bcce00450a285564503484efb57d045
+SHA1: 821861b52f656d5543f0d8482fcaf0c97f2c8a9f
+SHA256: 4fc90e05c42d468cf620e0f7232c4c2004f6f9a980b48efd9e55e5650a740135
 
