@@ -1252,23 +1252,6 @@ MD5sum: c1b9746687c6a8b9391f70a48f1049cb
 SHA1: 650062db7413e7a0792ab64d10d8efadc02a237b
 SHA256: 6aeca7744d0e0a9f278c1ab79caef95b96572e3307aa7eab967a32b209bd3ad6
 
-Package: zed
-Version: 1.32.0-1+trixie
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 199008
-Section: editors
-Priority: optional
-Homepage: https://zed.dev
-Description: High-performance, collaborative code editor built in Rust.
- Installed to /opt/zed.app with a symlink at /usr/bin/zed.
- Features AI integration, real-time collaboration, and fast startup.
-Filename: pool/zed-1.32.0/zed_1.32.0-1+trixie_arm64.deb
-Size: 70009284
-MD5sum: 1baef8d2cd3fd9832d02f431103ffd72
-SHA1: a47aadfb008f529bc56785dd4b8bdc18f5e40694
-SHA256: a3db4b9d03d15c4fe5230aae03dd557c39eddbfcd5501d06dfa3abf2898616a4
-
 Package: tmux
 Version: 3.8a-1+trixie
 Architecture: arm64
@@ -1377,4 +1360,21 @@ Size: 15659988
 MD5sum: c317a7f40e8b6ea5067e525beb7e8626
 SHA1: 84bc60656a686cf6521ca63fc599f438b26db060
 SHA256: e13f194616d500c4958ed76c355299abda917a6ce01ddc00d3fce20947d6261b
+
+Package: zed
+Version: 1.33.0-1+trixie
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 208080
+Section: editors
+Priority: optional
+Homepage: https://zed.dev
+Description: High-performance, collaborative code editor built in Rust.
+ Installed to /opt/zed.app with a symlink at /usr/bin/zed.
+ Features AI integration, real-time collaboration, and fast startup.
+Filename: pool/zed-1.33.0/zed_1.33.0-1+trixie_arm64.deb
+Size: 73702422
+MD5sum: 855f9e87160c95869292b6e8d72b1701
+SHA1: 0ba439908e0faf32722aa62160a46223354af555
+SHA256: cdfdb195ab429bf79f98b3e5a8a4047a96c00b0ba388dee0f800f8f8998c51e8
 
