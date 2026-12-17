@@ -1022,26 +1022,6 @@ MD5sum: 52040c245fd949ad715500f16eb3c8d6
 SHA1: d4e22130ad768c07e43241f418297c59c06693a6
 SHA256: 5837426a858bcdbe17d818c8a0bd0af3b3a222815cdf7c187c5e1d117ecf2753
 
-Package: gh
-Version: 2.106.1-1+noble
-Architecture: amd64
-Section: 
-Priority: optional
-License: MIT
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 41768
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.106.1/gh_2.106.1-1+noble_amd64.deb
-Size: 11959778
-MD5sum: 646add10f23d6ba9d1216e8ab9eb65f7
-SHA1: fb915d8eecdc6a7cf2d882baf5c8fd49eef52314
-SHA256: fbe582d4ce9408e5c1c54e19e04b32a92f78e935c2e70d95be8b97a81c861fb1
-
 Package: starship
 Version: 1.28.0-1+noble
 Architecture: amd64
@@ -1258,4 +1238,24 @@ Size: 76980824
 MD5sum: bd1cd03d861d8fd269d98ca8a8f7a948
 SHA1: c0c1dbe0e273b0b42cad7788e99545797f7e4507
 SHA256: 63b7d639d76e069f246adca0b0c0fad5a35414b58f57658d51bf9f24e14a34bc
+
+Package: gh
+Version: 2.108.0-1+noble
+Architecture: amd64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 41880
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.108.0/gh_2.108.0-1+noble_amd64.deb
+Size: 12012972
+MD5sum: a16ab8851341d2c30f072887f9f05907
+SHA1: 675cca6845a560c893b67a4dc64c5ae9876896df
+SHA256: 24c1211ecf14a49bf992555d65580b0b7aadd4d78a19902ca8f031b71a43cd3a
 

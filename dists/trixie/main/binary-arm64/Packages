@@ -1161,26 +1161,6 @@ MD5sum: 6c21eed65a876831a8019c0d61279ab1
 SHA1: d19ba606f7e1b4801cec4bf088e876368baeb842
 SHA256: fdf19fac5355ad6a5270e6ad6aa03818fc68374e0db3eb47420980fec1c7ca17
 
-Package: gh
-Version: 2.106.1-1+trixie
-Architecture: arm64
-Section: 
-Priority: optional
-License: MIT
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 38956
-Depends: git
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-Conflicts: gh
-Replaces: gh
-Provides: gh
-Filename: pool/gh-2.106.1/gh_2.106.1-1+trixie_arm64.deb
-Size: 10662120
-MD5sum: 10f9d844fa7c9e876b8a52b2765c76da
-SHA1: 5399610b9b038b878cf573512738ce9fe32b7aeb
-SHA256: 5cff2cb7adee3a616f8d2e7f416d39d6a22886bfff28f9b3418cf02125d5f92f
-
 Package: starship
 Version: 1.28.0-1+trixie
 Architecture: arm64
@@ -1377,4 +1357,24 @@ Size: 73702422
 MD5sum: 855f9e87160c95869292b6e8d72b1701
 SHA1: 0ba439908e0faf32722aa62160a46223354af555
 SHA256: cdfdb195ab429bf79f98b3e5a8a4047a96c00b0ba388dee0f800f8f8998c51e8
+
+Package: gh
+Version: 2.108.0-1+trixie
+Architecture: arm64
+Section: 
+Priority: optional
+License: MIT
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 38960
+Depends: git
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+Conflicts: gh
+Replaces: gh
+Provides: gh
+Filename: pool/gh-2.108.0/gh_2.108.0-1+trixie_arm64.deb
+Size: 10706022
+MD5sum: ac6d5a7b0b2102bbab201e9ecd1e66f8
+SHA1: 639e2348b09620fa2f96087a2a46c044102842b7
+SHA256: dfa54333e584435da21fdbe843a45215efadd58f4e51a5feb5b7c63f5d9c20cb
 
