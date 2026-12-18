@@ -960,23 +960,6 @@ MD5sum: abe9e4c08045cd8430586e94962ea537
 SHA1: f4d485a551cb9de37671aec56697688362d0b03e
 SHA256: 8795a9bc90a8e5d05dc560fa398829c679fb917f27db4ca87f700d2b9ecff8f8
 
-Package: fastfetch
-Version: 2.72.0-1+resolute
-Architecture: arm64
-Depends: libc6 (>= 2.35)
-Description: Fast neofetch-like system information tool
- fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
-Homepage: https://github.com/fastfetch-cli/fastfetch
-Maintainer: omakasui <packages@omakasui.org>
-Priority: optional
-Section: devel
-Installed-Size: 4464
-Filename: pool/fastfetch-2.72.0/fastfetch_2.72.0-1+resolute_arm64.deb
-Size: 1025994
-MD5sum: 32b39a3e68a88dcb4191b74d5106f607
-SHA1: b5bf3f12b8354471f13e5850e71c957397093a80
-SHA256: 659df60033aaead808d0d90f143e80e47cb6c02d653bca88d442fbec4ebb5bee
-
 Package: dbeaver-ce
 Version: 26.3.0-1+resolute
 Architecture: arm64
@@ -1281,4 +1264,21 @@ Size: 102831504
 MD5sum: 40d0637c8bf0b11368de6235c4d6446f
 SHA1: 464f8d49b1bab74348b515ef604108feca9235a9
 SHA256: 2ed44b34584d8df6b5d61e4e5cc4a774c87d90fcdc7c08ee37edfd40a52c9cc9
+
+Package: fastfetch
+Version: 2.73.0-1+resolute
+Architecture: arm64
+Depends: libc6 (>= 2.35)
+Description: Fast neofetch-like system information tool
+ fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Maintainer: omakasui <packages@omakasui.org>
+Priority: optional
+Section: utils
+Installed-Size: 4512
+Filename: pool/fastfetch-2.73.0/fastfetch_2.73.0-1+resolute_arm64.deb
+Size: 1042296
+MD5sum: 34a995f9c9e921d5fca1f7516b1c1c51
+SHA1: 093edaac74054b220b6de33914ca1e17158beefb
+SHA256: ab6788bf6186651ea43965c1d21f07abe034238ac87141dcb2ed9b50570f7ea8
 
