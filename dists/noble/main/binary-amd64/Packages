@@ -1114,26 +1114,6 @@ MD5sum: ac420ec8ceb83281f7c800cc45a1c5d3
 SHA1: 75c2205888158a32dc214e7827f23667161abcff
 SHA256: 898df2ac764fe847ea7b5d13996fa1a53492afbacbeb0552ae5e0829862e913b
 
-Package: bitwarden
-Version: 2026.11.1-1+noble
-Architecture: amd64
-License: GPL-3.0
-Vendor: Bitwarden Inc. <hello@bitwarden.com>
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 402452
-Depends: libnotify4, libxtst6, libnss3, libxss1
-Recommends: libappindicator3-1
-Section: default
-Priority: optional
-Homepage: https://bitwarden.com
-Description: A secure and free password manager for all of your devices.
-  A secure and free password manager for all of your devices.
-Filename: pool/bitwarden-2026.11.1/bitwarden_2026.11.1-1+noble_amd64.deb
-Size: 125727916
-MD5sum: cd3dd4776e533a9aec6d1adb6b8edbb1
-SHA1: 11513b52167d4b98944faf080174bd12185adbef
-SHA256: 8a9bbc88fd61870ba49cae27a922648fb20403611bcbe254ac851b9afc68c9c5
-
 Package: bitwarden-cli
 Version: 2026.11.2-1+noble
 Architecture: amd64
@@ -1258,4 +1238,24 @@ Size: 103933492
 MD5sum: 18e4b4dcb4d185e945d625307b0b3ba3
 SHA1: 4ba95b35bdea0cd36fe029a0d0c6cdae4421c534
 SHA256: 9c938a9420f9d536b4b4e478214789f797c61ab8553b290f6b4167166c0cab5e
+
+Package: bitwarden
+Version: 2026.11.2-1+noble
+Architecture: amd64
+License: GPL-3.0
+Vendor: Bitwarden Inc. <hello@bitwarden.com>
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 402456
+Depends: libnotify4, libxtst6, libnss3, libxss1
+Recommends: libappindicator3-1
+Section: default
+Priority: optional
+Homepage: https://bitwarden.com
+Description: A secure and free password manager for all of your devices.
+  A secure and free password manager for all of your devices.
+Filename: pool/bitwarden-2026.11.2/bitwarden_2026.11.2-1+noble_amd64.deb
+Size: 125727628
+MD5sum: 594558e409f84680ff31f17e14510e27
+SHA1: b5fe8b56b46aa9952de0ab9e91b0d45712d00a5c
+SHA256: a72d2ff8af81b3d137fc34156e0835803de8674cfdb224cd1bb5460f500be6f6
 
