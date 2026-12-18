@@ -1361,23 +1361,6 @@ MD5sum: 0228e066c71a6545199cb12dcdda82a2
 SHA1: 12150af15dff14c35daae094c75a969a3f2aa0ef
 SHA256: 15fd0028dd645e2cddc0cc940ce58835a459bb136a048d91406de9087468f8ad
 
-Package: opencode
-Version: 2.6.0-1+trixie
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 262088
-Depends: libc6 (>= 2.34)
-Section: utils
-Priority: optional
-Homepage: https://github.com/anomalyco/opencode
-Description: AI coding agent CLI and TUI.
- Supports multiple AI providers, MCP tools, and collaborative sessions.
-Filename: pool/opencode-2.6.0/opencode_2.6.0-1+trixie_amd64.deb
-Size: 103933536
-MD5sum: dc99d87997ac34a773192b81b698c6e8
-SHA1: edfc2536a42094c3958dd98e07667ce487b8d3c3
-SHA256: 3bc914db3a18742290e08e3741a0cdda8bec62de5853ebe338fc7f8fa73b93f5
-
 Package: bitwarden
 Version: 2026.11.2-1+trixie
 Architecture: amd64
@@ -1397,4 +1380,21 @@ Size: 125730084
 MD5sum: ac6d8e1afb1573cfa6e74018879f948f
 SHA1: 9c5c2edda9e61a7aadd53be7784f4dd200222fab
 SHA256: a46d5280970866455ec1bdd03ca2453f99ba315f48a29abe17d022fe7ec96c43
+
+Package: opencode
+Version: 2.6.3-1+trixie
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 263364
+Depends: libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/anomalyco/opencode
+Description: AI coding agent CLI and TUI.
+ Supports multiple AI providers, MCP tools, and collaborative sessions.
+Filename: pool/opencode-2.6.3/opencode_2.6.3-1+trixie_amd64.deb
+Size: 105227780
+MD5sum: 2cc9d9ee17c571c52049865c68d997ae
+SHA1: b78ad19a273f15054c7cfff8d781296c2a124f11
+SHA256: 2c455915d1e558b566c5634802c9ac1f15ea7016fe392bd1b54a9141aedbcacc
 
