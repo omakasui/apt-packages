@@ -1190,23 +1190,6 @@ MD5sum: 66b32e22153f13931fd1f80fcd122ea8
 SHA1: 44acf34ce8e48228411660823c3d9a97c3213550
 SHA256: 2db179c8593f45958c7c3ea7457e8d31a3310bc4f45d76c9ff0e62d2b06c5c2c
 
-Package: zen-browser
-Version: 1.27b-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 397732
-Section: web
-Priority: optional
-Homepage: https://zen-browser.app
-Description: Privacy-focused Firefox-based browser.
- Features vertical tabs, workspaces and tab splitting.
- Installed to /opt/zen. Updates via the built-in auto-updater.
-Filename: pool/zen-browser-1.27b/zen-browser_1.27b-1+noble_arm64.deb
-Size: 114997700
-MD5sum: 14f528557414a46a1190ff59fa76e55e
-SHA1: 418ddbd54b68b324af54aa893cde2350b74bbca2
-SHA256: c1f55156b73f05da259fc1fe257e2a8efb8de0607b020125cfbe737232f0b740
-
 Package: fastfetch
 Version: 2.73.1-1+noble
 Architecture: arm64
@@ -1238,4 +1221,21 @@ Size: 3793358
 MD5sum: 8bbb3396d21b8c6e67ac67000e7f058d
 SHA1: c2466e812fcb27b87f789933de9f2a7132028de4
 SHA256: b65d789c7d355b92114af16dba510d5bbd6a538a7072b1b71552992f0814f84e
+
+Package: zen-browser
+Version: 1.27.1b-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 397740
+Section: web
+Priority: optional
+Homepage: https://zen-browser.app
+Description: Privacy-focused Firefox-based browser.
+ Features vertical tabs, workspaces and tab splitting.
+ Installed to /opt/zen. Updates via the built-in auto-updater.
+Filename: pool/zen-browser-1.27.1b/zen-browser_1.27.1b-1+noble_arm64.deb
+Size: 115070512
+MD5sum: 3eb2bcd1ffe9e9083f36e7215fd933af
+SHA1: b3cbc415a826be0af34fb551d8e2ff59e3c6ade0
+SHA256: c49cf9dd64830f79372c5fb8b943ed35b2cb561b37bf72af4c73e3e627cd24c8
 
