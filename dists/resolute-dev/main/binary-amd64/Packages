@@ -663,27 +663,6 @@ MD5sum: f7226137cf5a9e21ed53dc7fdd1eaaba
 SHA1: 14ec6f19c851fa95cd74c4b919cc2f43371b64a7
 SHA256: b704ae58892d33d20d6f17ef920dd4add1a6d6c7ed7fd135b972d886f152bcc7
 
-Package: foot
-Version: 1.28.0-1+resolute
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 812
-Depends: libc6 (>= 2.43), libfcft4t64 (>= 3.3.1), libfontconfig1 (>= 2.12.6), libpixman-1-0 (>= 0.30.0), libutf8proc3 (>= 2.9.0), libwayland-client0 (>= 1.24.0), libwayland-cursor0 (>= 1.0.2), libxkbcommon0 (>= 1.0.0), ncurses-term
-Recommends: libutempter0, xdg-utils
-Suggests: foot-themes, foot-extra-terminfo, libnotify-bin
-Provides: x-terminal-emulator
-Section: x11
-Priority: optional
-Homepage: https://codeberg.org/dnkl/foot
-Description: Fast, lightweight and minimalistic Wayland terminal emulator.
- Supports server/client mode, sixel graphics, scrollback search,
- URL detection and grapheme shaping.
-Filename: pool/foot-1.28.0/foot_1.28.0-1+resolute_amd64.deb
-Size: 313334
-MD5sum: 4c4b47b579ac3592a1fb8dc1966af5f9
-SHA1: f56652ac8110899a8efb8e043b146ca3ffd5b6a3
-SHA256: 39314186f022189d7dbc03d2daab79113da03e0cebb702a0ff8bb2d5cedf4698
-
 Package: omakasui-archive-keyring
 Version: 1.2.1
 Architecture: all
@@ -1301,4 +1280,25 @@ Size: 125873658
 MD5sum: 764c085c0517d4065b6b648c9c8db14a
 SHA1: 9f18e3f819350be11fe2386893933eecbc7d4717
 SHA256: 2d3aa5a0c45d398d5e442d0d3495dbe309a48aa24d36aa1e94a534323dd492e5
+
+Package: foot
+Version: 1.29.0-1+resolute
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 816
+Depends: libc6 (>= 2.43), libfcft4t64 (>= 3.3.1), libfontconfig1 (>= 2.12.6), libpixman-1-0 (>= 0.30.0), libutf8proc3 (>= 2.9.0), libwayland-client0 (>= 1.24.0), libwayland-cursor0 (>= 1.0.2), libxkbcommon0 (>= 1.0.0), ncurses-term
+Recommends: libutempter0, xdg-utils
+Suggests: foot-themes, foot-extra-terminfo, libnotify-bin
+Provides: x-terminal-emulator
+Section: x11
+Priority: optional
+Homepage: https://codeberg.org/dnkl/foot
+Description: Fast, lightweight and minimalistic Wayland terminal emulator.
+ Supports server/client mode, sixel graphics, scrollback search,
+ URL detection and grapheme shaping.
+Filename: pool/foot-1.29.0/foot_1.29.0-1+resolute_amd64.deb
+Size: 313904
+MD5sum: 1292b94804ca08c388890763b2493e54
+SHA1: d7b945021e17ee02f881d67add255b6c2af621f6
+SHA256: bbd8b41508c665858736c64f04d56917dfe218c96a05ddbe99938b1d13ec02e7
 
