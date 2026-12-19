@@ -780,26 +780,6 @@ MD5sum: 28f8b120a733a2de453263c67c26bd17
 SHA1: 3b245d38c9b54a2b468ffd0f25b4cd61c59a1246
 SHA256: 3d7afefade07757d321c1c5bb23a1f81db6869f8d9c96225e1fe6eb6f4d0bbbd
 
-Package: foot-themes
-Version: 1.28.0-1+trixie
-Architecture: all
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 364
-Enhances: foot
-Section: x11
-Priority: optional
-Homepage: https://codeberg.org/dnkl/foot
-Description: Color themes for the foot terminal emulator.
- Predefined color schemes for foot. To use one, include it from foot.ini:
- .
-  [main]
-  include=/usr/share/foot/themes/<theme>
-Filename: pool/foot-themes-1.28.0/foot-themes_1.28.0-1+trixie_all.deb
-Size: 16042
-MD5sum: 25fd1a4dbe3f94399095664483cdd57b
-SHA1: ce2746d2696dc2b2a2ea8abe48cc4466e2e8e63a
-SHA256: 45b792d44e85ca1c63f29eb368cb6847e0c560c2ba9332244972ca479b0236c7
-
 Package: omakasui-archive-keyring
 Version: 1.2.1
 Architecture: all
@@ -1397,4 +1377,24 @@ Size: 125934936
 MD5sum: 87792be65da235410259e58b7ae95606
 SHA1: 4329e3978b8b22baf30b21b4fa6ee11cd9e13389
 SHA256: 5e28003e2db3b8e7f5b51fa1a7338fe60cc8f6b47c6436959fd8ff589aceacc4
+
+Package: foot-themes
+Version: 1.29.0-1+trixie
+Architecture: all
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 364
+Enhances: foot
+Section: x11
+Priority: optional
+Homepage: https://codeberg.org/dnkl/foot
+Description: Color themes for the foot terminal emulator.
+ Predefined color schemes for foot. To use one, include it from foot.ini:
+ .
+  [main]
+  include=/usr/share/foot/themes/<theme>
+Filename: pool/foot-themes-1.29.0/foot-themes_1.29.0-1+trixie_all.deb
+Size: 16052
+MD5sum: eefbcf60dda5ebb7abaf6c1d015fe18a
+SHA1: 7d310bb3ba21e2e190473f7bfbb38440191c221a
+SHA256: 0bc76100c3b429077f0f7877813b4f2e9f57ebe58ac4f61f8a39bccc25133563
 
