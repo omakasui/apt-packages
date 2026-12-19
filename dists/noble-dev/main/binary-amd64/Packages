@@ -1225,23 +1225,6 @@ MD5sum: 2e0b01a5397d5884e204715c73f5b477
 SHA1: bd80e71a3d75cd4cf4a2017e6502d78fbbe7d57b
 SHA256: 75d05d48af924a1bf702551d86bf333facf71396e711eb9f56967a1b416268c3
 
-Package: fastfetch
-Version: 2.73.0-1+noble
-Architecture: amd64
-Depends: libc6 (>= 2.35)
-Description: Fast neofetch-like system information tool
- fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
-Homepage: https://github.com/fastfetch-cli/fastfetch
-Maintainer: omakasui <packages@omakasui.org>
-Priority: optional
-Section: utils
-Installed-Size: 4716
-Filename: pool/fastfetch-2.73.0/fastfetch_2.73.0-1+noble_amd64.deb
-Size: 1001006
-MD5sum: e33de388da9c82a4d4b6a2e58f69b056
-SHA1: 254daa35c228fe4c24b795e7484feab386cd218a
-SHA256: 2bd393714c39e0455fd43e76ae2d84c5148efc6028082afb29702e5fe92246f4
-
 Package: zen-browser
 Version: 1.27b-1+noble
 Architecture: amd64
@@ -1258,4 +1241,21 @@ Size: 125934930
 MD5sum: 9017e47a3821aed6f17c7c76ab577278
 SHA1: 3ed0fd4d981e0629b42e97f12fcee38f27949a6f
 SHA256: dabdc27b15ddff2ec0a60f5be82261efce2f7031cae3853c339baf4157ceb231
+
+Package: fastfetch
+Version: 2.73.1-1+noble
+Architecture: amd64
+Depends: libc6 (>= 2.35)
+Description: Fast neofetch-like system information tool
+ fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Maintainer: omakasui <packages@omakasui.org>
+Priority: optional
+Section: utils
+Installed-Size: 4720
+Filename: pool/fastfetch-2.73.1/fastfetch_2.73.1-1+noble_amd64.deb
+Size: 1002282
+MD5sum: d15bcce8ed6579f32f98211b999d39a2
+SHA1: 92f48e4a5651f68d57e35d68d9f866ace2644723
+SHA256: 570e13920e9d90cefede89c30ba51630aa0b55cbbdfd0f869cc9dad183388a7d
 
