@@ -1110,25 +1110,6 @@ MD5sum: dffad30b5aa577efaef3189520f8c39f
 SHA1: 11a10a5e8b1ef02f066e46b588843b44b8bb527a
 SHA256: 490ef5b172811a528d04554d2b3eaed73991fb69f185b03222d28383d4c8186c
 
-Package: dbeaver-ce
-Version: 26.3.0-1+trixie
-Architecture: arm64
-Section: devel
-Priority: extra
-Replaces: dbeaver-ce, dbeaver
-Installed-Size: 212240
-Maintainer: omakasui <packages@omakasui.org>
-Homepage: https://dbeaver.io/
-Description: DBeaver Community
- Universal Database Manager and SQL Client
-Conflicts: dbeaver-ce, dbeaver
-Provides: dbeaver-ce
-Filename: pool/dbeaver-26.3.0/dbeaver-ce_26.3.0-1+trixie_arm64.deb
-Size: 117017486
-MD5sum: b98c7a056fe20558264941cb387e9196
-SHA1: b26aea54a53c0720c8c3c8f364878c05f55e8a9a
-SHA256: bbb031deeba57ee3eb3ccfb3a8e6a47fef709848873bc6581c6fb711f092c905
-
 Package: cliamp
 Version: 2.5.0-1+trixie
 Architecture: arm64
@@ -1377,4 +1358,23 @@ Size: 115070398
 MD5sum: 2135fd3b07980a89add7dcff34f18e50
 SHA1: 8942204007efda77e268be1f23b7e2f37e8d3a1b
 SHA256: 073657e27a17049f0c79f262e71d66ff8ac60a60f06d71a187765d5710151aa0
+
+Package: dbeaver-ce
+Version: 26.3.1-1+trixie
+Architecture: arm64
+Section: devel
+Priority: extra
+Replaces: dbeaver-ce, dbeaver
+Installed-Size: 226476
+Maintainer: omakasui <packages@omakasui.org>
+Homepage: https://dbeaver.io/
+Description: DBeaver Community
+ Universal Database Manager and SQL Client
+Conflicts: dbeaver-ce, dbeaver
+Provides: dbeaver-ce
+Filename: pool/dbeaver-26.3.1/dbeaver-ce_26.3.1-1+trixie_arm64.deb
+Size: 120896586
+MD5sum: abda320fbc4f95615de9f7e21704eca8
+SHA1: e43598036ee5fe129cd32169af35036e4e61a8b4
+SHA256: 0c0459d0863ee1840b56f9d5105bcdc687810af17c15b365e2057bbcc3358376
 

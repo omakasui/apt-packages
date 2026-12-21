@@ -919,25 +919,6 @@ MD5sum: 3580d234aa5d606779695593150531d1
 SHA1: 68ba3b883bc8d7aca8487bd89c5bdf038bdc33db
 SHA256: 97280cbee9d5734dc61967bd266e99e3dfacba1bc7397b6e2586882ad73f45f2
 
-Package: dbeaver-ce
-Version: 26.3.0-1+resolute
-Architecture: amd64
-Section: devel
-Priority: extra
-Replaces: dbeaver-ce, dbeaver
-Installed-Size: 213224
-Maintainer: omakasui <packages@omakasui.org>
-Homepage: https://dbeaver.io/
-Description: DBeaver Community
- Universal Database Manager and SQL Client
-Conflicts: dbeaver-ce, dbeaver
-Provides: dbeaver-ce
-Filename: pool/dbeaver-26.3.0/dbeaver-ce_26.3.0-1+resolute_amd64.deb
-Size: 117707782
-MD5sum: 32a455ce05e2105c4d69b72603993ce3
-SHA1: 8771887107f47dfea7dee60099859b1125813000
-SHA256: d74bbc850bca373ea9141b1306da08e4045088d62c97676aab68f84f2bd61d3d
-
 Package: cliamp
 Version: 2.5.0-1+resolute
 Architecture: amd64
@@ -1301,4 +1282,23 @@ Size: 313904
 MD5sum: 1292b94804ca08c388890763b2493e54
 SHA1: d7b945021e17ee02f881d67add255b6c2af621f6
 SHA256: bbd8b41508c665858736c64f04d56917dfe218c96a05ddbe99938b1d13ec02e7
+
+Package: dbeaver-ce
+Version: 26.3.1-1+resolute
+Architecture: amd64
+Section: devel
+Priority: extra
+Replaces: dbeaver-ce, dbeaver
+Installed-Size: 227460
+Maintainer: omakasui <packages@omakasui.org>
+Homepage: https://dbeaver.io/
+Description: DBeaver Community
+ Universal Database Manager and SQL Client
+Conflicts: dbeaver-ce, dbeaver
+Provides: dbeaver-ce
+Filename: pool/dbeaver-26.3.1/dbeaver-ce_26.3.1-1+resolute_amd64.deb
+Size: 121657716
+MD5sum: 12335dae76fdfb20be31a99582cd954f
+SHA1: caaaa005f4454ba60a0e1a91613a64f4bc391c5b
+SHA256: 3b3f88e8b8685b1cbc16cf9e2908f67dbe45861a54b087ac5c3eeea42b590409
 
