@@ -971,24 +971,21 @@ MD5sum: a856647a4b019d94e4cda29ad0cb6c2a
 SHA1: e896ee92c5bdb94da6b12f429115ddb0a11bf82b
 SHA256: 9df05b54c367cc9ce236313f9a5235f362812acb6a7536c601866c1c4970ed5c
 
-Package: dbeaver-ce
-Version: 26.3.0-1+noble
+Package: cliamp
+Version: 2.5.0-1+noble
 Architecture: arm64
-Section: devel
-Priority: extra
-Replaces: dbeaver-ce, dbeaver
-Installed-Size: 212240
 Maintainer: omakasui <packages@omakasui.org>
-Homepage: https://dbeaver.io/
-Description: DBeaver Community
- Universal Database Manager and SQL Client
-Conflicts: dbeaver-ce, dbeaver
-Provides: dbeaver-ce
-Filename: pool/dbeaver-26.3.0/dbeaver-ce_26.3.0-1+noble_arm64.deb
-Size: 117017408
-MD5sum: 10698a44be48bdd2499bb3e9cdc77d56
-SHA1: c90a7b682909518a05d3503ca7f71f97a6ba54af
-SHA256: fb6bd6b16a035a1df63adc539daf1e83eb291960bec35b42d9d9ca4a951acca9
+Installed-Size: 69412
+Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/bjarneo/cliamp
+Description: Command-line audio player for Linux.
+Filename: pool/cliamp-2.5.0/cliamp_2.5.0-1+noble_arm64.deb
+Size: 15940960
+MD5sum: b61887cb29326af5110f54d452240176
+SHA1: b629d7a9169dfa2b1b16672792f9c83a862a7beb
+SHA256: 19084c000f50e175919ce5770fc9baa8119d74bbc2731c4a0bce26c06c43f56f
 
 Package: zoxide
 Version: 0.11.0-1+noble
@@ -1189,23 +1186,6 @@ MD5sum: 657306d72fa5338db4b3e368d61c6f9e
 SHA1: 6c2b64585a10dddf3a72decb15020d41c93377cb
 SHA256: 639d14b26d4c2e8b1fd12003544e841ab7802722d40adeb2d3033174281912ea
 
-Package: opencode
-Version: 2.6.3-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 257024
-Depends: libc6 (>= 2.34)
-Section: utils
-Priority: optional
-Homepage: https://github.com/anomalyco/opencode
-Description: AI coding agent CLI and TUI.
- Supports multiple AI providers, MCP tools, and collaborative sessions.
-Filename: pool/opencode-2.6.3/opencode_2.6.3-1+noble_arm64.deb
-Size: 102831458
-MD5sum: 66b32e22153f13931fd1f80fcd122ea8
-SHA1: 44acf34ce8e48228411660823c3d9a97c3213550
-SHA256: 2db179c8593f45958c7c3ea7457e8d31a3310bc4f45d76c9ff0e62d2b06c5c2c
-
 Package: zen-browser
 Version: 1.27.1b-1+noble
 Architecture: arm64
@@ -1223,19 +1203,39 @@ MD5sum: 3eb2bcd1ffe9e9083f36e7215fd933af
 SHA1: b3cbc415a826be0af34fb551d8e2ff59e3c6ade0
 SHA256: c49cf9dd64830f79372c5fb8b943ed35b2cb561b37bf72af4c73e3e627cd24c8
 
-Package: cliamp
-Version: 3.1.0-1+noble
+Package: dbeaver-ce
+Version: 26.3.1-1+noble
+Architecture: arm64
+Section: devel
+Priority: extra
+Replaces: dbeaver-ce, dbeaver
+Installed-Size: 226476
+Maintainer: omakasui <packages@omakasui.org>
+Homepage: https://dbeaver.io/
+Description: DBeaver Community
+ Universal Database Manager and SQL Client
+Conflicts: dbeaver-ce, dbeaver
+Provides: dbeaver-ce
+Filename: pool/dbeaver-26.3.1/dbeaver-ce_26.3.1-1+noble_arm64.deb
+Size: 120896806
+MD5sum: 17efd22a1a4c73ffb97e70428751a661
+SHA1: 8300feb8a946987143184ad7c4cf675dc4f95711
+SHA256: a4f10bf02e961104185c11ae0f8218ed567b4044f7a40f7e6dac5b600d04007f
+
+Package: opencode
+Version: 2.6.6-1+noble
 Architecture: arm64
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 34484
-Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Installed-Size: 258944
+Depends: libc6 (>= 2.34)
 Section: utils
 Priority: optional
-Homepage: https://github.com/bjarneo/cliamp
-Description: Command-line audio player for Linux.
-Filename: pool/cliamp-3.1.0/cliamp_3.1.0-1+noble_arm64.deb
-Size: 9963948
-MD5sum: 0c5baf73de66fee07bacaf715f3360ae
-SHA1: 7fb45ce69a49b96285cafac9d6d2fc1164a48b14
-SHA256: 2501e7e9027f64af320ee5a65a20497e6d7f57a6e67fcba7fd18f9f1db55de84
+Homepage: https://github.com/anomalyco/opencode
+Description: AI coding agent CLI and TUI.
+ Supports multiple AI providers, MCP tools, and collaborative sessions.
+Filename: pool/opencode-2.6.6/opencode_2.6.6-1+noble_arm64.deb
+Size: 104667172
+MD5sum: 37dfb3c8856ce9001046bdf174da7faa
+SHA1: 2f80ca102515a4a5d0b373ea05d78777df56d6e5
+SHA256: e893380c0985934d42cfc79eca38a0797cfd1663e8e66b5c4bd6e51f01d95dc7
 
