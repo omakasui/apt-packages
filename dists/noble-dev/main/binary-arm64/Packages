@@ -917,21 +917,24 @@ MD5sum: aa96727268ad61701e28fa5d14db49b3
 SHA1: fce0260ade0a3261bd4b6b4e35729596b600125b
 SHA256: 14707e2e339ac25e10431b2433fa2d3037421dc31d2859f16eae67c5ded8cd50
 
-Package: cliamp
-Version: 2.5.0-1+noble
+Package: dbeaver-ce
+Version: 26.3.0-1+noble
 Architecture: arm64
+Section: devel
+Priority: extra
+Replaces: dbeaver-ce, dbeaver
+Installed-Size: 212240
 Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 69412
-Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
-Section: utils
-Priority: optional
-Homepage: https://github.com/bjarneo/cliamp
-Description: Command-line audio player for Linux.
-Filename: pool/cliamp-2.5.0/cliamp_2.5.0-1+noble_arm64.deb
-Size: 15940960
-MD5sum: b61887cb29326af5110f54d452240176
-SHA1: b629d7a9169dfa2b1b16672792f9c83a862a7beb
-SHA256: 19084c000f50e175919ce5770fc9baa8119d74bbc2731c4a0bce26c06c43f56f
+Homepage: https://dbeaver.io/
+Description: DBeaver Community
+ Universal Database Manager and SQL Client
+Conflicts: dbeaver-ce, dbeaver
+Provides: dbeaver-ce
+Filename: pool/dbeaver-26.3.0/dbeaver-ce_26.3.0-1+noble_arm64.deb
+Size: 117017408
+MD5sum: 10698a44be48bdd2499bb3e9cdc77d56
+SHA1: c90a7b682909518a05d3503ca7f71f97a6ba54af
+SHA256: fb6bd6b16a035a1df63adc539daf1e83eb291960bec35b42d9d9ca4a951acca9
 
 Package: zoxide
 Version: 0.11.0-1+noble
@@ -1220,22 +1223,19 @@ MD5sum: 3eb2bcd1ffe9e9083f36e7215fd933af
 SHA1: b3cbc415a826be0af34fb551d8e2ff59e3c6ade0
 SHA256: c49cf9dd64830f79372c5fb8b943ed35b2cb561b37bf72af4c73e3e627cd24c8
 
-Package: dbeaver-ce
-Version: 26.3.1-1+noble
+Package: cliamp
+Version: 3.1.0-1+noble
 Architecture: arm64
-Section: devel
-Priority: extra
-Replaces: dbeaver-ce, dbeaver
-Installed-Size: 226476
 Maintainer: omakasui <packages@omakasui.org>
-Homepage: https://dbeaver.io/
-Description: DBeaver Community
- Universal Database Manager and SQL Client
-Conflicts: dbeaver-ce, dbeaver
-Provides: dbeaver-ce
-Filename: pool/dbeaver-26.3.1/dbeaver-ce_26.3.1-1+noble_arm64.deb
-Size: 120896806
-MD5sum: 17efd22a1a4c73ffb97e70428751a661
-SHA1: 8300feb8a946987143184ad7c4cf675dc4f95711
-SHA256: a4f10bf02e961104185c11ae0f8218ed567b4044f7a40f7e6dac5b600d04007f
+Installed-Size: 34484
+Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Homepage: https://github.com/bjarneo/cliamp
+Description: Command-line audio player for Linux.
+Filename: pool/cliamp-3.1.0/cliamp_3.1.0-1+noble_arm64.deb
+Size: 9963948
+MD5sum: 0c5baf73de66fee07bacaf715f3360ae
+SHA1: 7fb45ce69a49b96285cafac9d6d2fc1164a48b14
+SHA256: 2501e7e9027f64af320ee5a65a20497e6d7f57a6e67fcba7fd18f9f1db55de84
 
