@@ -77,25 +77,6 @@ MD5sum: f16b3e623786dc815de7c93703b5eb44
 SHA1: 7284fb83aa7fe671ec223ef6f539d845c4851793
 SHA256: ec26b215e469d6c9cca743018a8aa4d3e72414d379e222389d4c64d20a0d9beb
 
-Package: pinta
-Version: 3.0.5-1+trixie
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 92596
-Depends: libadwaita-1-0
-Section: graphics
-Priority: optional
-Homepage: https://www.pinta-project.com
-Description: Simple GTK4 paint and image editing program.
- Built from source with .NET 8 and libadwaita. Bundles the .NET 8 runtime
- in /opt/dotnet-pinta/ — no external dotnet package required. Features
- layers, effects, unlimited undo, and GNOME integration.
-Filename: pool/pinta-3.0.5/pinta_3.0.5-1+trixie_amd64.deb
-Size: 31127332
-MD5sum: 0092f41de03cfaf7740c2ea3bbc5c0ca
-SHA1: 7daa7510d35e979ad750814a5f4a78c0563c3642
-SHA256: 77682c74df88f1d880bb7512843268a4eaa9e75cfc0b83406e4b07eb0257bf83
-
 Package: ufw-docker
 Version: 251123-1+trixie
 Architecture: all
@@ -1397,4 +1378,23 @@ Size: 106546440
 MD5sum: 445953612e9282961407e9155454f657
 SHA1: dd118ce51a2634e64e8eb39d5328bfed546813c0
 SHA256: 34780f8abb55e642d6be3191f9f4418325de1e8885846cee5fff4966ff2e3e4d
+
+Package: pinta
+Version: 3.1.2-1+trixie
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 103112
+Depends: libadwaita-1-0 (>= 1.7), libicu78 | libicu76, librsvg2-common
+Section: graphics
+Priority: optional
+Homepage: https://www.pinta-project.com
+Description: Simple GTK4 paint and image editing program.
+ Built from source with .NET 10 and libadwaita. Bundles the .NET 10 runtime
+ in /opt/dotnet-pinta/ — no external dotnet package required. Features
+ layers, effects, unlimited undo, and GNOME integration.
+Filename: pool/pinta-3.1.2/pinta_3.1.2-1+trixie_amd64.deb
+Size: 34025436
+MD5sum: c1d667d4ef871ac5d7eff5b401ef9756
+SHA1: fc5b61ff33cc4ed944cbb0ded3dcfd154dbd75dc
+SHA256: 1e8a576de922b2da44e1022b17aabcbb4c080765a0d729de525abad37b47795f
 
