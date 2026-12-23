@@ -153,26 +153,6 @@ MD5sum: 720e7ba28676f7f77294ff4229667a86
 SHA1: 084a8d32030504822c25ae75b2bb055fd9274d29
 SHA256: 0809c71f8132c2a7b16680b6c6279c0fe15576a8d73ab316cad16f2dac8e91f7
 
-Package: libgtk4-layer-shell0
-Version: 1.1.0-1+noble
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 280
-Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.0.0), libwayland-client0 (>= 1.11.0)
-Conflicts: gtk4-layer-shell, libgtk4-layer-shell-0, libgtk4-layer-shell-dev
-Replaces: gtk4-layer-shell, libgtk4-layer-shell-0, libgtk4-layer-shell-dev, gir1.2-gtk4layershell-1.0
-Provides: gtk4-layer-shell, libgtk4-layer-shell-0, gir1.2-gtk4layershell-1.0
-Section: libs
-Priority: optional
-Homepage: https://github.com/wmww/gtk4-layer-shell
-Description: Library for the Wayland Layer Shell protocol with GTK4.
- Provides libgtk4-layer-shell.so and GObject Introspection typelib.
-Filename: pool/gtk4-layer-shell-1.1.0/libgtk4-layer-shell0_1.1.0-1+noble_arm64.deb
-Size: 40324
-MD5sum: c1ac12625b641a1df6d386a5239b5fdf
-SHA1: f473ff6d9439f36a3277792505b605230683935b
-SHA256: d053c171f20222de799e4f5458d0d8f46b2e5fc8a25a556c93f3bd1fe3d0265d
-
 Package: eza
 Version: 0.23.5-1+noble
 Architecture: arm64
@@ -1257,4 +1237,24 @@ Size: 31650624
 MD5sum: f59bb139610e7481a5e3f7e64ef7a64f
 SHA1: 3e61ec2728d07ed02c4be3cce81c143aec6f668a
 SHA256: a80515776989cdb263358c28dd320f2223d0165c0185cd40e38686be65724f90
+
+Package: libgtk4-layer-shell0
+Version: 1.3.0-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 296
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.0.0), libwayland-client0 (>= 1.11.0)
+Conflicts: gtk4-layer-shell, libgtk4-layer-shell-0, libgtk4-layer-shell-dev
+Replaces: gtk4-layer-shell, libgtk4-layer-shell-0, libgtk4-layer-shell-dev, gir1.2-gtk4layershell-1.0
+Provides: gtk4-layer-shell, libgtk4-layer-shell-0, gir1.2-gtk4layershell-1.0
+Section: libs
+Priority: optional
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: Library for the Wayland Layer Shell protocol with GTK4.
+ Provides libgtk4-layer-shell.so and GObject Introspection typelib.
+Filename: pool/gtk4-layer-shell-1.3.0/libgtk4-layer-shell0_1.3.0-1+noble_arm64.deb
+Size: 41684
+MD5sum: 5bafeaff10cc192b6602ba218a74d164
+SHA1: f92c621f39ebfc76104f270fc048343868246dec
+SHA256: bda66a24f780599f55c4c7580895f4465490c05723d6ac119ce2068c2477acf9
 
