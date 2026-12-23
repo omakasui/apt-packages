@@ -883,22 +883,6 @@ MD5sum: 6bf58c4639ffcff3d86e310bfe8d8fb1
 SHA1: 6075ac918b2abaeabbe8ae3e9e407df53a75dba0
 SHA256: 7d5c32bb3cf5629b74e18b9cc6335c37594bc1faebef49cdd5aa7f84029e184f
 
-Package: zellij
-Version: 0.46.1-1+resolute
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 73440
-Section: utils
-Priority: optional
-Homepage: https://zellij.dev
-Description: A terminal workspace with batteries included.
- Provides layouts, sessions, plugins and a scripting API.
-Filename: pool/zellij-0.46.1/zellij_0.46.1-1+resolute_arm64.deb
-Size: 26636804
-MD5sum: f7c37c463fc4e6c2083b4329a2c04bc7
-SHA1: 19a34834378d1ccb14cf40f7ae0311fe7c383359
-SHA256: 2970934bdfe97b282cc1c318809b4a240ae953f2c3f58360df90d22a82f2b452
-
 Package: dust
 Version: 1.2.8-1+resolute
 Architecture: arm64
@@ -1298,4 +1282,20 @@ Size: 124522
 MD5sum: 7b8cfa1cd8664fc9a1565049d8ffb6b9
 SHA1: e1780428baf3e3fd0a34adea30d97977fdcacaba
 SHA256: 563eaaa88e61f80a600efc062af0ac15bb8ebc691a936b9c7b9ec93324c543d2
+
+Package: zellij
+Version: 0.46.2-1+resolute
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 73508
+Section: utils
+Priority: optional
+Homepage: https://zellij.dev
+Description: A terminal workspace with batteries included.
+ Provides layouts, sessions, plugins and a scripting API.
+Filename: pool/zellij-0.46.2/zellij_0.46.2-1+resolute_arm64.deb
+Size: 26722040
+MD5sum: cc1c087b59525508738ce65eb546536c
+SHA1: a32828c629f7fc5f0f0a140265614b37ace4d6ac
+SHA256: 7ab8e37f92843fd4ecd98d3fdaa75b6c117819318abc4de9fad5d88480468e7c
 
