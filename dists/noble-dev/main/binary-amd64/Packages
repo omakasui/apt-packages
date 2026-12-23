@@ -1,20 +1,3 @@
-Package: pinta
-Version: 3.0.5
-Architecture: amd64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 92580
-Depends: libadwaita-1-0
-Section: graphics
-Priority: optional
-Homepage: https://www.pinta-project.com
-Description: Simple GTK4 paint and image editing program. Built from source with .NET 8 and libadwaita. Bundles the .NET 8 runtime in /opt/dotnet-pinta/ — no external dotnet package required. Features layers, effects, unlimited undo, and GNOME integration with automatic light/dark theme switching.
- .
-Filename: pool/pinta-3.0.5/pinta_3.0.5_ubuntu2404_amd64.deb
-Size: 31117796
-MD5sum: b839aeca68f47c9a16745796ed9f0d06
-SHA1: 4c85ea587ddf37c2dca7fb5f590d555b00a373cc
-SHA256: e9176e3650051e15183aac2b4ca09f3edafa88b6aa0b2d5485fa5e2c21be06a1
-
 Package: elephant-all
 Version: 2.21.0
 Architecture: amd64
@@ -1275,4 +1258,23 @@ Size: 106546456
 MD5sum: de0112c02c87f675d0e158ab7c63286c
 SHA1: e7e3c316f5f45487efcd75d16f0eb28f35b1388f
 SHA256: 6f3c2a7a93f9831e1247c304078df5b55df57fcfaa2aef986d555f8b80e3bbff
+
+Package: pinta
+Version: 3.0.5-1+noble
+Architecture: amd64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 102712
+Depends: libadwaita-1-0, libicu78 | libicu76 | libicu74, librsvg2-common
+Section: graphics
+Priority: optional
+Homepage: https://www.pinta-project.com
+Description: Simple GTK4 paint and image editing program.
+ Built from source with .NET 10 and libadwaita. Bundles the .NET 10 runtime
+ in /opt/dotnet-pinta/ — no external dotnet package required. Features
+ layers, effects, unlimited undo, and GNOME integration.
+Filename: pool/pinta-3.0.5/pinta_3.0.5-1+noble_amd64.deb
+Size: 33935130
+MD5sum: ac7366ee3e13078ea3cf7683d74c371d
+SHA1: 0d71b48d6ef4c168fb04e1df33f41afce8c7616b
+SHA256: da9fe023a78ed448183727c4aaebfae171d9210fc89f4522f9cb18915e7ff462
 

@@ -1,20 +1,3 @@
-Package: pinta
-Version: 3.0.5
-Architecture: arm64
-Maintainer: omakasui <packages@omakasui.org>
-Installed-Size: 98828
-Depends: libadwaita-1-0
-Section: graphics
-Priority: optional
-Homepage: https://www.pinta-project.com
-Description: Simple GTK4 paint and image editing program. Built from source with .NET 8 and libadwaita. Bundles the .NET 8 runtime in /opt/dotnet-pinta/ — no external dotnet package required. Features layers, effects, unlimited undo, and GNOME integration with automatic light/dark theme switching.
- .
-Filename: pool/pinta-3.0.5/pinta_3.0.5_ubuntu2404_arm64.deb
-Size: 29413854
-MD5sum: a0fc97ce56afc077ae132105c533583d
-SHA1: 00cd0c2e160751820cec4a230c56dfa54d3f3a2a
-SHA256: 92cb0956167435e43d5838a68dae68a7e0798ac53cdf8e4bc3d0a5b9bcebfc07
-
 Package: elephant-all
 Version: 2.21.0
 Architecture: arm64
@@ -1255,4 +1238,23 @@ Size: 104151294
 MD5sum: fdd0400985225257568456712155852d
 SHA1: fe5fc46e8799499efd022d2a88d5fd398fb695b5
 SHA256: 1d7b766966e8da95cbd3f3ad685e54866574006f117f29d766ccca8d21c18b46
+
+Package: pinta
+Version: 3.0.5-1+noble
+Architecture: arm64
+Maintainer: omakasui <packages@omakasui.org>
+Installed-Size: 108620
+Depends: libadwaita-1-0, libicu78 | libicu76 | libicu74, librsvg2-common
+Section: graphics
+Priority: optional
+Homepage: https://www.pinta-project.com
+Description: Simple GTK4 paint and image editing program.
+ Built from source with .NET 10 and libadwaita. Bundles the .NET 10 runtime
+ in /opt/dotnet-pinta/ — no external dotnet package required. Features
+ layers, effects, unlimited undo, and GNOME integration.
+Filename: pool/pinta-3.0.5/pinta_3.0.5-1+noble_arm64.deb
+Size: 31650624
+MD5sum: f59bb139610e7481a5e3f7e64ef7a64f
+SHA1: 3e61ec2728d07ed02c4be3cce81c143aec6f668a
+SHA256: a80515776989cdb263358c28dd320f2223d0165c0185cd40e38686be65724f90
 
