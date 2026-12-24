@@ -3,12 +3,12 @@
  *
  * apt always treats the Filename field in a Packages index as a path relative
  * to the repository base URL.  Binary packages live as release assets in
- * omakasui/build-apt-packages, so we need a redirect layer instead of storing
+ * omakasui/omakasui-packages, so we need a redirect layer instead of storing
  * .deb files in this repository.
  *
  * Filename written to Packages:  pool/<tag>/<file>
  * Worker redirects:               /pool/<tag>/<file>
- *   → https://github.com/omakasui/build-apt-packages/releases/download/<tag>/<file>
+ *   → https://github.com/omakasui/omakasui-packages/releases/download/<tag>/<file>
  *
  * apt follows HTTP 302 redirects, so the download ends up at the GitHub CDN
  * without any binary ever being committed to this repo.
@@ -19,7 +19,7 @@
  * Every other request is passed through to GitHub Pages unchanged.
  */
 
-const BUILD_REPO = "omakasui/build-apt-packages";
+const BUILD_REPO = "omakasui/omakasui-packages";
 const KEYRING = "omakasui-archive-keyring";
 
 // Resolve the pool path of `pkg` from a Packages index, or null.

@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# prune-releases.sh — Report (and optionally delete) stale GitHub Releases in build-apt-packages.
+# prune-releases.sh — Report (and optionally delete) stale GitHub Releases in omakasui-packages.
 # A release is kept if referenced in packages.tsv or is the latest for its build package.
 # Usage: prune-releases.sh [--delete] [--repo <owner/repo>] [--limit <n>]
 
 set -euo pipefail
 
 DELETE=false
-REPO="omakasui/build-apt-packages"
+REPO="omakasui/omakasui-packages"
 TSV="index/packages.tsv"
 LIMIT=500
 

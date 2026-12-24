@@ -97,11 +97,11 @@ unfreeze: ## Release a frozen package (PKG= required, SUITES= optional — empty
 	@echo "Unfrozen: $(PKG)$(if $(SUITES), in suites: $(SUITES))"
 
 .PHONY: prune-dry
-prune-dry: ## Show stale releases in build-apt-packages (dry-run)
+prune-dry: ## Show stale releases in omakasui-packages (dry-run)
 	@bash $(SCRIPTS)/prune-releases.sh
 
 .PHONY: prune
-prune: ## Delete stale releases in build-apt-packages
+prune: ## Delete stale releases in omakasui-packages
 	@bash $(SCRIPTS)/prune-releases.sh --delete
 
 .PHONY: list

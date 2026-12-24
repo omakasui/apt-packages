@@ -26,7 +26,7 @@ on:
         required: false
         type: string
 
-# Must stay in sync with build-matrix.yml in omakasui/build-apt-packages.
+# Must stay in sync with build-matrix.yml in omakasui/omakasui-packages.
 env:
   ALL_SUITES: "trixie noble resolute"
   ALL_DEV_SUITES: "trixie-dev noble-dev resolute-dev"

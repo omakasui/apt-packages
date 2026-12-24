@@ -8,7 +8,7 @@ PKG=""
 VERSION=""
 SUITES=""
 PRODUCES=""
-REPO="omakasui/build-apt-packages"
+REPO="omakasui/omakasui-packages"
 CHANNEL="stable"
 
 while [[ $# -gt 0 ]]; do
